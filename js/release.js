@@ -24,7 +24,7 @@ function load2() {
   var r = Object.keys(news).length-loaded2;
   if(loaded2<49){
    console.log(Object.keys(news));
-   if(Object.keys(news).length-loaded2>0){
+   if(r>0){
     var anime = news[r]
     inner2=inner2+`
     <button class="titulolan" onclick="redirecionar('${anime.mega}','${anime.name} - S${anime.season} Episódio ${anime.ep}','${anime.nativo}','${anime.ep}','${anime.url}')">
