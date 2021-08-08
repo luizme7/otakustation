@@ -1,0 +1,95 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Otakustation - Ver Video</title>
+        <link rel="stylesheet" type="text/css" href="https://otakustation.cf/css/player.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width" />
+      
+        <link rel="icon" href="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Foslogo.png?v=1627848219800">
+        <meta name="description" content="Otakustation aqui você encontra o Melhor do Japão!">
+        <meta property="title" content="Otakustation">
+        <script src="https://code.jquery.com/jquery-3.1.1.min.js"
+            integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8="
+            crossorigin="anonymous"></script>
+    </head>
+    <body style="background-color:#343a40;"
+      background="https://powerofstar.github.io/data/image/website_background.png"
+    >
+
+<nav class="navbar navbar-expand-lg navbar navbar-dark bg-dark" style="height:75px;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="https://otakustation.cf">
+      <img class="imagelogo" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Foslogo.png?v=1627848219800" style="height:10vh;width:10vh;top:0;left:0">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="https://otakustation.cf/home/animes">Animes</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Conteúdos
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="https://otakustation.cf/home/animes">Animes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="">Mangás</a></li>
+          </ul>
+        </li>
+      </ul>
+          <a class="nav-link dropdown-toggle" id="navbarUser" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            username
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarUser" style="margin-left:1150px">
+            <li><a class="dropdown-item" style="visibility:hidden;" href="#">Perfil</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" style="visibility:hidden;" href="http://localhost/powerofstar/access/logout.php">Deslogar</a></li>
+          </ul>
+    </div>
+  </div>
+</nav>
+<title class="title" id="title"></title>
+<iframe class='videomega' id='videomega' width='90%' height='75%' frameborder='0' src="" allowfullscreen controls="controls" autoplay="autoplay">
+</iframe>
+      
+<script type="text/javascript" src="https://otakustation.cf/js/nativoplayer.js" id="nativo__videoelement"></script>
+      
+<div class="setts" id="setts">
+  <div class="list" id="list">
+    <button onclick="prevbutton()" class="prev" id="prev">
+      Anterior
+    </button>
+    <div class="break"></div>
+    <div class="breakl"></div>
+    <div class="breakr"></div>
+    <div class="pbreak"></div>
+    <button onclick="nextbutton()" class="next" id="next">
+      Próximo
+    </button>
+  </div>
+  <div class="list2" id="list2">
+    <div class="breakl"></div>
+    <div class="breakr"></div>
+    <div class="pbreak"></div>
+    <button onclick="listaep(anim())" class="return" id="return">
+      Lista de Episódios
+    </button> 
+  </div>
+  <div class="player" id="players">
+    <label class="playert">Player</label>
+    <div class="players">
+      <button class="player1" id="playerb1" onclick="player('nativo')">Nativo</button>
+      <button class="player2" id="playerb2" onclick="player('mega')">Mega</button>
+    </div>
+  </div>
+</div>
+<div anime-include-html="" id="animepage" style="display:none"></div>
+ <script src="https://otakustation.cf/js/player.js"></script>
+  </body>
+</html>

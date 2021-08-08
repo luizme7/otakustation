@@ -1,1 +1,1 @@
-# website-otakustation
+# otakustation

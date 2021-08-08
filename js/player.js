@@ -1,0 +1,226 @@
+var playeratual = localStorage.getItem("playeratual")
+function includeHTML() {
+    var elmnt = document.getElementById('animepage')
+    var file = elmnt.getAttribute("anime-include-html");
+    file = animn();
+    if (file) {
+      xhttp = new XMLHttpRequest();
+      xhttp.onreadystatechange = function() {
+        if (this.readyState == 4) {
+          if (this.status == 200) {
+            var response = this.responseText;
+            elmnt.innerHTML = response;
+            document.getElementsByClassName("episodios")[0].setAttribute("id", "episodios");
+            eppage(document.getElementById("episodios"));
+          }
+          if (this.status == 404) {elmnt.innerHTML = "Ocorreu um erro de contato com nossa página!";}
+          elmnt.removeAttribute("anime-include-html");
+        }
+      }
+      xhttp.open("GET", file, true);
+      xhttp.send();
+      return;
+    }
+  }
+  includeHTML();
+
+function listaep(anime)
+    {
+        window.location.href = "https://otakustation.cf/watch/"+anime
+    }
+    function player(player)
+    {
+      var megab = document.getElementById('playerb2')
+      var nativob = document.getElementById('playerb1')
+      var mega = document.getElementById('videomega')
+      var nativo = document.getElementById('nativovideo')
+      if(nativof()==""){
+        alert("Este video não tem outros players!")
+      }else{
+        if(player=="mega"){
+          megab.style.borderColor = "white";
+          nativob.style.borderColor = "black";
+          if(document.getElementById('videomega')){
+            mega.style.display = "block";
+            nativo.pause();
+            nativo.style.display = "none";
+            document.getElementById('nativo_container__videoelement').style.display = "none";
+          }else{
+            location.reload();
+          }
+          localStorage.setItem("playeratual","mega");
+        }
+        if(!nativof()==""){
+          if(player=="nativo"){
+            //document.getElementById('nativo_html5_api').style.display = "block";
+            document.getElementById('nativo_container__videoelement').style.display = "block";
+            megab.style.borderColor = "black";
+            nativob.style.borderColor = "white";
+            if(mega){
+              mega.remove();
+            }
+            if(document.getElementById('nativovideo')){
+              nativo.style.display = "block";
+            }
+            localStorage.setItem("playeratual","nativo");
+          }
+        }
+        
+      }
+    }
+    var episodes = ""
+    var prev = ""
+    var next = ""
+    function prevbutton(){
+      if(!prev==""){
+        redirecionar(prev.substring(13,prev.length-1))
+      }
+    }
+    function nextbutton(){
+      if(!next==""){
+        redirecionar(next.substring(13,next.length-1))
+      }
+    }
+    function redirecionar(value)
+    {
+        var id = value.split("'", 10)[1];
+        var title = value.split("'", 10)[3];
+        var nativo = value.split("'", 10)[5];
+        var ep = value.split("'", 10)[7];
+        var getInput = 'https://mega.nz/embed/' + id
+        localStorage.setItem("video",getInput);
+        localStorage.setItem("videotitle",title);
+        localStorage.setItem("anime",anim());
+        localStorage.setItem("episodio",ep)
+        if(!nativo==""){
+          localStorage.setItem("nativo",nativo);
+        }else{
+          localStorage.setItem("nativo","");
+        }
+        window.location.href = "https://otakustation.cf/watch/player"
+    }
+    function eppage(div){
+       var page = document.getElementById('animepage');
+       episodes = div.innerHTML;
+       var epcurrent = episode();
+       if(document.getElementById(epcurrent-1)){
+         prev = document.getElementById(epcurrent-1).getAttribute("onclick");
+       }else{
+         document.getElementById("prev").style.opacity = 0.2;
+       }
+       if(document.getElementById(Number(epcurrent)+1)){
+         next = document.getElementById(Number(epcurrent)+1).getAttribute("onclick");
+       }else{
+         document.getElementById("next").style.opacity = 0.2;
+       }
+       page.remove();
+    }
+    function animn() {
+      return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
+    }
+    function episode() {  
+      return localStorage.getItem("episodio")
+    }
+    function anim() {  
+      return localStorage.getItem("anime")
+    }
+    function nativof() {  
+      return localStorage.getItem("nativo")
+    }
+    function videoid() {  
+      return localStorage.getItem("video")
+    }
+    function videotitle() {  
+      return localStorage.getItem("videotitle")
+    }
+    if(nativof()==""){
+      if(videoid()=="https://mega.nz/embed/"){
+      }else{
+        document.getElementById('nativo_container__videoelement').style.display = "none";
+        document.getElementById('playerb2').style.borderColor = "white";
+        document.getElementById('playerb1').style.borderColor = "black";
+        if(document.getElementById('videomega')){
+          document.getElementById('videomega').style.display = "block";
+        }
+        if(document.getElementById('nativovideo')){
+          document.getElementById('nativovideo').style.display = "none";
+        }
+        localStorage.setItem("playeratual","mega");
+      }
+    }
+    if(videoid()=="https://mega.nz/embed/" && nativof()==""){
+      document.getElementById('videomega').remove()
+      document.getElementById('players').remove()
+      document.getElementById('setts').remove()
+      document.write("<label style='color:white;text-align:center;display:block;font-size:20px'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>")
+    }
+    var id = videoid()
+    var title = videotitle()
+    var nid = nativof()
+    document.getElementById('title').innerHTML = title
+    var nativovideo = nid
+    if(nid.substring(0,4)=="http"){
+      //document.getElementById('videonativo').src = nid
+    }else{
+      //document.getElementById('videonativo').src = "https://cdn.glitch.com/"+nid
+    }
+    document.getElementById('videomega').src = videoid()+"?autoplay=0&fs=1&iv_load_policy=3&showinfo=0&rel=0&cc_load_policy=0&start=0"
+    var video = document.getElementsByClassName('logo-container')[0]
+    
+    var checkExist = setInterval(function() {
+      if(playeratual=="nativo"){
+        if(!nativof()==""){
+          if(document.getElementById('nativovideo')){
+            if(document.getElementById('nativovideo').hasAttribute('display')==false){
+              document.getElementById('nativovideo').style.display="block";
+              document.getElementById('nativo_container__videoelement').style.display = "block";
+              if(document.getElementById('videomega')){
+                document.getElementById('videomega').remove()
+              }
+              document.getElementById('playerb2').style.borderColor = "black";
+              document.getElementById('playerb1').style.borderColor = "white";
+            }else{
+              if(document.getElementById('nativovideo').style.display=="none"){
+                document.getElementById('nativovideo').style.display="block";
+                document.getElementById('nativo_container__videoelement').style.display = "block";
+                if(document.getElementById('videomega')){
+                  document.getElementById('videomega').remove()
+                }
+                document.getElementById('playerb2').style.borderColor = "black";
+                document.getElementById('playerb1').style.borderColor = "white";
+              }
+            }
+          }
+        }
+       }else{
+         if(playeratual=="mega"){
+           if(document.getElementById('videomega')){
+             if(document.getElementById('videomega').hasAttribute('display')==false){
+              document.getElementById('videomega').style.display="block";
+              if(document.getElementById('nativovideo')){
+                document.getElementById('nativovideo').pause()
+                document.getElementById('nativovideo').style.display = "none";
+              }
+              document.getElementById('nativo_container__videoelement').style.display = "none";
+              document.getElementById('playerb2').style.borderColor = "white";
+              document.getElementById('playerb1').style.borderColor = "black";
+            }else{
+              if(videoid()=="https://mega.nz/embed/"){
+              }else{
+                if(document.getElementById('videomega').style.display=="none"){
+                  document.getElementById('videomega').style.display="block";
+                  if(document.getElementById('nativovideo')){
+                    document.getElementById('nativovideo').pause()
+                    document.getElementById('nativovideo').style.display = "none";
+                  }
+                  document.getElementById('nativo_container__videoelement').style.display = "none";
+                  document.getElementById('playerb2').style.borderColor = "white";
+                  document.getElementById('playerb1').style.borderColor = "black";
+                }
+              }
+            }
+           }
+           
+         }
+       }
+    }, 100); // check every 100ms

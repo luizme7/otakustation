@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Formulário HTML</title>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+    <form action="https://otakustation.isonork.repl.co/index.js" class="formulario" method="post">         
+        <div class="field">
+            <label for="name">Nome do Anime:</label>
+            <div>
+            <input type="text" id="name" name="name" placeholder="Digite o nome principal da obra." required>
+          </div>
+        </div>
+        
+        <div class="field">
+            <label for="altname">Nome alternativo:</label>
+            <div>
+            <input type="text" id="altname" name="altname" placeholder="Digite o nome secundário da obra.">
+          </div>
+        </div>
+
+        <div class="field">
+            <label for="url">Url:</label>
+            <div>
+            <input type="text" id="url" name="url" placeholder="Digite o url da obra." required>
+          </div>
+        </div>
+
+        <div class="field">
+            <label for="icon">Icone:</label>
+            <div>
+            <input type="text" id="icon" name="icon" placeholder="Digite o url do icone da obra." required>
+          </div>
+        </div>
+
+        <div class="field">
+            <label for="gender">Genêros:</label>
+            <div>
+            <input type="text" id="gender" name="gender" placeholder="Digite os genêros da obra." required>
+          </div>
+        </div>
+        <input type="submit" name="new" value="Finalizar">
+    </form>
+
+
+
+</body>
+</html>

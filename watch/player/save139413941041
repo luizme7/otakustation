@@ -1,0 +1,16 @@
+<link href="https://otakustation.cf/css/station.css" rel="stylesheet" />
+<video
+    id="nativo"
+    class="video-js"
+    controls
+    preload="auto"
+    width="auto"
+    height="auto"
+    style="display:none;margin:0 auto"
+    poster="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fos-player-thumb.jpg?v=1627851029338"
+    data-setup="{}"
+  >
+<source id="videonativo" class="videonativo" src="" type="video/mp4" width='90%' height='75%' frameborder='0' />
+</video>
+
+  <script src="https://otakustation.cf/js/station.js"></script>

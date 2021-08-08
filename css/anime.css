@@ -1,0 +1,148 @@
+body{
+  background-color:#343a40;
+}
+
+::-webkit-scrollbar {
+  width:10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background:#343a40;
+}
+::-webkit-scrollbar-thumb {
+  background: #fff;
+}
+
+.ep{
+  background-color:#343a40;
+  width:90vw;
+  border-radius:20px;
+  position:relative;
+  height:auto;
+  display:block;
+  margin:auto;
+  margin-top:30px;
+  color:white;
+  text-align:left;
+  padding-left:35px;
+}
+
+.ep label {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.ep label:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: -20px;
+  transition: 0.5s;
+}
+
+.ep:hover label {
+  padding-right: 25px;
+}
+
+.ep:hover label:after {
+  opacity: 1;
+  right: 0;
+}
+
+.epimage{
+  width:100%;
+  height:75%;
+  border-radius:20px;
+  position:relative;
+  display:none;
+}
+
+.animeinf{
+  background-color:#343a40;
+  width:90vw;
+  border-radius:20px;
+  position:relative;
+  display:block;
+  margin:auto;
+  margin-top:30px;
+}
+
+.comentarios{
+  color:white;
+  font-size:25px;
+  font-style:normal;
+  font-family:Copperplate;
+  color:white;
+  margin-top:-30px;
+  text-align:center;
+  position:absolute;
+}
+
+.episodios{
+  margin-top:90px;
+}
+
+.pages{
+  float:left;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  margin: 0 auto;
+}
+
+.current{
+  float:left;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  margin: 0 auto;
+}
+
+.currentpage{
+  margin-top:10px;
+  text-align:center;
+  width:100%;
+  border-color:white;
+  margin-left:10px;
+  color:white;
+  background-color:#343a40;
+  border-radius:10px;
+}
+
+.pagebutton1{
+  border-color:white;
+  margin-left:10px;
+  color:white;
+  background-color:#343a40;
+  border-radius:10px;
+}
+
+.pagebutton2{
+  border-color:black;
+  margin-left:10px;
+  color:white;
+  background-color:#343a40;
+  border-radius:10px;
+}
+
+.pagebutton3{
+  border-color:black;
+  margin-left:10px;
+  color:white;
+  background-color:#343a40;
+  border-radius:10px;
+}
+
+.pag1{
+}
+
+.pag2{
+  display:none;
+}
+
+.pag3{
+  display:none;
+}
