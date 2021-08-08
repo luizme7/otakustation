@@ -19,7 +19,6 @@ body{
   animation-name: move;
   animation-duration: 2s;
   animation-iteration-count: infinite;
-  animation-direction: alternate;
 }
 
 .title{
