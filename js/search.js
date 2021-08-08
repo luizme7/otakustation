@@ -50,7 +50,7 @@ function desenhar(){
                 return `
                 <button class="anime" href=${anime.url}>
                   <a href=${anime.url}>
-                    <img class="image" src=${anime.icon} align="left">
+                    <a href=${anime.url}><img class="image" src=${anime.icon} align="left"></a>
                     <div class="area">
                         <a class="textarea" style="color:white" href=${anime.url}>${animename(anime.name)}</strong></a>
                           <hr class="mr-2" style="color:white;margin-top:-5px">
