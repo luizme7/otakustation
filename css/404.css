@@ -28,6 +28,8 @@ body{
   color:white;
   animation-name: color;
   animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
 }
 
 @keyframes color {
