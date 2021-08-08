@@ -194,7 +194,7 @@ body {
   text-align: -webkit-center;
   margin-top:10px;
   overflow-y: auto;
-  height: 650px;
+  height: 100%;
 }
 
 .area{
