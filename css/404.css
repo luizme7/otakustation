@@ -9,6 +9,8 @@ body{
 .line{
   height:0px;
   width:1px;
+  border: ridge;
+  border-color: #343a40;
   border-bottom:7px solid #343a40;
   -webkit-animation: increase 3s;
   -moz-animation:    increase 3s; 
