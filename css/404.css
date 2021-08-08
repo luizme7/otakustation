@@ -1,0 +1,26 @@
+body{
+  background-color:#343a40;
+  background-size:100%;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  background-position:center;
+}
+
+.error{
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  overflow: auto;
+  margin: auto;
+  position: absolute;
+  border: solid #2f3338;
+  width: 50%;
+  height: 95px;
+}
+
+.title{
+  font-size:30px;
+  text-align:center;
+  color:white;
+}
