@@ -17,8 +17,9 @@ body{
   width: 50%;
   height: 95px;
   animation-name: move;
-  animation-duration: 1s;
+  animation-duration: 2s;
   animation-iteration-count: infinite;
+  animation-direction: alternate;
 }
 
 .title{
