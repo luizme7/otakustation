@@ -175,6 +175,15 @@ function listaep(anime)
       if(playeratual=="nativo"){
         if(!nativof()==""){
           if(document.getElementById('nativovideo')){
+            if(localStorage.getItem("nativovolume")){
+              if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
+                console.log("A");
+              }else{
+               console.log("B")
+               document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
+               localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
+              }
+            }
             if(document.getElementById('nativovideo').hasAttribute('display')==false){
               document.getElementById('nativovideo').style.display="block";
               document.getElementById('nativo_container__videoelement').style.display = "block";
@@ -193,13 +202,6 @@ function listaep(anime)
                 document.getElementById('playerb2').style.borderColor = "black";
                 document.getElementById('playerb1').style.borderColor = "white";
               }else{
-                if(localStorage.getItem("nativovolume")){
-                  if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
-                  }else{
-                   document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
-                   localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
-                  }
-                }
               }
             }
           }
