@@ -1,4 +1,8 @@
 var playeratual = localStorage.getItem("playeratual")
+var volume = localStorage.getItem("nativovolume")
+if(!volume){
+  localStorage.setItem("nativovolume",1)
+}
 function includeHTML() {
     var elmnt = document.getElementById('animepage')
     var file = elmnt.getAttribute("anime-include-html");
@@ -188,6 +192,11 @@ function listaep(anime)
                 }
                 document.getElementById('playerb2').style.borderColor = "black";
                 document.getElementById('playerb1').style.borderColor = "white";
+              }else{
+                if(localStorage.getItem("nativovolume")){
+                   document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
+                }
+                localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
               }
             }
           }
