@@ -49,21 +49,19 @@ function desenhar(){
             .map( anime => {
                 return `
                 <a class="anime" href=${anime.url}>
-                  <a href=${anime.url}>
-                    <img class="image" src=${anime.icon} align="left">
-                    <div class="area">
-                        <a class="textarea" style="color:white" href=${anime.url}>${animename(anime.name)}</strong></a>
-                          <hr class="mr-2" style="color:white;margin-top:-5px">
-                            <div class="text">
-                                <label class="label"><strong>Lançou: ${anime.data}</strong></label>
-                            </div>
-                          <hr class="mr-2" style="color:white;margin-top:-5px">
-                            <div class="text">
-                                <label class="label"><strong>Formato: ${anime.format}</strong></label>
-                            </div>
-                          <hr class="mr-2" style="color:white;margin-top:-5px">
-                        </div>
-                    </a>
+                 <img class="image" src=${anime.icon} align="left">
+                  <div class="area">
+                   <a class="textarea" style="color:white" href=${anime.url}>${animename(anime.name)}</strong></a>
+                     <hr class="mr-2" style="color:white;margin-top:-5px">
+                       <div class="text">
+                           <label class="label"><strong>Lançou: ${anime.data}</strong></label>
+                       </div>
+                     <hr class="mr-2" style="color:white;margin-top:-5px">
+                       <div class="text">
+                           <label class="label"><strong>Formato: ${anime.format}</strong></label>
+                       </div>
+                     <hr class="mr-2" style="color:white;margin-top:-5px">
+                   </div>
                 </a>
                 `
             } )
