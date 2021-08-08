@@ -38,8 +38,7 @@ body{
 }
 
 @keyframes move {
-  0%   {top:0px;}
-  30%  {top:20px;}
-  70%  {top:-20px;}
-  100%   {top:0px;}
+  0%   {top:20px;}
+  50%  {top:0px;}
+  100%   {top:-20px;}
 }
