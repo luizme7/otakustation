@@ -8,7 +8,6 @@ function includeHTML() {
         if (this.status == 200) {
           var response = this.responseText;
           news = JSON.parse(response).episodes;
-          load();
           load2();
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
