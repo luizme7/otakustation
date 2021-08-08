@@ -20,7 +20,7 @@ body{
 
 @keyframes increase {
     100% {
-        width: 300px;
+        width: 100%;
     }
 }
 
