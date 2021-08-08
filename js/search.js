@@ -51,7 +51,7 @@ function desenhar(){
                 <a class="anime" href=${anime.url}>
                  <img class="image" src=${anime.icon} align="left">
                   <div class="area">
-                   <a class="textarea" style="color:white" href=${anime.url}>${animename(anime.name)}</strong></a>
+                   <label class="textarea" style="color:white"><strong>${animename(anime.name)}</strong></label>
                      <hr class="mr-2" style="color:white;margin-top:-5px">
                        <div class="text">
                            <label class="label"><strong>Lançou: ${anime.data}</strong></label>
