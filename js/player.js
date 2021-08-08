@@ -173,7 +173,6 @@ function listaep(anime)
     
     var checkExist = setInterval(function() {
       if(playeratual=="nativo"){
-        if(!nativof()==""){
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem("nativovolume")){
               if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
@@ -184,6 +183,9 @@ function listaep(anime)
                localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
               }
             }
+          }
+        if(!nativof()==""){
+          if(document.getElementById('nativovideo')){
             if(document.getElementById('nativovideo').hasAttribute('display')==false){
               document.getElementById('nativovideo').style.display="block";
               document.getElementById('nativo_container__videoelement').style.display = "block";
