@@ -39,7 +39,7 @@ body{
 
 @keyframes move {
   0%   {top:0px;}
-  10%   {top:20px;}
+  10%   {top:-20px;}
   50%  {top:0px;}
-  100%   {top:-20px;}
+  100%   {top:20px;}
 }
