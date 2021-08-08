@@ -48,9 +48,9 @@ function desenhar(){
             })
             .map( anime => {
                 return `
-                <button class="anime" href=${anime.url}>
+                <a class="anime" href=${anime.url}>
                   <a href=${anime.url}>
-                    <a href=${anime.url}><img class="image" src=${anime.icon} align="left"></a>
+                    <img class="image" src=${anime.icon} align="left">
                     <div class="area">
                         <a class="textarea" style="color:white" href=${anime.url}>${animename(anime.name)}</strong></a>
                           <hr class="mr-2" style="color:white;margin-top:-5px">
@@ -64,7 +64,7 @@ function desenhar(){
                           <hr class="mr-2" style="color:white;margin-top:-5px">
                         </div>
                     </a>
-                </button>
+                </a>
                 `
             } )
         tbody.innerHTML = data.join('')
