@@ -103,7 +103,7 @@ input{
   filter: blur(.1px);
   -webkit-filter: blur(.1px);
   opacity: 0.75;
-  padding-left:7px;
+  padding-left:5px;
 }
 
 .area{
