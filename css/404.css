@@ -14,9 +14,10 @@ body{
   overflow: auto;
   margin: auto;
   position: absolute;
-  border: solid #2f3338;
   width: 50%;
   height: 95px;
+  animation-name: move;
+  animation-duration: 7s;
 }
 
 .title{
@@ -30,4 +31,12 @@ body{
 @keyframes color {
   from {color:black;}
   to {color:white;}
+}
+
+@keyframes move {
+  0%   {top:0px;}
+  25%  {top:50px;}
+  50%  {top:100px;}
+  75%  {top:50px;}
+  100% {top:0px;}
 }
