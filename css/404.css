@@ -7,9 +7,9 @@ body{
 }
 
 .line{
-  height:3px;
+  height:5px;
   width:1px;
-  border-bottom:1px solid #000;
+  color:#343a40;
   
   -webkit-animation: increase 3s;
   -moz-animation:    increase 3s; 
