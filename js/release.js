@@ -1,4 +1,4 @@
-var news = ""
+var news = includeHTML();
 
 function includeHTML() {
  var file = "https://otakustation.cf/json/anime.json";
