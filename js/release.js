@@ -24,7 +24,6 @@ function load2() {
   var r = Object.keys(news).length-loaded2;
   loaded2=loaded2+1;
   if(loaded2<49 && r>0){
-   console.log(r);
    if(r>0){
     var anime = news[r]
     inner2=inner2+`
