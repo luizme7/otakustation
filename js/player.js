@@ -194,9 +194,12 @@ function listaep(anime)
                 document.getElementById('playerb1').style.borderColor = "white";
               }else{
                 if(localStorage.getItem("nativovolume")){
+                  if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
+                  }else{
                    document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
+                   localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
+                  }
                 }
-                localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
               }
             }
           }
