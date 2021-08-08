@@ -22,6 +22,7 @@ var loaded2 = 1
 var inner2 = ""
 function load2() {
   var r = Object.keys(news).length-loaded2;
+  loaded2=loaded2+1;
   if(loaded2<49){
    if(r>0){
     var anime = news[r]
@@ -39,7 +40,6 @@ function load2() {
     </div>
    </button>
     `;
-    loaded2=loaded2+1;
     load2();
    }
   }else{
