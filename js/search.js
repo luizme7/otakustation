@@ -54,7 +54,7 @@ function desenhar(){
                    <label class="textarea" style="color:white"><strong>${animename(anime.name)}</strong></label>
                      <hr class="mr-2" style="color:white;margin-top:-5px">
                        <div class="text">
-                           <label class="label"><strong>Lançou: ${anime.data}</strong></label>
+                           <label class="label"><strong>Lançado: ${anime.data}</strong></label>
                        </div>
                      <hr class="mr-2" style="color:white;margin-top:-5px">
                        <div class="text">
