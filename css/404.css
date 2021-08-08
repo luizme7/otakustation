@@ -22,7 +22,7 @@ body{
 .title{
   font-size:30px;
   text-align:center;
-  color:black;
+  color:white;
   animation-name: color;
   animation-duration: 4s;
 }
