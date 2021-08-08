@@ -1,52 +1,312 @@
-.recents{
-  text-align: -webkit-center;
-  float:left;
-  overflow-y: auto;
-  display:flex;
-  justify-content:left;
-  height:375px;
-  width:100%;
+body {
+  background-image: none;
 }
-.anime{
-  margin-left:15px;
-  margin-top:15px;
-  height:300px;
-  width:225px;
+
+::-webkit-scrollbar {
+  width:10px;
+  height: 10px;
 }
-.image{
+::-webkit-scrollbar-track {
+  background:#343a40;
+}
+::-webkit-scrollbar-thumb {
+  background: #fff;
+}
+
+
+.overlay {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background:none;
+  overflow: hidden;
+  width: 100%;
+  height:0;
+  transition: .2s ease;
+}
+
+.titulolan:hover .overlay {
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+}
+
+.oback{
+  background-color:rgba(0, 0, 0, 0.2);
+  height: 100%;
+  width: 100%;
+  filter: blur(20px);
+  -webkit-filter: blur(20px);
+}
+
+.icon {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  width:55px;
+  height:55px;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+
+.aviso{
+  padding-left:5px;
+  color:white;
+  background-color:#343a40;
+}
+
+.avisoclose{
+  right:0;
+  position:absolute;
+  border-radius:30px;
+  background-color:black;
+  color:white;
+}
+
+.carousel-hot{
   height:100%;
-  width:213px;
+  width:100%;
+  position:absolute;
+  background:no-repeat;
+  background-size:100%;
+  background-image: url(https://hdwallpaperim.com/wp-content/uploads/2017/09/07/459936-Rewrite-visual_novel.jpg);
   filter: blur(8px);
   filter: brightness(90%);
   -webkit-filter: blur(8px);
   -webkit-filter: brightness(90%);
-}
-.areaa{
-  width:100%;
-  height:100%;
-}
-.textarea {
-  width:213px;
-  display: block;
-}
-.text {
-  width:213px;
-  color:black;
-  display: block;
+  opacity: 0.75;
 }
 
-button {
-  -webkit-writing-mode: horizontal-tb !important;
-  text-rendering: auto;
-  color: -internal-light-dark(black, white);
-  letter-spacing: normal;
-  word-spacing: normal;
-  text-transform: none;
-  text-indent: 0px;
-  text-shadow: none;
+.carousel-inner{
+  margin: 0 auto;
+  min-width:160px;
+  min-height:90px;
+  max-width:960px;
+  max-height:540px;
+  justify-content:center;
+  display:block;
+  position:relative;
+}
+
+.bar{
+  text-align:center;
+  font-size: 3vw;
+  color:white;
+  margin-top:-45px;
+  padding-left:9px;
+  position:absolute;
+  width:100%;
+  background-color:#212529;
+}
+
+.lancamentos{
+  color: white;
+  font-size: 3.5vh;
+  font-style: normal;
+  font-family: Copperplate;
   text-align: center;
-  cursor: default;
-  font: 400 13.3333px Arial;
+  position: relative;
+  background-color: #212529;
+  width: 100%;
+}
+
+.more{
+  text-align: -webkit-center;
+  margin-top:-10px;
+  padding-bottom:15px;
+  background-color:#212529;
+  height:100%;
+}
+
+.titulolan{
   background:none;
+  height:170px;
+  position:relative;
+  width:285px;
+  margin-left:24px;
+  margin-top:40px;
   border:none;
+}
+
+.imagelan{
+  width:100%;
+  height:100%;
+   filter: blur(15px);
+  filter: brightness(80%);
+  -webkit-filter: blur(15px);
+  -webkit-filter: brightness(80%);
+  opacity: 1s;
+  border-style: solid;
+}
+
+.lanarea{
+  position:relative;
+  display:flex;
+  justify-content:center;
+}
+
+.lanname{
+  width: 100%;
+  color: white;
+  text-align: left;
+  position: absolute;
+  top: -50px;
+  padding-left:10px;
+  font-size: 1rem;
+  font-weight: 200;
+}
+
+.lanepe{
+  width: 100%;
+  color: white;
+  text-align: left;
+  position: absolute;
+  top:-30px;
+  padding-left:10px;
+  font-size: 1rem;
+  font-weight: 200;
+  -webkit-text-stroke: thin;
+}
+
+.time {
+  position: absolute;
+  top: 0;
+  font-size: .8rem;
+  color: #fff;
+  z-index: 2;
+  padding-top: 10px;
+  padding-left: 10px;
+  font-weight: 200;
+}
+
+.areal{
+  display:block;
+  margin:0 auto;
+  width:100%;
+  text-align: -webkit-center;
+  margin-top:10px;
+  overflow-y: auto;
+  height: 650px;
+}
+
+.area{
+  float:left;
+  width:100%;
+  overflow-y: auto;
+  height: 400px;
+  display:flex;
+  justify-content:left;
+  margin-top:50px;
+}
+
+.titulo{
+  color:white;
+  font-size:3.5vh;
+  font-style:normal;
+  font-family:Copperplate;
+  text-align:center;
+  position:relative;
+  background-color:#212529;
+  width:100%;
+}
+
+.novos1{
+  background-color:black;
+  width:100%;
+  border-radius:20px;
+  background:none;
+  position:relative;
+  height:265px;
+  border-block:revert;
+  margin-left:0px;
+  margin-top:20px;
+  border:groove;
+  border-color:black;
+}
+
+.novos{
+  background-color:black;
+  width:100%;
+  border-radius:20px;
+  background:none;
+  position:relative;
+  height:265px;
+  border-block:revert;
+  margin-left:24px;
+  margin-top:20px;
+  border:groove;
+  border-color:black;
+}
+
+.imagenovo{
+  width:168px;
+  height:100%;
+  border-radius:20px;
+}
+
+.areanovo{
+  position:relative;
+  display:flex;
+  justify-content:center;
+}
+
+.textnovo{
+  color:white;
+  font-size:20px;
+  font-style:italic;
+  font-family:Copperplate;
+  text-align:center;
+}
+
+.endbar{
+  width:100%;
+  height: 250px;
+  display:flex;
+  justify-content:center;
+  margin-top:20px;
+  background-color:#2d333a;
+}
+
+.endbar .search{
+  position:relative;
+  margin-top:15px;
+  color:white;
+}
+
+.endbar .search .image{
+  height:25px;
+  width:25px;
+  position:absolute;
+  margin-left:2px;
+}
+
+.creditos{
+  display:flex;
+  justify-content:center;
+}
+
+.creditos .copyrights{
+  font-family:ui-serif;
+  color:#ccc2c2;
+  margin-top:-160px;
+  position:absolute;
+  text-align:center;
+  font-size:3vh;
+}
+
+.creditos .inform{
+  font-family:ui-serif;
+  color:#ccc2c2;
+  margin-top:-140px;
+  position:absolute;
+  text-align:center;
+  font-size:3vh;
 }
