@@ -36,6 +36,6 @@ body{
 
 @keyframes move {
   0%   {top:0px;}
-  50%  {top:20px;}
+  50%  {top:40px;}
   100% {top:0px;}
 }
