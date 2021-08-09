@@ -68,7 +68,11 @@ function checkdata(day,month,year,hour,minutes){
     }
   }else{
     if(month==rmonth && year==ryear){
-      return rday-day+` dias atrás`;
+      if(rday-day==1){
+       return 24-(rhour-hour)+` horas atrás`; 
+      }else{
+       return rday-day+` dias atrás`;
+      }
     }else{
       if(year==ryear){
         return rmonth-month+` meses atrás`;
