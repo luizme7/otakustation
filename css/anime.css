@@ -1,3 +1,50 @@
+.imagelogo{
+  height:65px;
+  width:65px;
+  padding-top: 2%;
+  top:0;
+  left:0
+}
+
+.navbar{
+  height: 75px;
+  width: 100%;
+  display: flex;
+  background-color: #212529;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.animesp{
+  color: white;
+  text-decoration: none;
+  margin-left: 96px;
+  padding-top: 30px;
+  position: absolute;
+  width: 10px;
+  display: block;
+}
+
+.searchp{
+  right:15px;
+  padding-top: 30px;
+  position: absolute;
+  margin: 0 auto;
+  display: block;
+}
+
+.details{
+  width:100%;
+  height:100%;
+  position:absolute;
+  left: 0;
+}
+
+.divider{
+  bottom:0
+}
+
 body{
   background-color:#343a40;
 }
