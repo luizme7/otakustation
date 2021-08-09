@@ -19,7 +19,7 @@
 .animesp{
   color: white;
   text-decoration: none;
-  margin-left: 86px;
+  margin-left: 96px;
   padding-top: 30px;
   position: absolute;
   width: 10px;
@@ -38,6 +38,7 @@
   width:100%;
   height:100%;
   position:absolute;
+  left: 0;
 }
 
 .divider{
