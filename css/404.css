@@ -17,11 +17,14 @@ body{
   -o-animation:      increase 3s; 
   animation:         increase 3s; 
   animation-fill-mode: forwards;
+  position: absolute;
+  left: 0;
+  top: 0;
 }
 
 @keyframes increase {
     100% {
-        width: 100%;
+        width: 99%;
     }
 }
 
