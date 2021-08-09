@@ -154,6 +154,10 @@ body {
   background-color:#212529;
 }
 
+.bartitle{
+  padding-top:20px;
+}
+
 .lancamentos{
   color: white;
   font-size: 3.5vh;
