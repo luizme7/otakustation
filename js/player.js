@@ -172,7 +172,6 @@ function listaep(anime)
     var video = document.getElementsByClassName('logo-container')[0]
     
     var checkExist = setInterval(function() {
-      if(playeratual=="nativo"){
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem("nativovolume")){
               if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
@@ -184,6 +183,7 @@ function listaep(anime)
               }
             }
           }
+      if(playeratual=="nativo"){
         if(!nativof()==""){
           if(document.getElementById('nativovideo')){
             if(document.getElementById('nativovideo').hasAttribute('display')==false){
