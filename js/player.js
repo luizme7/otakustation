@@ -2,8 +2,6 @@ var playeratual = localStorage.getItem("playeratual")
 var volume = localStorage.getItem("nativovolume")
 if(!volume){
   localStorage.setItem("nativovolume",1)
-}else{
-  document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
 }
 function includeHTML() {
     var elmnt = document.getElementById('animepage')
@@ -172,7 +170,7 @@ function listaep(anime)
     }
     document.getElementById('videomega').src = videoid()+"?autoplay=0&fs=1&iv_load_policy=3&showinfo=0&rel=0&cc_load_policy=0&start=0"
     var video = document.getElementsByClassName('logo-container')[0]
-    
+    var auded = false
     var checkExist = setInterval(function() {
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem("nativovolume")){
@@ -180,6 +178,10 @@ function listaep(anime)
                 console.log("A");
               }else{
                console.log("B")
+               if(auded==false){
+                auded=true;
+                document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
+               }
                localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
               }
             }
