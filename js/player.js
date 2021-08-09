@@ -2,6 +2,8 @@ var playeratual = localStorage.getItem("playeratual")
 var volume = localStorage.getItem("nativovolume")
 if(!volume){
   localStorage.setItem("nativovolume",1)
+}else{
+  document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
 }
 function includeHTML() {
     var elmnt = document.getElementById('animepage')
@@ -178,7 +180,6 @@ function listaep(anime)
                 console.log("A");
               }else{
                console.log("B")
-               document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
                localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
               }
             }
