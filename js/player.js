@@ -170,7 +170,7 @@ function listaep(anime)
     }
     document.getElementById('videomega').src = videoid()+"?autoplay=0&fs=1&iv_load_policy=3&showinfo=0&rel=0&cc_load_policy=0&start=0"
     var video = document.getElementsByClassName('logo-container')[0]
-    var auded = false
+    var auded = false;
     var checkExist = setInterval(function() {
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem("nativovolume")){
