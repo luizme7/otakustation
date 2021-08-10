@@ -62,7 +62,15 @@ function checkdata(day,month,year,hour,minutes){
         return rminutes-minutes+` minutos atrás`;
       }
     }else{
-     return rhour-hour+` horas atrás`; 
+     if(rhour-hour>0 && rminutes==minutes){
+      return `1 hora atrás`;
+     }else{
+      if(rhour-hour>1){
+       return (rhour-hour)-1+` horas atrás`;
+      }else{
+       return rminutes-minutes+` minutos atrás`;
+      }
+     }
     }
   }else{
     if(month==rmonth && year==ryear){
