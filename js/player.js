@@ -213,31 +213,34 @@ function listaep(anime)
         }
        }else{
          if(playeratual=="mega"){
-           if(document.getElementById('videomega')){
-             if(document.getElementById('videomega').hasAttribute('display')==false){
-              document.getElementById('videomega').style.display="block";
-              if(document.getElementById('nativovideo')){
-                document.getElementById('nativovideo').pause()
-                document.getElementById('nativovideo').style.display = "none";
-              }
-              document.getElementById('nativo_container__videoelement').style.display = "none";
-              document.getElementById('playerb2').style.borderColor = "white";
-              document.getElementById('playerb1').style.borderColor = "black";
-            }else{
-              if(videoid()=="https://mega.nz/embed/"){
+           if(videoid()=="https://mega.nz/embed/"){
+           }else{
+             if(document.getElementById('videomega')){
+               if(document.getElementById('videomega').hasAttribute('display')==false){
+                document.getElementById('videomega').style.display="block";
+                if(document.getElementById('nativovideo')){
+                  document.getElementById('nativovideo').pause()
+                  document.getElementById('nativovideo').style.display = "none";
+                }
+                document.getElementById('nativo_container__videoelement').style.display = "none";
+                document.getElementById('playerb2').style.borderColor = "white";
+                document.getElementById('playerb1').style.borderColor = "black";
               }else{
-                if(document.getElementById('videomega').style.display=="none"){
-                  document.getElementById('videomega').style.display="block";
-                  if(document.getElementById('nativovideo')){
-                    document.getElementById('nativovideo').pause()
-                    document.getElementById('nativovideo').style.display = "none";
+                if(videoid()=="https://mega.nz/embed/"){
+                }else{
+                  if(document.getElementById('videomega').style.display=="none"){
+                    document.getElementById('videomega').style.display="block";
+                    if(document.getElementById('nativovideo')){
+                      document.getElementById('nativovideo').pause()
+                      document.getElementById('nativovideo').style.display = "none";
+                    }
+                    document.getElementById('nativo_container__videoelement').style.display = "none";
+                    document.getElementById('playerb2').style.borderColor = "white";
+                    document.getElementById('playerb1').style.borderColor = "black";
                   }
-                  document.getElementById('nativo_container__videoelement').style.display = "none";
-                  document.getElementById('playerb2').style.borderColor = "white";
-                  document.getElementById('playerb1').style.borderColor = "black";
                 }
               }
-            }
+             }
            }
            
          }
