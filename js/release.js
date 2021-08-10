@@ -82,7 +82,7 @@ function checkdata(day,month,year,hour,minutes){
        if(rminutes>minutes || rminutes==minutes){
         return 24-(hour-rhour)+` horas atrás`;
        }else{
-        return 24-((rhour-hour)-1)+` horas atrás`;
+        return 24-((hour-rhour)-1)+` horas atrás`;
        }
       }else{
        return rday-day+` dias atrás`;
