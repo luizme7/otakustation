@@ -1,5 +1,4 @@
 var news = includeHTML();
-
 function includeHTML() {
  var file = "https://otakustation.cf/json/anime.json";
     xhttp = new XMLHttpRequest();
@@ -67,7 +66,11 @@ function checkdata(day,month,year,hour,minutes){
     }
   }else{
     if(month==rmonth && year==ryear){
-      return rday-day+` dias atrás`;
+      if(rday-day==1&&24-(hour-rhour)<25){
+       return 24-(hour-rhour)+` horas atrás`; 
+      }else{
+       return rday-day+` dias atrás`;
+      }
     }else{
       if(year==ryear){
         return rmonth-month+` meses atrás`;
