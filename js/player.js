@@ -38,7 +38,7 @@ function listaep(anime)
       var nativob = document.getElementById('playerb1')
       var mega = document.getElementById('videomega')
       var nativo = document.getElementById('nativovideo')
-      if(nativof()==""){
+      if(nativof()=="" || videoid()=="https://mega.nz/embed/"){
         alert("Este video não tem outros players!")
       }else{
         if(player=="mega"){
