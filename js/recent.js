@@ -64,12 +64,28 @@ function checkdata(day,month,year,hour,minutes){
         return rminutes-minutes+` minutos atrás`;
       }
     }else{
-     return rhour-hour+` horas atrás`; 
+     if(rhour-hour>0 && (rminutes==minutes || rminutes>minutes)){
+      return `1 hora atrás`;
+     }else{
+      if(rhour-hour>1){
+       if(rminutes>minutes || rminutes==minutes){
+        return rhour-hour+` horas atrás`;
+       }else{
+        return (rhour-hour)-1+` horas atrás`;
+       }
+      }else{
+       return `1 hora atrás`;
+      }
+     }
     }
   }else{
     if(month==rmonth && year==ryear){
       if(rday-day==1&&24-(hour-rhour)<25){
-       return 24-(hour-rhour)+` horas atrás`; 
+       if(rminutes>minutes || rminutes==minutes){
+        return 24-(hour-rhour)+` horas atrás`;
+       }else{
+        return 24-((hour-rhour)+1)+` horas atrás`;
+       }
       }else{
        return rday-day+` dias atrás`;
       }
