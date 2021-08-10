@@ -642,6 +642,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/sonny-boy",
       "format":"Anime"
+    },
+    
+    {
+      "id":25,
+      "name":"Idoly Pride",
+      "altname":"",
+      "data":"10 de janeiro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628609160/animes/icon/idoly-pride-icon_gwtnec.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/idoly-pride",
+      "format":"Anime"
     }
   ]
 }
