@@ -72,8 +72,8 @@ function desenhar(){
 function animename(name)
 {
   var checked = name;
-  if(name.length > 28){
-    checked = name.substring(0,28)+".."
+  if(name.length > 23){
+    checked = name.substring(0,23)+".."
   }
   return checked
 }
