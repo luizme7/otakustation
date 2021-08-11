@@ -726,6 +726,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/cheat-kusushi-no-slow-life-isekai-ni-tsukurou-drugstore",
       "format":"Anime"
+    },
+    
+    {
+      "id":28,
+      "name":"Love Live! Superstar!!",
+      "altname":"",
+      "data":"11 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628697479/animes/icon/love-live-superstar-icon_hvmd5z.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/love-live-superstar",
+      "format":"Anime"
     }
   ]
 }
