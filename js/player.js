@@ -175,9 +175,7 @@ function listaep(anime)
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem("nativovolume")){
               if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
-                console.log("A");
               }else{
-               console.log("B");
                if(auded==false){
                 auded=true;
                 document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
