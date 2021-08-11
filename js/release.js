@@ -85,10 +85,18 @@ function checkdata(day,month,year,hour,minutes){
         return 24-((hour-rhour)+1)+` horas atrás`;
        }
       }else{
-        if(rday-day>0 && (rminutes>minutes || rminutes==minutes) && (rhour>hour || rhour==hour)){
-        return rday-day+` dias atrás`;
+       if(rday-day>0 && (rminutes>minutes || rminutes==minutes) && (rhour>hour || rhour==hour)){
+        if(rday-day==1){
+         return `1 dia atrás`;
+        }else{
+         return rday-day+` dias atrás`;
+        }
        }else{
-        return (rday-day)-1+` dias atrás`;
+        if(rday-day==1){
+         return `1 dia atrás`;
+        }else{
+         return (rday-day)-1+` dias atrás`;
+        }
        }
       }
     }else{
