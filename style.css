@@ -1,3 +1,7 @@
+.navbar-brand{
+  z-index:1;
+}
+
 .imagelogo{
   height:65px;
   width:65px;
