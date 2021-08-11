@@ -90,7 +90,7 @@ function checkdata(day,month,year,hour,minutes){
        if(rday-day>0 && (rminutes>minutes || rminutes==minutes)){
         return rday-day+` dias atrás`;
        }else{
-        return (rday-day)-1` dias atrás`;
+        return (rday-day)-1+` dias atrás`;
        }
       }
     }else{
