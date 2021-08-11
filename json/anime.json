@@ -768,6 +768,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/love-live-superstar",
       "format":"Anime"
+    },
+    
+    {
+      "id":29,
+      "name":"Takt Op. Destiny",
+      "altname":"",
+      "data":"6 de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628713580/animes/icon/takt-op-destiny-icon_uuub52.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/takt-op-destiny",
+      "format":"Anime"
     }
   ]
 }
