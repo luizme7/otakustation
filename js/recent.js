@@ -88,7 +88,11 @@ function checkdata(day,month,year,hour,minutes){
        }
       }else{
        if(rday-day>0 && (rminutes>minutes || rminutes==minutes) && (rhour>hour || rhour==hour)){
-        return rday-day+` dias atrás`;
+        if(rday-day==1){
+         return `1 dia atrás`;
+        }else{
+         return rday-day+` dias atrás`;
+        }
        }else{
         if(rday-day==1){
          return `1 dia atrás`;
