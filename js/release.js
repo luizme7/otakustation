@@ -63,7 +63,7 @@ function checkdata(day,month,year,hour,minutes){
       }
     }else{
      if(rhour-hour>0 && (rminutes==minutes || rminutes>minutes)){
-      return `1 hora atrás`;
+      return rhour-hour+` horas atrás`;
      }else{
       if(rhour-hour>1){
        if(rminutes>minutes || rminutes==minutes){
