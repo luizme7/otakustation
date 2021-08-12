@@ -150,6 +150,11 @@
 </body>
   
   <script>
+      if (window.scrollY) {
+         window.scroll(0, 0);  // reinicia a posição do scroll para a posição superior esquerda do documento.
+      }
+
+      window.scrollByPages(1);
       if(localStorage.getItem("aviso")){
         var value = localStorage.getItem("aviso");
         if(document.getElementById(value)){
