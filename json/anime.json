@@ -866,6 +866,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/heion-sedai-no-idaten-tachi",
       "format":"Anime"
+    },
+    
+    {
+      "id":31,
+      "name":"Uramichi Oniisan",
+      "altname":"うらみちお兄さん",
+      "data":"6 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628803108/animes/icon/uramichi-oniisan-thumb_fmymnv.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/uramichi-oniisan",
+      "format":"Anime"
     }
   ]
 }
