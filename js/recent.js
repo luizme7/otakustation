@@ -74,7 +74,7 @@ function checkdata(day,month,year,hour,minutes){
         return (rhour-hour)-1+` horas atrás`;
        }
       }else{
-       return `1 hora atrás`;
+        return rminutes-minutes+` minutos atrás`;
       }
      }
     }
