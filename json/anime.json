@@ -824,6 +824,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/takt-op-destiny",
       "format":"Anime"
+    },
+    
+    {
+      "id":30,
+      "name":"Heion Sedai no Idaten-tachi",
+      "altname":"Idaten Deities in the Peaceful Generation",
+      "data":"22 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628788898/animes/icon/heion-sedai-no-idaten-tachi-icon_gtomzn.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/heion-sedai-no-idaten-tachi",
+      "format":"Anime"
     }
   ]
 }
