@@ -97,14 +97,14 @@ function checkdata(day,month,year,hour,minutes){
         if(rday-day==1){
          return `1 dia atrás`;
         }else{
-         if(rminutes>minutes || rminutes==minutes){
-          if(rhour>hour || rhour==hour){
-           return rday-day+` dias atrás`;
+         if(rhour-hour>0 || rhour-hour==0){
+          if(rminutes-minutes>0 || rminutes-minutes==0){
+           return rday-day+` dias atrás0`;
           }else{
-           return (rday-day)-1+` dias atrás`;
+           return (rday-day)-1+` dias atrás1`;
           }
          }else{
-          return (rday-day)-1+` dias atrás`;
+          return (rday-day)-1+` dias atrás2`;
          }
         }
        }
