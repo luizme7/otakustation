@@ -489,6 +489,20 @@
       "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru",
       "mega":"AnQTAKQS#Hrzn-Lb-077PXEY3oN3ym6v0eRLsaIBSfe6lovc_MDs",
       "nativo":""
+    },
+    {
+      "name":"Kanojo mo Kanojo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628894208/animes/thumb/kanojo-mo-kanojo-thumb_eb7fip.jpg",
+      "day":"13",
+      "month":"8",
+      "year":"2021",
+      "hour":"19",
+      "minute":"30",
+      "ep":"7",
+      "season":"1",
+      "url":"kanojo-mo-kanojo",
+      "mega":"0vQjHIhb#NuBL5gaadWYHzeIyYJTpftumz13ysBd78vy7zjqo_QI",
+      "nativo":""
     }
     
 
@@ -978,6 +992,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/kimetsu-no-yaiba-movie-mugen-ressha-hen",
       "format":"Filme"
+    },
+    
+    {
+      "id":35,
+      "name":"Kanojo mo Kanojo",
+      "altname":"",
+      "data":"3 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628894172/animes/icon/kanojo-mo-kanojo-icon_gth647.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kanojo-mo-kanojo",
+      "format":"Anime"
     }
   ]
 }
