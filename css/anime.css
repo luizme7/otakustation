@@ -67,13 +67,12 @@ body{
 
 .ep{
   background-color:#343a40;
-  width:90vw;
-  border-radius:20px;
+  width:100%;
   position:relative;
   height:auto;
   display:block;
   margin:auto;
-  margin-top:30px;
+  margin-top:2px;
   color:white;
   text-align:left;
   padding-left:35px;
@@ -158,10 +157,8 @@ body{
   text-align:center;
   width:100%;
   border-color:white;
-  margin-left:10px;
   color:white;
   background-color:#343a40;
-  border-radius:10px;
 }
 
 .pagebutton1{
