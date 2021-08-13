@@ -894,6 +894,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/uramichi-oniisan",
       "format":"Anime"
+    },
+    
+    {
+      "id":32,
+      "name":"Demon Slayer",
+      "altname":"Kimetsu no Yaiba",
+      "data":"6 de abril de 2019",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628850622/animes/icon/Kimetsu-no-Yaiba-thumb_flczqg.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/demon-slayer",
+      "format":"Anime"
     }
   ]
 }
