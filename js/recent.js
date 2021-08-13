@@ -88,7 +88,6 @@ function checkdata(day,month,year,hour,minutes){
        }
       }else{
        if(rday-day>0 && (rminutes>minutes || rminutes==minutes) && (rhour>hour || rhour==hour)){
-        console.log("A");
         if(rday-day==1){
          return `1 dia atrás`;
         }else{
@@ -98,7 +97,7 @@ function checkdata(day,month,year,hour,minutes){
         if(rday-day==1){
          return `1 dia atrás`;
         }else{
-         return (rday-day)-1+` dias atrás2`;
+         return (rday-day)-1+` dias atrás`;
         }
        }
       }
