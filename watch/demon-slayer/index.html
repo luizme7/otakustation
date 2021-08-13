@@ -87,6 +87,7 @@
       
   <div class="pages">
     <button class="pagebutton1" id="pagebutton1" onclick="pagina('1')">Pag.1</button>
+    <button class="pagebutton2" id="pagebutton2" onclick="pagina('2')">Pag.2</button>
   </div>
   <div class="current">
     <label class="currentpage" id="currentpage">Pag.1</label>
@@ -132,6 +133,8 @@
     <button class="ep" id="14" onclick="redirecionar('nh90zLbS#_ie54hLWdWPk3C2VaUNCGuMYaocRLMOplyS9sMklU8I','Demon Slayer - S1 Episódio 14','','14')">
       <label style="position:relative;margin-top:10px"><strong>S1 Episódio 14</strong></label>
      </button>
+    </div>
+   <div class="pag2" id="pag2">
     <button class="ep" id="13" onclick="redirecionar('OhVVVKiD#wgBywhkdfFUjprgotDG8FOvtZKB-6MGAq9M-e3acfw0','Demon Slayer - S1 Episódio 13','','13')">
       <label style="position:relative;margin-top:10px"><strong>S1 Episódio 13</strong></label>
      </button>
@@ -184,10 +187,21 @@
           var current = document.getElementById('currentpage')
           var pag1 = document.getElementById('pag1')
           var pagb1 = document.getElementById('pagebutton1')
+          var pag2 = document.getElementById('pag2')
+          var pagb2 = document.getElementById('pagebutton2')
           if(pag==1){
             pag1.style.display = "block";
+            pag2.style.display = "none";
             pagb1.style.borderColor = "white";
+            pagb2.style.borderColor = "black";
             current.innerHTML = 'Pag.1'
+          }
+          if(pag==2){
+            pag1.style.display = "none";
+            pag2.style.display = "block";
+            pagb1.style.borderColor = "black";
+            pagb2.style.borderColor = "white";
+            current.innerHTML = 'Pag.2'
           }
         }
         function redirecionar(id,title,nativo,ep)
