@@ -950,6 +950,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/demon-slayer",
       "format":"Anime"
+    },
+    
+    {
+      "id":33,
+      "name":"Neon Genesis Evangelion",
+      "altname":"Evangelion",
+      "data":"1995",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628877151/animes/icon/neon-genesis-evangelion-icon_xtpoco.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/neon-genesis-evangelion",
+      "format":"Anime"
     }
   ]
 }
