@@ -88,6 +88,7 @@ function checkdata(day,month,year,hour,minutes){
        }
       }else{
        if(rday-day>0 && (rminutes>minutes || rminutes==minutes) && (rhour>hour || rhour==hour)){
+        console.log("A");
         if(rday-day==1){
          return `1 dia atrás`;
         }else{
@@ -97,15 +98,7 @@ function checkdata(day,month,year,hour,minutes){
         if(rday-day==1){
          return `1 dia atrás`;
         }else{
-         if(rhour-hour>0 || rhour-hour==0){
-          if(rminutes-minutes>0 || rminutes-minutes==0){
-           return rday-day+` dias atrás0`;
-          }else{
-           return (rday-day)-1+` dias atrás1`;
-          }
-         }else{
-          return (rday-day)-1+` dias atrás2`;
-         }
+         return (rday-day)-1+` dias atrás2`;
         }
        }
       }
