@@ -531,6 +531,48 @@
       "url":"bokutachi-no-remake",
       "mega":"Qr5xgQzZ#KunpK4qFnTkTYQj9S7vPkYJ0-brfBmkZwWf4vmWYBZk",
       "nativo":""
+    },
+    {
+      "name":"D_Cide Traumerei the Animation",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628966601/animes/thumb/d-cide-traumerei-the-animation-thumb_u0r7sq.jpg",
+      "day":"14",
+      "month":"8",
+      "year":"2021",
+      "hour":"15",
+      "minute":"30",
+      "ep":"6",
+      "season":"1",
+      "url":"d-cide-traumerei-the-animation",
+      "mega":"V6YliQLI#ipzv7m0TaWjIAJpX6bvQ32myCbg3JUJtgywdjoSEwYY",
+      "nativo":""
+    },
+    {
+      "name":"Jahy-sama wa Kujikenai!",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628365611/animes/thumb/jahy-sama-thumb_gsi81p.jpg",
+      "day":"14",
+      "month":"8",
+      "year":"2021",
+      "hour":"15",
+      "minute":"30",
+      "ep":"3",
+      "season":"1",
+      "url":"jahy-sama-wa-kujikenai",
+      "mega":"NqwmRJiQ#0StscYsjRGd0BKGmJfS2B3TMdL0gIZCQFji2sexYUkc",
+      "nativo":""
+    },
+    {
+      "name":"Tokyo Revengers",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628356943/animes/thumb/tokyo-revengers-thumb_tbuq0i.jpg",
+      "day":"14",
+      "month":"8",
+      "year":"2021",
+      "hour":"16",
+      "minute":"15",
+      "ep":"19",
+      "season":"1",
+      "url":"tokyo-revengers",
+      "mega":"FihxzAZT#PG-ueMnL2OPUqM6PRStFm1jFS3vPHL1f1ypq1D9HDTY",
+      "nativo":""
     }
     
 
@@ -1048,6 +1090,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/akame-ga-kill",
+      "format":"Anime"
+    },
+    
+    {
+      "id":37,
+      "name":"D_Cide Traumerei the Animation",
+      "altname":"DCTM",
+      "data":"10 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628966469/animes/icon/d-cide-traumerei-the-animation-icon_itwkg5.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/d-cide-traumerei-the-animation",
       "format":"Anime"
     }
   ]
