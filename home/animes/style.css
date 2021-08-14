@@ -21,10 +21,30 @@
   top: 0;
 }
 
+.homep{
+  color: rgb(179, 173, 173);
+  text-decoration: none;
+  margin-left: 96px;
+  padding-top: 30px;
+  position: absolute;
+  width: 10px;
+  display: block;
+}
+
 .animesp{
   color: white;
   text-decoration: none;
-  margin-left: 96px;
+  margin-left: 146px;
+  padding-top: 30px;
+  position: absolute;
+  width: 10px;
+  display: block;
+}
+
+.discordp{
+  color: rgb(179, 173, 173);
+  text-decoration: none;
+  margin-left: 206px;
   padding-top: 30px;
   position: absolute;
   width: 10px;
