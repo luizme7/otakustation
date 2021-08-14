@@ -573,6 +573,20 @@
       "url":"tokyo-revengers",
       "mega":"FihxzAZT#PG-ueMnL2OPUqM6PRStFm1jFS3vPHL1f1ypq1D9HDTY",
       "nativo":""
+    },
+    {
+      "name":"Kageki Shoujo!!",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628973614/animes/thumb/kageki-shoujo-thumb_bi0ylr.jpg",
+      "day":"14",
+      "month":"8",
+      "year":"2021",
+      "hour":"17",
+      "minute":"15",
+      "ep":"7",
+      "season":"1",
+      "url":"kageki-shoujo",
+      "mega":"M3xQ2STR#eyOQ-ekXW-yxueMeoJhOTFsALTzUk0aD9aYtba-5Cts",
+      "nativo":""
     }
     
 
@@ -1104,6 +1118,34 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/d-cide-traumerei-the-animation",
+      "format":"Anime"
+    },
+    
+    {
+      "id":38,
+      "name":"Kanojo, Okarishimasu",
+      "altname":"Rent-a-Girlfriend",
+      "data":"2020",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628971354/animes/icon/kanojo-okarishimasu-icon_xythbk.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kanojo-okarishimasu",
+      "format":"Anime"
+    },
+    
+    {
+      "id":39,
+      "name":"Kageki Shoujo!!",
+      "altname":"",
+      "data":"4 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628972740/animes/icon/kageki-shoujo-icon_ids090.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kageki-shoujo",
       "format":"Anime"
     }
   ]
