@@ -1147,6 +1147,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/kageki-shoujo",
       "format":"Anime"
+    },
+    
+    {
+      "id":40,
+      "name":"Magia Record: Mahou Shoujo Madoka☆Magica Gaiden (TV)",
+      "altname":"Puella Magi Madoka Magica Side Story: Magia Record (TV)",
+      "data":"2020",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628975555/animes/icon/magia-record-mahou-shoujo-madoka%E2%98%86magica-gaiden-tv-icon_higwh4.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/magia-record-mahou-shoujo-madoka☆magica-gaiden-tv",
+      "format":"Anime"
     }
   ]
 }
