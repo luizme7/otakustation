@@ -1006,6 +1006,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/kanojo-mo-kanojo",
       "format":"Anime"
+    },
+    
+    {
+      "id":36,
+      "name":"Akame ga Kill",
+      "altname":"",
+      "data":"2014",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628901924/animes/icon/akame-ga-kill-icon_ilarmh.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/akame-ga-kill",
+      "format":"Anime"
     }
   ]
 }
