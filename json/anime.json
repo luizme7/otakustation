@@ -629,6 +629,34 @@
       "url":"tantei-wa-mou-shindeiru",
       "mega":"0ioGlQza#OEhExTq1er1bFKKQkHuywvFRnQxism10hNfhu3DgRSw",
       "nativo":""
+    },  
+    {
+      "name":"Kaizoku Oujo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629053588/animes/thumb/kaizoku-oujo-thumb_af9owr.jpg",
+      "day":"15",
+      "month":"8",
+      "year":"2021",
+      "hour":"16",
+      "minute":"00",
+      "ep":"1",
+      "season":"1",
+      "url":"kaizoku-oujo",
+      "mega":"",
+      "nativo":"ag5eba65z"
+    },  
+    {
+      "name":"Kaizoku Oujo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629053588/animes/thumb/kaizoku-oujo-thumb_af9owr.jpg",
+      "day":"15",
+      "month":"8",
+      "year":"2021",
+      "hour":"16",
+      "minute":"00",
+      "ep":"2",
+      "season":"1",
+      "url":"kaizoku-oujo",
+      "mega":"",
+      "nativo":"vvjr83nht"
     }
     
 
@@ -1202,6 +1230,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/magia-record-mahou-shoujo-madoka☆magica-gaiden-tv",
+      "format":"Anime"
+    },
+    
+    {
+      "id":41,
+      "name":"Kaizoku Oujo",
+      "altname":"Fena: Pirate Princess",
+      "data":"14 de agosto de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629053034/animes/icon/kaizoku-oujo-icon_kjj5pz.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kaizoku-oujo",
       "format":"Anime"
     }
   ]
