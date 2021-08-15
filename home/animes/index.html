@@ -55,7 +55,7 @@
 <hr class="mr-2" style="color:white;margin-top:12px">
   <label class="inform">Usúarios,
     <div>
-    o site atualmente trata-se de um projeto, tenha consiência disto!
+    o site atualmente está sendo projetado, tenha consiência disto!
     </div>
     <div>
       <strong>Por quê?</strong>
@@ -66,7 +66,23 @@
   </label>
 <hr class="mr-2" style="color:white;margin-top:10px">
 </div>
-  
+<div class="aviso" id="aviso#2" style="color:white;background-color: #343a40">
+  <button class="avisoclose" onclick="aviso('aviso#2')">X</button>
+<hr class="mr-2" style="color:white;margin-top:12px">
+  <label class="inform">Usúarios,
+    <div>
+    precisamos de uploaders, entrem em contato pelo Discord.
+    </div>
+    <div>
+      <strong>O que ganho?</strong>
+      <div>
+        O site "atualmente" não tem ganhos, portanto estará apenas ajudando.
+      </div>
+    </div>
+  </label>
+<hr class="mr-2" style="color:white;margin-top:10px">
+</div>
+
 <div id="carouselHot" class="carousel slide" data-bs-ride="carousel" style="margin-top:0px">
 <div class="bar"></div>
   <div class="carousel-indicators">
@@ -161,14 +177,37 @@
       window.scroll(0, 0);
       if(localStorage.getItem("aviso")){
         var value = localStorage.getItem("aviso");
-        if(document.getElementById(value)){
-          document.getElementById(value).remove();
+        if(value=="aviso#1"){
+          document.getElementById("aviso#1").remove();
+        }
+        if(value=="aviso#3"){
+          document.getElementById("aviso#2").remove();
+        }
+        if(value=="aviso#2"){
+          document.getElementById("aviso#1").remove();
+          document.getElementById("aviso#2").remove();
         }
       }
       function aviso(avisoid)
       {
-        localStorage.setItem("aviso",avisoid);
-        document.getElementById(avisoid).remove();
+        if(!document.getElementById("aviso#1")){
+          localStorage.setItem("aviso","aviso#2");
+          document.getElementById("aviso#2").remove();
+        }else{
+          if(!document.getElementById("aviso#2")){
+            localStorage.setItem("aviso","aviso#2");
+            document.getElementById("aviso#1").remove();
+          }else{
+            if(avisoid=="aviso#1"){
+              localStorage.setItem("aviso","aviso#1");
+              document.getElementById("aviso#1").remove();
+            }
+            if(avisoid=="aviso#2"){
+              localStorage.setItem("aviso","aviso#3");
+              document.getElementById("aviso#2").remove();
+            }
+          }
+        }
       }
       function anime(id)
       {
