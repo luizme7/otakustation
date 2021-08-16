@@ -278,7 +278,10 @@
                                 content_dom.style.height = '75%';
                                 content_dom.style.minWidth = '100%';
                                 content_dom.style.minHeight = '35px';
-                                content_dom.style.border = 'none';
+                                content_dom.style.border = 'solid';
+                                content_dom.style.borderTopLeftRadius = '25px';
+                                content_dom.style.borderTopRightRadius = '25px"';
+                                content_dom.style.borderColor = '#9a9a9a';
                                 content_dom.className = "nativovideo";
                                 content_dom.id = "nativovideo";
                                 var video = content_dom;document.addEventListener ('keypress', (event) => {const keyName = event.key; if(keyName=="f"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){if(video.requestFullscreen) video.requestFullscreen();else if(video.webkitRequestFullscreen) video.webkitRequestFullscreen();else if(video.msRequestFullScreen) video.msRequestFullScreen();}}if(keyName=="4"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){video.currentTime=video.currentTime-10;}}if(keyName=="5"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){video.pause();}else{if(video.currentTime > 0 && video.paused && !video.ended && video.readyState > 2){video.play();}}}if(keyName=="m"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){if(video.muted) {video.muted=false;} else {video.muted=true;}}}if(keyName=="6"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){video.currentTime=video.currentTime+10;}}});
