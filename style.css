@@ -1,9 +1,100 @@
+.lancamentos{
+  margin-top: 10px;
+  color: white;
+  font-size: 3.5vh;
+  font-style: normal;
+  font-family: Copperplate;
+  text-align: center;
+  position: relative;
+  background-color: #212529;
+  width: 100%;
+}
+
+.more{
+  text-align: -webkit-center;
+  margin-top:-10px;
+  padding-bottom:15px;
+  background-color:#212529;
+  height:100%;
+}
+
+.titulolan{
+  background:none;
+  height:170px;
+  position:relative;
+  width:285px;
+  margin-left:24px;
+  margin-top:40px;
+  border:none;
+}
+
+.imagelan{
+  width:100%;
+  height:100%;
+   filter: blur(15px);
+  filter: brightness(80%);
+  -webkit-filter: blur(15px);
+  -webkit-filter: brightness(80%);
+  opacity: 1s;
+  border-style: solid;
+}
+
+.lanarea{
+  position:relative;
+  display:flex;
+  justify-content:center;
+}
+
+.lanname{
+  width: 100%;
+  color: white;
+  text-align: left;
+  position: absolute;
+  top: -50px;
+  padding-left:10px;
+  font-size: 1rem;
+  font-weight: 200;
+}
+
+.lanepe{
+  width: 100%;
+  color: white;
+  text-align: left;
+  position: absolute;
+  top:-30px;
+  padding-left:10px;
+  font-size: 1rem;
+  font-weight: 200;
+  -webkit-text-stroke: thin;
+}
+
+.time {
+  position: absolute;
+  top: 0;
+  font-size: .8rem;
+  color: #fff;
+  z-index: 2;
+  padding-top: 10px;
+  padding-left: 10px;
+  font-weight: 200;
+}
+
+.areal{
+  display:block;
+  margin:0 auto;
+  width:100%;
+  text-align: -webkit-center;
+  margin-top:10px;
+  overflow-y: auto;
+  height: 650px;
+}
+
 .days{
   margin-top: 40px;
   position: absolute;
 }
 
-.more{
+.morel{
   background-size: 14px;background-position: 10px 7px;background-repeat: no-repeat;background-color: #212529;border: 1px solid #000;color: white;padding: 5px 10px 10px 30px;border-radius: 0 0 10px;width: 195px;display: block;height:40px;position:absolute;margin-top:240px;left:0;text-decoration: none;
 }
 
