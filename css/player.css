@@ -101,8 +101,8 @@
 .nativovideo{
   display:block;
   border: solid;
-  border-top-left-radius: 25px;
-  border-top-right-radius: 25px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
   border-color: #9a9a9a;
 }
 
@@ -124,8 +124,8 @@
   margin-top:20px;
   background-color:#343a40;
   border: solid;
-  border-top-left-radius: 25px;
-  border-top-right-radius: 25px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
   border-color: #9a9a9a;
 }
 
@@ -134,8 +134,8 @@
   margin:auto;
   background-color:#343a40;
   border: solid;
-  border-top-left-radius: 25px;
-  border-top-right-radius: 25px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
   border-color: #9a9a9a;
 }
 

@@ -279,8 +279,8 @@
                                 content_dom.style.minWidth = '100%';
                                 content_dom.style.minHeight = '35px';
                                 content_dom.style.border = 'solid';
-                                content_dom.style.borderTopLeftRadius = '25px';
-                                content_dom.style.borderTopRightRadius = '25px"';
+                                content_dom.style.borderTopLeftRadius = '5px';
+                                content_dom.style.borderTopRightRadius = '5px"';
                                 content_dom.style.borderColor = '#9a9a9a';
                                 content_dom.className = "nativovideo";
                                 content_dom.id = "nativovideo";
