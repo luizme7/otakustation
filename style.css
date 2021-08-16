@@ -1,5 +1,6 @@
 .lancamentos{
-  margin-top: calc((35px - 2vw) + 5vh);
+  margin-top: calc((40px - 1.9vw) + 5vh);
+  background-color: #212529;
   color: white;
   font-size: 3.5vh;
   font-style: normal;
@@ -14,6 +15,7 @@
   margin-top:0px;
   padding-bottom:15px;
   height:100%;
+  background-color: #212529;
 }
 
 .titulolan{
