@@ -214,6 +214,13 @@
   text-align: center;
 }
 
+.titulolan:hover .overlay {
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+}
+
 .icon {
   color: white;
   font-size: 20px;

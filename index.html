@@ -417,6 +417,24 @@
       day.style.backgroundColor = "white";
       day.style.width = "200px";
     }
+      function anime(id)
+      {
+          window.location.href = id
+      }
+        function redirecionar(id,title,nativo,ep,anime)
+        {
+            var getInput = 'https://mega.nz/embed/' + id
+            localStorage.setItem("video",getInput);
+            localStorage.setItem("videotitle",title);
+            localStorage.setItem("anime",anime);
+            localStorage.setItem("episodio",ep)
+            if(!nativo==""){
+              localStorage.setItem("nativo",nativo);
+            }else{
+              localStorage.setItem("nativo","");
+            }
+            window.location.href = "https://otakustation.cf/watch/player"
+        }
   </script>
 </div>
 
