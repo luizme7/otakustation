@@ -1,12 +1,11 @@
 .lancamentos{
-  margin-top: 10px;
+  margin-top: calc((35px - 2vw) + 5vh);
   color: white;
   font-size: 3.5vh;
   font-style: normal;
   font-family: Copperplate;
   text-align: center;
   position: relative;
-  background-color: #212529;
   width: 100%;
 }
 
@@ -14,7 +13,6 @@
   text-align: -webkit-center;
   margin-top:0px;
   padding-bottom:15px;
-  background-color:#212529;
   height:100%;
 }
 
