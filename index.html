@@ -40,16 +40,391 @@
   Otakustation, aqui você encontra o melhor do Japão!
   <hr class="mr-2" style="color:white;margin-top:-17px">
 </p>
-<a href="https://otakustation.cf/home/animes" class="animes" style="background:#212529;width:45vw;height:36vw;position:absolute;display:flex;justify-content:center;border-radius:10px;border-block:revert;margin-left:3vw">
-  <strong style="position:absolute;width:40vw;height:30vw;font-size:5vw;color:black;text-align:center;margin-top:29.5vw;text-decoration:underline;color:white">Animes</strong>
-  <img src="https://play-lh.googleusercontent.com/6BWX6p8oq-Me8jIkNsViT6BYYOcvpzKc9gwcLsJ1PxFpzhwtpHMKId4WzZZ8JMOvNw=h1024-no-tmp_100000_anime_wallpaper_apk.jpg" style="width:40vw;height:30vw;margin-top:1vh;border-radius:10px">
-</a>
-<a href="" class="animes" style="background:#212529;width:45vw;height:36vw;position:absolute;display:flex;justify-content:center;border-radius:10px;border-block:revert;margin-left:50vw">
-  <strong style="position:absolute;width:40vw;height:30vw;font-size:5vw;color:black;text-align:center;margin-top:29.5vw;text-decoration:underline;color:white">Mangás</strong>
-  <img src="https://c4.wallpaperflare.com/wallpaper/518/375/797/manga-anime-mix-up-hd-wallpaper-preview.jpg" style="width:40vw;height:30vw;margin-top:1vh;border-radius:10px">
-</a>
+<div class="daylist" id="daylist">
+  <div class="days">
+    <li onclick="openanotherday('Domingo')" class="subday1" id="Domingo">
+      <a class="daytext">Domingo</a>
+    </li>
+    <li onclick="openanotherday('Segunda-feira')" class="subday2" id="Segunda-feira">
+      <a class="daytext">Segunda-feira</a>
+    </li>
+    <li onclick="openanotherday('Terça-feira')" class="subday3" id="Terça-feira">
+      <a class="daytext">Terça-feira</a>
+    </li>
+    <li onclick="openanotherday('Quarta-feira')" class="subday4" id="Quarta-feira">
+      <a class="daytext">Quarta-feira</a>
+    </li>
+    <li onclick="openanotherday('Quinta-feira')" class="subday5" id="Quinta-feira">
+      <a class="daytext">Quinta-feira</a>
+    </li>
+    <li onclick="openanotherday('Sexta-feira')" class="subday6" id="Sexta-feira">
+      <a class="daytext">Sexta-feira</a>
+    </li>
+    <li onclick="openanotherday('Sabádo')" class="subday7" id="Sabádo">
+      <a class="daytext">Sabádo</a>
+    </li>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <a style="text-decoration: none;color: white" class="more" href="https://otakustation.cf/home/animes"><i class="fas fa-plus text-white"></i>Ver mais</a>
+  </div>
+  <div class="dayanimes">
+    <div id="aSegunda-feira" style="display:none">
+      <button class="animel">
+        <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628612377/animes/icon/fumetsu-no-anata-e-icon_cptwyb.webp">
+          <div class="animearea" style="position:relative;display:flex;justify-content:center">
+              <label class="animename"><strong>Fumetsu no Anata e</strong></label>
+              <label class="animeday">12-24h</label>
+          </div>
+        <div class="overlay">
+          <div class="oback"></div>
+          <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+        </div>
+      </button>
+      <button class="animel">
+        <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990874/animes/icon/deatte-5-byou-de-battle-icon_cvy5pj.webp">
+          <div class="animearea" style="position:relative;display:flex;justify-content:center">
+              <label class="animename"><strong>Deatte 5-byou de Battle</strong></label>
+              <label class="animeday">12-24h</label>
+          </div>
+          <div class="overlay">
+            <div class="oback"></div>
+          <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+        </div>
+        </button>
+        <button class="animel">
+          <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628803108/animes/icon/uramichi-oniisan-thumb_fmymnv.jpg">
+            <div class="animearea" style="position:relative;display:flex;justify-content:center">
+                <label class="animename"><strong>Uramichi Oniisan</strong></label>
+                <label class="animeday">12-24h</label>
+            </div>
+          <div class="overlay">
+            <div class="oback"></div>
+            <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+          </div>
+        </button>
+        <button class="animel">
+          <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/seirei-gensouki-icon_ov7ear.webp">
+            <div class="animearea" style="position:relative;display:flex;justify-content:center">
+                <label class="animename"><strong>Seirei Gensouki</strong></label>
+                <label class="animeday">12-24h</label>
+            </div>
+            <div class="overlay">
+              <div class="oback"></div>
+            <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+          </div>
+          </button>
+          <button class="animel">
+            <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628697479/animes/icon/love-live-superstar-icon_hvmd5z.jpg">
+              <div class="animearea" style="position:relative;display:flex;justify-content:center">
+                  <label class="animename"><strong>Love Live! Superstar!!</strong></label>
+                  <label class="animeday">12-24h</label>
+              </div>
+            <div class="overlay">
+              <div class="oback"></div>
+              <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+            </div>
+          </button>
+      </div>
 
-<hr class="mr-2" style="color:white;margin-top:507px">
+   <div id="aTerça-feira" style="display:none">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/tensei-shitara-slime-datta-ken-icon_nhuoit.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Tensei shitara Slime..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+   </div>
+
+   <div id="aQuarta-feira" style="display:none">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628691975/animes/icon/cheat-kusushi-no-slow-life-isekai-ni-tsukurou-drugstore-thumb_ydmf92.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Cheat Kusushi no Slow..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990874/animes/icon/tsuki-ga-michibiku-isekai-douchuu-icon_vn4m3j.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Tsuki Ga Michibiku..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628167278/animes/icon/megami-ryou-no-ryoubo-kun-icon_t03q4u.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Megami-ryou no Ryoubo..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aQuinta-feira" style="display:none">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/scarlet-nexus-icon_ees2xq.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Scarlet Nexus</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628788898/animes/icon/heion-sedai-no-idaten-tachi-icon_gtomzn.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Heion Sedai no Idaten..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628362149/animes/icon/sonny-boy-icon_nbnbn8.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Sonny Boy</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aSexta-feira" style="display:none">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628276334/animes/icon/meikyuu-black-company-icon_zwidvn.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Meikyuu Black Company</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/vanitas-no-carte-icon_ien9dn.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Vanitas no Carte</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/100-man-icon_v0ojlc.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>100-man no Inochi no..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628894172/animes/icon/kanojo-mo-kanojo-icon_gth647.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Kanojo mo Kanojo</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aSabádo" style="display:none">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/my-hero-academia-icon_zquv79.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Boku no Hero Academia</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/mairimashita-iruma-kun-icon_sauoka.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Mairimashita! Iruma-kun</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990875/animes/icon/bokutachi-no-remake-icon_oqk9ip.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Bokutachi no Remake</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628966469/animes/icon/d-cide-traumerei-the-animation-icon_itwkg5.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>D_Cide Traumerei the An..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628972740/animes/icon/kageki-shoujo-icon_ids090.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Kageki Shoujo!!</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628975555/animes/icon/magia-record-mahou-shoujo-madoka%E2%98%86magica-gaiden-tv-icon_higwh4.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Magia Record: Mahou Sho..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990877/animes/icon/genjitsu-shugi-icon_rjwa9q.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Genjitsu Shugi Yuusha no..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/jahy-sama-icon_z04lxs.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Jahy-sama wa Kujikenai!</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/tokyo-revengers-icon_wf68qy.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Tokyo Revengers</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aDomingo" style="display:none">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990877/animes/icon/tantei-wa-mou-icon_qxipbd.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Tantei wa Mou, Shindeiru</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1629064071/animes/icon/shinigami-bocchan-to-kuro-maid-icon_jio9il.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Shinigami Bocchan to Kuro..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+  </div>
+
+  <script>
+    var semana = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
+    var d = new Date();
+    var day = document.getElementById(semana[d.getDay()]);
+    var radius = day.style.borderRadius;
+    day.style.borderRadius = "0 0 10px";
+    day.style.backgroundColor = "white";
+    day.style.width = "200px";
+    var daytype = "a"+semana[d.getDay()];
+    var dayanimes = document.getElementById(daytype);
+    dayanimes.style.display = "inherit";
+    function openanotherday(newday) {
+      const nd = newday;
+      day.style.width = "195px";
+      day.style.backgroundColor = "#212529";
+      day.style.borderRadius = radius;
+      dayanimes.style.display = "none";
+
+      day = document.getElementById(nd);
+      if(newday!="Domingo"){
+        radius = "0";
+      }else{
+        radius = day.style.radius;
+      }
+      dayanimes = document.getElementById("a"+nd);
+      dayanimes.style.display = "inherit";
+      day.style.borderRadius = "0 0 10px";
+      day.style.backgroundColor = "white";
+      day.style.width = "200px";
+    }
+  </script>
+</div>
+
+<link rel="stylesheet" type="text/css" href="https://otakustation.cf/css/recent.css">
+<div class="recents" id="recents"></div>
+<script src="https://otakustation.cf/js/recent.js"></script>
+
+<hr class="mr-2" style="color:white;margin-top:380px">
 <div class="creditos">
   <label class="copyrights">© 2021 Otakustation
     <div>
