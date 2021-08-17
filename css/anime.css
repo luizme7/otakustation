@@ -72,7 +72,7 @@
 }
 
 body{
-  background-color:#343a40;
+  background-color:#212529;
   font-family: cursive;
 }
 
@@ -98,6 +98,8 @@ body{
   color:white;
   text-align:left;
   padding-left:35px;
+  border: none;
+  font-size: calc(1vh + 1vw);
 }
 
 .ep label {
