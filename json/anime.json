@@ -1385,6 +1385,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/black-clover",
       "format":"Anime"
+    },
+    
+    {
+      "id":45,
+      "name":"Tonikaku Kawaii",
+      "altname":"TONIKAWA: Over the Moon For You:",
+      "data":"2020",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629235563/animes/icon/tonikaku-kawaii-icon_o9csk0.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/tonikaku-kawaii",
+      "format":"Anime"
     }
   ]
 }
