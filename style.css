@@ -1,5 +1,5 @@
 .lancamentos{
-  margin-top: calc(((40px - 2vw) + 7vh) / 1vw);
+  margin-top: calc(((40px - 2vw) + 7vh) + 1vw);
   background-color: #212529;
   color: white;
   font-size: 3.5vh;
