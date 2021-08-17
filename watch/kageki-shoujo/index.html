@@ -89,11 +89,9 @@
         </div>
   </div>
       
-  <div class="pages">
-    <button class="pagebutton1" id="pagebutton1" onclick="pagina('1')">Pag.1</button>
-  </div>
+  
   <div class="current">
-    <label class="currentpage" id="currentpage">Pag.1</label>
+    <label class="currentpage" id="currentpage">Episódios</label>
   </div>
   <div class="episodios">
    <div class="pag1" id="pag1">
@@ -154,17 +152,7 @@
       
     <div style="margin-top:50px"></div>
     <script>    
-        function pagina(pag)
-        {
-          var current = document.getElementById('currentpage')
-          var pag1 = document.getElementById('pag1')
-          var pagb1 = document.getElementById('pagebutton1')
-          if(pag==1){
-            pag1.style.display = "block";
-            pagb1.style.borderColor = "white";
-            current.innerHTML = 'Pag.1'
-          }
-        }
+        
         function redirecionar(id,title,nativo,ep)
         {
             var getInput = 'https://mega.nz/embed/' + id

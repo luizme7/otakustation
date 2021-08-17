@@ -156,6 +156,8 @@ body{
 
 .episodios{
   margin-top:90px;
+  max-height: 335px;
+  overflow-y: auto;
 }
 
 .pages{
@@ -181,51 +183,4 @@ body{
   border-color:white;
   color:white;
   background-color:#343a40;
-}
-
-.pagebutton1{
-  border-color:white;
-  margin-left:10px;
-  color:white;
-  background-color:#343a40;
-  border-radius:10px;
-}
-
-.pagebutton2{
-  border-color:black;
-  margin-left:10px;
-  color:white;
-  background-color:#343a40;
-  border-radius:10px;
-}
-
-.pagebutton3{
-  border-color:black;
-  margin-left:10px;
-  color:white;
-  background-color:#343a40;
-  border-radius:10px;
-}
-
-.pagebutton4{
-  border-color:black;
-  margin-left:10px;
-  color:white;
-  background-color:#343a40;
-  border-radius:10px;
-}
-
-.pag1{
-}
-
-.pag2{
-  display:none;
-}
-
-.pag3{
-  display:none;
-}
-
-.pag4{
-  display:none;
 }
