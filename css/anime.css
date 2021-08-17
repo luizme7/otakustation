@@ -89,7 +89,7 @@ body{
 
 .ep{
   background-color:#343a40;
-  width:90vw;
+  width:100%;
   position:relative;
   height:auto;
   display:block;
@@ -189,7 +189,7 @@ body{
   border-radius: 0px 0px 20px 20px;
 }
 
-.disqus_thread{
+#disqus_thread{
   width: 90vw;
   margin: 0 auto;
 }
