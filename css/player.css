@@ -322,6 +322,7 @@ ul {
   display: none;
   z-index: 10;
   position: fixed;
+  border-radius: 20px;
 }
 li a {
   display: block;
