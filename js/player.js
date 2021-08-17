@@ -3,6 +3,22 @@ var volume = localStorage.getItem("nativovolume")
 if(!volume){
   localStorage.setItem("nativovolume",1)
 }
+var menu = document.querySelectorAll(".menu");
+if (document.addEventListener) {
+  document.addEventListener('contextmenu', function(e) {
+    menu[0].style.display = 'block';
+    menu[0].style.marginLeft = e.clientX + 'px';
+    menu[0].style.marginTop = e.clientY + 'px';
+    e.preventDefault();
+  }, false);
+} else {
+  document.attachEvent('oncontextmenu', function() {
+    menu[0].style.display = 'block';
+    menu[0].style.marginLeft = e.clientX + 'px';
+    menu[0].style.marginTop = e.clientY + 'px';
+    window.event.returnValue = false;
+  });
+}
 function includeHTML() {
     var elmnt = document.getElementById('animepage')
     var file = elmnt.getAttribute("anime-include-html");
