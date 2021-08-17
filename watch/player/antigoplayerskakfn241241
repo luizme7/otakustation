@@ -19,7 +19,7 @@
             integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8="
             crossorigin="anonymous"></script>
     </head>
-    <body>
+    <body onselectstart="return false" oncontextmenu="return false" ondragstart="return false" onMouseOver="window.status='..message perso .. '; return true;">
 
 <nav class="navbar navbar-expand-lg navbar navbar-dark bg-dark" style="height:75px;">
   <div class="container-fluid">

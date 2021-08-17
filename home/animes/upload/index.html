@@ -2,7 +2,7 @@
   <title>Upload Files</title>
 </head>
 
-<body>
+<body onselectstart="return false" oncontextmenu="return false" ondragstart="return false" onMouseOver="window.status='..message perso .. '; return true;">
   <form method="post" enctype="multipart/form-data">
     <input type="file" name="files[]" multiple>
     <input type="submit" value="Upload Files" name="submit">
