@@ -89,7 +89,7 @@ body{
 
 .ep{
   background-color:#343a40;
-  width:100%;
+  width:90vw;
   position:relative;
   height:auto;
   display:block;
@@ -136,7 +136,7 @@ body{
 .animeinf{
   background-color:#343a40;
   width:90vw;
-  border-radius:20px;
+  border-radius:20px 20px 0px 0px;
   position:relative;
   display:block;
   margin:auto;
@@ -155,7 +155,7 @@ body{
 }
 
 .episodios{
-  margin-top:90px;
+  margin-top:0px;
   max-height: 335px;
   overflow-y: auto;
 }
@@ -169,11 +169,12 @@ body{
 }
 
 .current{
-  float:left;
-  width:100%;
-  display:flex;
-  justify-content:center;
+  align-self: center;
+  width: 90vw;
+  display: block;
+  justify-content: center;
   margin: 0 auto;
+  margin-top: -25px;
 }
 
 .currentpage{
@@ -183,4 +184,10 @@ body{
   border-color:white;
   color:white;
   background-color:#343a40;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.disqus_thread{
+  width: 90vw;
+  margin: 0 auto;
 }
