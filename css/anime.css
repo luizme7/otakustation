@@ -158,6 +158,8 @@ body{
   margin-top:0px;
   max-height: 335px;
   overflow-y: auto;
+  width: 90vw;
+  margin: 0 auto;
 }
 
 .pages{
@@ -170,7 +172,7 @@ body{
 
 .current{
   align-self: center;
-  width: 90vw;
+  width: 93vw;
   display: block;
   justify-content: center;
   margin: 0 auto;
