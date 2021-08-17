@@ -318,7 +318,7 @@ ul {
   margin: 0;
   padding: 0;
   width: 200px;
-  background-color: #414e5a;
+  background-color: rgba(35, 39, 44, 0.5);
   display: none;
   z-index: 10;
   position: fixed;
