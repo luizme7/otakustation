@@ -164,7 +164,7 @@
   justify-content:center;
   margin: 0 auto;
   left: 5.1%;
-  border-bottom:outset;
+  border-bottom:outset #000;;
   color:white;
   display:block;
   text-align:center;
@@ -183,7 +183,7 @@
   justify-content:center;
   margin: 0 auto;
   right: 5.1%;
-  border-bottom:outset;
+  border-bottom:outset #000;;
   color:white;
   display:block;
   text-align:center;
@@ -275,7 +275,7 @@
   border-color:white;
   justify-content:center;
   margin: 0 auto;
-  border-bottom:outset;
+  border-bottom:outset #000;;
   position:relative;
 }
 
