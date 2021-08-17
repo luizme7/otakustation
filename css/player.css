@@ -318,16 +318,18 @@ ul {
   margin: 0;
   padding: 0;
   width: 200px;
-  background-color: #f1f1f1;
+  background-color: #414e5a;
   display: none;
+  z-index: 10;
+  position: fixed;
 }
 li a {
   display: block;
-  color: #000;
+  color: #fff;
   padding: 8px 0 8px 16px;
   text-decoration: none;
 }
 li a:hover {
   background-color: #555;
-  color: white;
+  color: black;
 }
