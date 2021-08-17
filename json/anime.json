@@ -727,6 +727,20 @@
       "url":"seirei-gensouki",
       "mega":"",
       "nativo":"cx2mcgpbb"
+    },
+    {
+      "name":"Love Live! Superstar!!",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628697414/animes/thumb/love-live-superstar-thumb_9cdnse.jpg",
+      "day":"16",
+      "month":"8",
+      "year":"2021",
+      "hour":"18",
+      "minute":"30",
+      "ep":"4",
+      "season":"1",
+      "url":"love-live-superstar",
+      "mega":"",
+      "nativo":"8xu6kungx"
     }
     
 
@@ -1342,6 +1356,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/edens-zero",
+      "format":"Anime"
+    },
+    
+    {
+      "id":44,
+      "name":"Black Clover",
+      "altname":"",
+      "data":"2017",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629194872/animes/icon/black-clover-icon_kgxp0o.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/black-clover",
       "format":"Anime"
     }
   ]
