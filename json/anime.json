@@ -797,6 +797,20 @@
       "url":"megami-ryou-no-ryoubo-kun",
       "mega":"",
       "nativo":"5mjegam6b"
+    },
+    {
+      "name":"Night Head 2041",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629321547/animes/thumb/night-head-2041-thumb_z9dbjy.jpg",
+      "day":"18",
+      "month":"8",
+      "year":"2021",
+      "hour":"17",
+      "minute":"30",
+      "ep":"6",
+      "season":"1",
+      "url":"night-head-2041",
+      "mega":"",
+      "nativo":"3kx6yv8a7"
     }
     
 
@@ -1510,6 +1524,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/kobayashi-san-chi-no-maid-dragon",
+      "format":"Anime"
+    },
+    
+    {
+      "id":51,
+      "name":"Night Head 2041",
+      "altname":"",
+      "data":"15 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629321118/animes/icon/night-head-2041-icon_idq9d3.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/night-head-2041",
       "format":"Anime"
     }
   ]
