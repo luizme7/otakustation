@@ -1497,6 +1497,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/magia-record-mahou-shoujo-madoka☆magica-gaiden-tv-2nd-season",
       "format":"Anime"
+    },
+    
+    {
+      "id":50,
+      "name":"Kobayashi-san Chi no Maid Dragon",
+      "altname":"Miss Kobayashi's Dragon Maid",
+      "data":"2017",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629317848/animes/icon/kobayashi-san-chi-no-maid-dragon-icon_yhqc4x.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kobayashi-san-chi-no-maid-dragon",
+      "format":"Anime"
     }
   ]
 }
