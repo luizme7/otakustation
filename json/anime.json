@@ -386,7 +386,7 @@
       "year":"2021",
       "hour":"13",
       "minute":"50",
-      "ep":"43",
+      "ep":"18",
       "season":"2",
       "url":"tensei-shitara-slime-datta-ken-2nd-season",
       "mega":"9tFH3IIC#-xDTqtxr5EvWRHnRbRoPpaucMgyZZYPOhCxb38-Ya1s",
@@ -750,7 +750,7 @@
       "year":"2021",
       "hour":"12",
       "minute":"00",
-      "ep":"44",
+      "ep":"19",
       "season":"2",
       "url":"tensei-shitara-slime-datta-ken-2nd-season",
       "mega":"",
@@ -1412,6 +1412,34 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/tensei-shitara-slime-datta-ken-2nd-season",
+      "format":"Anime"
+    },
+    
+    {
+      "id":47,
+      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season",
+      "altname":"I'm standing on 1,000,000 lives 2nd Season",
+      "data":"10 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629294895/animes/icon/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season-icon_cit4bi.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
+      "format":"Anime"
+    },
+    
+    {
+      "id":48,
+      "name":"Kaguya-sama: Love is War 2nd Season",
+      "altname":"Kaguya-sama wa Kokurasetai?: Tensai-tachi no Renai Zunousen 2nd Season",
+      "data":"11 de abril de 2020",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1628195221/animes/icon/kaguya-sama-2nd-season-icon_vbl5nb.jpg",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kaguya-sama-love-is-war-2nd-season",
       "format":"Anime"
     }
   ]
