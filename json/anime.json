@@ -127,16 +127,16 @@
       "nativo":"7yuy9hd7k"
     },
     {
-      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru",
+      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season",
       "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357085/animes/thumb/i-m-standing-on-a-million-lives-thumb_yfn9am.jpg",
       "day":"6",
       "month":"8",
       "year":"2021",
       "hour":"00",
       "minute":"00",
-      "ep":"17",
+      "ep":"5",
       "season":"2",
-      "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru",
+      "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
       "mega":"EotmXBKK#C9Li1pKmT02LN8hGoxM5nmXi851ubbgKP5jzh0b7Uw8",
       "nativo":""
     },
@@ -477,16 +477,16 @@
       "nativo":"g7bjczm4a"
     },
     {
-      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru",
+      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season",
       "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357085/animes/thumb/i-m-standing-on-a-million-lives-thumb_yfn9am.jpg",
       "day":"13",
       "month":"8",
       "year":"2021",
       "hour":"13",
       "minute":"40",
-      "ep":"18",
+      "ep":"6",
       "season":"2",
-      "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru",
+      "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
       "mega":"AnQTAKQS#Hrzn-Lb-077PXEY3oN3ym6v0eRLsaIBSfe6lovc_MDs",
       "nativo":""
     },
@@ -598,7 +598,7 @@
       "minute":"00",
       "ep":"3",
       "season":"2",
-      "url":"magia-record-mahou-shoujo-madoka☆magica-gaiden-tv",
+      "url":"magia-record-mahou-shoujo-madoka☆magica-gaiden-tv-2nd-season",
       "mega":"ln4AQBSK#gp3-K5bm9qGAzY1sfV3vbovtfrzW6oBsO1IFJtu3wtY",
       "nativo":""
     },
@@ -1440,6 +1440,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/kaguya-sama-love-is-war-2nd-season",
+      "format":"Anime"
+    },
+    
+    {
+      "id":49,
+      "name":"Magia Record: Mahou Shoujo Madoka☆Magica Gaiden (TV) 2nd Season",
+      "altname":"Puella Magi Madoka Magica Side Story: Magia Record (TV) 2nd Season",
+      "data":"31 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629296043/animes/icon/magia-record-mahou-shoujo-madoka-magica-gaiden-tv-2nd-season-icon_uagno8.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/magia-record-mahou-shoujo-madoka☆magica-gaiden-tv-2nd-season",
       "format":"Anime"
     }
   ]

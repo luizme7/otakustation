@@ -181,6 +181,35 @@ body{
   margin-top: -25px;
 }
 
+.scurrent{
+  align-self: center;
+  width: 93vw;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: -18px;
+}
+
+.backseason{
+  margin-top: 10px;
+  text-align: center;
+  width: 50%;
+  border-color: white;
+  color: gray;
+  background-color: #343a40;
+  border-radius: 0px 0px 0px 20px;
+}
+
+.nextseason{
+  margin-top: 10px;
+  text-align: center;
+  width: 50%;
+  border-color: white;
+  color: gray;
+  background-color: #343a40;
+  border-radius: 0px 0px 20px 0px;
+}
+
 .currentpage{
   margin-top:10px;
   text-align:center;
