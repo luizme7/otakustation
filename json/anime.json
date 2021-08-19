@@ -839,6 +839,34 @@
       "url":"scarlet-nexus",
       "mega":"",
       "nativo":"924bk8m2s"
+    },
+    {
+      "name":"Sonny Boy",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628362454/animes/thumb/sonny-boy-thumb_d4vxot.jpg",
+      "day":"19",
+      "month":"8",
+      "year":"2021",
+      "hour":"13",
+      "minute":"00",
+      "ep":"6",
+      "season":"1",
+      "url":"sonny-boy",
+      "mega":"",
+      "nativo":"vjmk2yydf"
+    },
+    {
+      "name":"Heion Sedai no Idaten-tachi",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628789194/animes/thumb/heion-sedai-no-idaten-tachi-thumb_zeufaz.jpg",
+      "day":"19",
+      "month":"8",
+      "year":"2021",
+      "hour":"14",
+      "minute":"00",
+      "ep":"6",
+      "season":"1",
+      "url":"heion-sedai-no-idaten-tachi",
+      "mega":"",
+      "nativo":"4d2dzzd29"
     }
     
 
@@ -1580,6 +1608,90 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/kobayashi-san-chi-no-maid-dragon-s",
+      "format":"Anime"
+    },
+    
+    {
+      "id":53,
+      "name":"Non Non Biyori",
+      "altname":"",
+      "data":"2013",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629391121/animes/icon/non-non-biyori-icon_frrncl.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/non-non-biyori",
+      "format":"Anime"
+    },
+    
+    {
+      "id":54,
+      "name":"Non Non Biyori Repeat",
+      "altname":"",
+      "data":"2015",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629391270/animes/icon/non-non-biyori-repeat-icon_mss38h.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/non-non-biyori-repeat",
+      "format":"Anime"
+    },
+    
+    {
+      "id":55,
+      "name":"Non Non Biyori Nonstop",
+      "altname":"",
+      "data":"11 de janeiro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629391237/animes/icon/non-non-biyori-nonstop-icon_uyhwfv.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/non-non-biyori-nonstop",
+      "format":"Anime"
+    },
+    
+    {
+      "id":56,
+      "name":"Platinum End",
+      "altname":"",
+      "data":"8 de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629398859/animes/icon/platinum-end-icon_c18qjl.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/platinum-end",
+      "format":"Anime"
+    },
+    
+    {
+      "id":57,
+      "name":"Shuumatsu no Harem",
+      "altname":"World's End Harem",
+      "data":"?? de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629399149/animes/icon/shuumatsu-no-harem-icon_grrjw4.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/shuumatsu-no-harem",
+      "format":"Anime"
+    },
+    
+    {
+      "id":58,
+      "name":"Blue Period",
+      "altname":"",
+      "data":"?? de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629399567/animes/icon/blue-period-icon_a1xwib.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/blue-period",
       "format":"Anime"
     }
   ]
