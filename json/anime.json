@@ -1693,6 +1693,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/blue-period",
       "format":"Anime"
+    },
+    
+    {
+      "id":59,
+      "name":"Enen no Shouboutai",
+      "altname":"Fire Force",
+      "data":"2019",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629402691/animes/icon/enen-no-shouboutai-icon_rtrq9r.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/enen-no-shouboutai",
+      "format":"Anime"
     }
   ]
 }
