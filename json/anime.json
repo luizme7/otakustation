@@ -811,6 +811,20 @@
       "url":"night-head-2041",
       "mega":"",
       "nativo":"3kx6yv8a7"
+    },
+    {
+      "name":"Kobayashi-san Chi no Maid Dragon S",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629384261/animes/thumb/Kobayashi-san-Chi-no-Maid-Dragon-S-thumb_v2pko4.jpg",
+      "day":"19",
+      "month":"8",
+      "year":"2021",
+      "hour":"11",
+      "minute":"30",
+      "ep":"7",
+      "season":"1",
+      "url":"kobayashi-san-chi-no-maid-dragon-s",
+      "mega":"",
+      "nativo":"cnhqpzhdm"
     }
     
 
@@ -1538,6 +1552,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/night-head-2041",
+      "format":"Anime"
+    },
+    
+    {
+      "id":52,
+      "name":"Kobayashi-san Chi no Maid Dragon S",
+      "altname":"Miss Kobayashi's Dragon Maid S",
+      "data":"8 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629382498/animes/icon/kobayashi-san-chi-no-maid-dragon-s-icon_khal58.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kobayashi-san-chi-no-maid-dragon-s",
       "format":"Anime"
     }
   ]
