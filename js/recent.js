@@ -195,7 +195,7 @@ function rec() {
 
 var loadback = 0;
 function backgroundimage() {
-  if(loadback<9){
+  if(loadback<8){
     var area = document.getElementsByClassName("textarea");
     var image = document.getElementsByClassName("image");
     console.log(image[loadback]);
