@@ -125,7 +125,7 @@ function load() {
   var r = Object.keys(recent).length-loaded;
   if(loaded<9){
     var anime = recent[r]
-    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="text"><strong>${anime.data}</strong></div></a></div></a></button>`;
+    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image${loaded-1}" src=${anime.icon} align="left"><div class="areaa"><a class="textarea${loaded-1}" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="text"><strong>${anime.data}</strong></div></a></div></a></button>`;
     loaded=loaded+1;
     load();
   }else{
@@ -196,16 +196,12 @@ function rec() {
 var loadback = 0;
 function backgroundimage() {
   if(loadback<8){
-    var area = document.getElementsByClassName("textarea");
-    var image = document.getElementsByClassName("image");
-    console.log(image[loadback]);
-    var atimage = image[loadback];
-    atimage.id = "imagel";
-    var rgb = getAverageRGB(document.getElementById("imagel"));
+    var area = document.getElementsByClassName("textarea"+loadback)[0];
+    var atimage = document.getElementsByClassName("image"+loadback)[0];
+    var rgb = getAverageRGB(atimage);
     console.log(rgb);
-    area[loadback].style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
+    area.style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
     loadback=loadback+1;
-    atimage.id = "";
     backgroundimage();
   }
 }
