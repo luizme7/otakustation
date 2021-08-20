@@ -881,6 +881,20 @@
       "url":"obey-me",
       "mega":"",
       "nativo":"e4en6kxme"
+    },
+    {
+      "name":"Meikyuu Black Company",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357066/animes/thumb/meikyuu-black-company-thumb_lth5lc.jpg",
+      "day":"20",
+      "month":"8",
+      "year":"2021",
+      "hour":"11",
+      "minute":"30",
+      "ep":"7",
+      "season":"1",
+      "url":"meikyuu-black-company",
+      "mega":"",
+      "nativo":"xakuffzub"
     }
     
 
@@ -1734,6 +1748,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/obey-me",
+      "format":"Anime"
+    },
+    
+    {
+      "id":60,
+      "name":"Enen no Shouboutai: Ni no Shou",
+      "altname":"Fire Force",
+      "data":"2020",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629474554/animes/icon/enen-no-shouboutai-ni-no-shou-icon_ep9ezf.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/enen-no-shouboutai-ni-no-shou",
       "format":"Anime"
     }
   ]
