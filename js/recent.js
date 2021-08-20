@@ -125,59 +125,13 @@ function load() {
   var r = Object.keys(recent).length-loaded;
   if(loaded<9){
     var anime = recent[r]
-    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image${loaded-1}" src=${anime.icon} align="left"><div class="areaa"><a class="textarea${loaded-1}" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="text"><strong>${anime.data}</strong></div></a></div></a></button>`;
+    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="text"><strong>${anime.data}</strong></div></a></div></a></button>`;
     loaded=loaded+1;
     load();
   }else{
     rec();
   }
 }
-
-function getAverageRGB(imgEl) {
-    
-    var blockSize = 5, // only visit every 5 pixels
-        defaultRGB = {r:0,g:0,b:0}, // for non-supporting envs
-        canvas = document.createElement('canvas'),
-        context = canvas.getContext && canvas.getContext('2d'),
-        data, width, height,
-        i = -4,
-        length,
-        rgb = {r:0,g:0,b:0},
-        count = 0;
-        
-    if (!context) {
-        return defaultRGB;
-    }
-    
-    height = canvas.height = imgEl.naturalHeight || imgEl.offsetHeight || imgEl.height;
-    width = canvas.width = imgEl.naturalWidth || imgEl.offsetWidth || imgEl.width;
-    
-    context.drawImage(imgEl, 0, 0);
-    
-    try {
-        data = context.getImageData(0, 0, width, height);
-    } catch(e) {
-        return defaultRGB;
-    }
-    
-    length = data.data.length;
-    
-    while ( (i += blockSize * 4) < length ) {
-        ++count;
-        rgb.r += data.data[i];
-        rgb.g += data.data[i+1];
-        rgb.b += data.data[i+2];
-    }
-    
-    // ~~ used to floor values
-    rgb.r = ~~(rgb.r/count);
-    rgb.g = ~~(rgb.g/count);
-    rgb.b = ~~(rgb.b/count);
-    
-    return rgb;
-    
-}
-
 
 function animename(name)
 {
@@ -190,20 +144,6 @@ function animename(name)
 
 function rec() {
   document.getElementById("recents").innerHTML= inner;
-  backgroundimage();
-}
-
-var loadback = 0;
-function backgroundimage() {
-  if(loadback<8){
-    var area = document.getElementsByClassName("textarea"+loadback)[0];
-    var atimage = document.getElementsByClassName("image"+loadback)[0];
-    var rgb = getAverageRGB(atimage);
-    console.log(rgb);
-    area.style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
-    loadback=loadback+1;
-    backgroundimage();
-  }
 }
 
 function lan() {
