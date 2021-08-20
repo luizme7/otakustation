@@ -200,6 +200,7 @@ function backgroundimage() {
     var image = document.getElementsByClassName("image");
     console.log(image[loadback]);
     var rgb = getAverageRGB(image[loadback]);
+    console.log(rgb);
     image[loadback].style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
     loadback=loadback+1;
     backgroundimage();
