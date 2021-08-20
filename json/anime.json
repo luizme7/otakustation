@@ -867,6 +867,20 @@
       "url":"heion-sedai-no-idaten-tachi",
       "mega":"",
       "nativo":"4d2dzzd29"
+    },
+    {
+      "name":"Obey Me!",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629459783/animes/thumb/obey-me-thumb_ofyrb7.jpg",
+      "day":"20",
+      "month":"8",
+      "year":"2021",
+      "hour":"7",
+      "minute":"00",
+      "ep":"3",
+      "season":"1",
+      "url":"obey-me",
+      "mega":"",
+      "nativo":"e4en6kxme"
     }
     
 
@@ -1706,6 +1720,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/enen-no-shouboutai",
+      "format":"Anime"
+    },
+    
+    {
+      "id":60,
+      "name":"Obey Me!",
+      "altname":"",
+      "data":"16 de julho de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629458707/animes/icon/obey-me-icon_doorxs.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/obey-me",
       "format":"Anime"
     }
   ]
