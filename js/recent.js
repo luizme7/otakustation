@@ -125,8 +125,7 @@ function load() {
   var r = Object.keys(recent).length-loaded;
   if(loaded<9){
     var anime = recent[r]
-    var rgb = getAverageRGB(anime.icon);
-    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" id="animelimage" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white"+rgb('+rgb.r+','+rgb.g+','+rgb.b+')" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="text"><strong>${anime.data}</strong></div></a></div></a></button>`;
+    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white"+rgb('+rgb.r+','+rgb.g+','+rgb.b+')" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="text"><strong>${anime.data}</strong></div></a></div></a></button>`;
     loaded=loaded+1;
     load();
   }else{
@@ -191,9 +190,22 @@ function animename(name)
 }
 
 function rec() {
-  document.getElementById("recents").innerHTML= inner
+  document.getElementById("recents").innerHTML= inner;
+  backgroundimage();
+}
+
+var loadback = 0;
+function backgroundimage() {
+  if(loadback<9){
+    var area = document.getElementsByClassName("textarea");
+    var image = document.getElementsByClassName("image");
+    var rgb = getAverageRGB(image[loadback]);
+    image[loadback].style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
+    loadback=loadback+1;
+    backgroundimage();
+  }
 }
 
 function lan() {
-  document.getElementById("neweps").innerHTML= inner2
+  document.getElementById("neweps").innerHTML= inner2;
 }
