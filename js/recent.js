@@ -199,10 +199,13 @@ function backgroundimage() {
     var area = document.getElementsByClassName("textarea");
     var image = document.getElementsByClassName("image");
     console.log(image[loadback]);
-    var rgb = getAverageRGB(image[loadback]);
+    var atimage = image[loadback];
+    atimage.id = "imagel";
+    var rgb = getAverageRGB(document.getElementById("imagel"));
     console.log(rgb);
     area[loadback].style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
     loadback=loadback+1;
+    atimage.id = "";
     backgroundimage();
   }
 }
