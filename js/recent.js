@@ -199,6 +199,7 @@ function backgroundimage() {
   if(loadback<9){
     var area = document.getElementsByClassName("textarea");
     var image = document.getElementsByClassName("image");
+    console.log(image[loadback]);
     var rgb = getAverageRGB(image[loadback]);
     image[loadback].style.backgroundColor = 'rgb('+rgb.r+','+rgb.g+','+rgb.b+')';
     loadback=loadback+1;
