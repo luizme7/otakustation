@@ -923,6 +923,20 @@
       "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
       "mega":"",
       "nativo":"a6ajy59ph"
+    },
+    {
+      "name":"Kanojo mo Kanojo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628894208/animes/thumb/kanojo-mo-kanojo-thumb_eb7fip.jpg",
+      "day":"20",
+      "month":"8",
+      "year":"2021",
+      "hour":"14",
+      "minute":"00",
+      "ep":"8",
+      "season":"1",
+      "url":"kanojo-mo-kanojo",
+      "mega":"",
+      "nativo":"9nuwgwwx7"
     }
     
 
@@ -1790,6 +1804,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/enen-no-shouboutai-ni-no-shou",
+      "format":"Anime"
+    },
+    
+    {
+      "id":61,
+      "name":"Darling in the FranXX",
+      "altname":"",
+      "data":"2018",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629490207/animes/icon/darling-in-the-franxx-icon_blpv7p.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/darling-in-the-franxx",
       "format":"Anime"
     }
   ]
