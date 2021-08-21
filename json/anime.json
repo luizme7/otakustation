@@ -428,7 +428,7 @@
       "year":"2021",
       "hour":"17",
       "minute":"50",
-      "ep":"17",
+      "ep":"40",
       "season":"2",
       "url":"mairimashita-iruma-kun",
       "mega":"Nq5EySaD#gJ70uyFCoXARj8VC6qs7LffON5hw00RLuQ2U8zyaE54",
@@ -512,7 +512,7 @@
       "year":"2021",
       "hour":"9",
       "minute":"50",
-      "ep":"18",
+      "ep":"41",
       "season":"2",
       "url":"mairimashita-iruma-kun",
       "mega":"tqwAVLII#e-a1ubXSxcNVmBIYcK7yQj3tzRytH6ECQat7xhM362c",
@@ -1007,6 +1007,34 @@
       "url":"d-cide-traumerei-the-animation",
       "mega":"",
       "nativo":"9cq6tzyds"
+    },
+    {
+      "name":"Tokyo Revengers",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628356943/animes/thumb/tokyo-revengers-thumb_tbuq0i.jpg",
+      "day":"21",
+      "month":"8",
+      "year":"2021",
+      "hour":"16",
+      "minute":"15",
+      "ep":"20",
+      "season":"1",
+      "url":"tokyo-revengers",
+      "mega":"",
+      "nativo":"t3fr6qy3c"
+    },
+    {
+      "name":"Mairimashita! Iruma-kun",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628801635/animes/thumb/mairimashita-iruma-kun-thumb_hezgfu.jpg",
+      "day":"21",
+      "month":"8",
+      "year":"2021",
+      "hour":"16",
+      "minute":"15",
+      "ep":"42",
+      "season":"2",
+      "url":"mairimashita-iruma-kun",
+      "mega":"",
+      "nativo":""
     }
     
 
