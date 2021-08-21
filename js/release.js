@@ -51,20 +51,6 @@ function load2() {
   }
 }
 
-function capture(video, scaleFactor) {
-  if(scaleFactor == null){
-      scaleFactor = 1;
-  }
-  var w = video.videoWidth * scaleFactor;
-  var h = video.videoHeight * scaleFactor;
-  var canvas = document.createElement('canvas');
-      canvas.width  = w;
-      canvas.height = h;
-  var ctx = canvas.getContext('2d');
-      ctx.drawImage(video, 0, 0, w, h);
-  return canvas;
-}
-
 function checkdata(day,month,year,hour,minutes){
   var currentdate = new Date();
   var rday = currentdate.getDate();
