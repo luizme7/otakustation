@@ -25,9 +25,14 @@ function load2() {
   if(loaded2<49 && r>0){
    if(r>0){
     var anime = news[r]
+    var thumb = anime.thumb
+    if(anime.nativo==""){
+    }else{
+      thumb = `https://fv2-2.failiem.lv/thumb_video_picture.php?i=${anime.nativo}&amp;download_checksum=63b27cabda849c7e8d5fddce8b625cb4f5af2219&amp;download_timestamp=1629574077`;
+    }
     inner2=inner2+`
     <button class="titulolan" onclick="redirecionar('${anime.mega}','${anime.name} - S${anime.season} Episódio ${anime.ep}','${anime.nativo}','${anime.ep}','${anime.url}')">
-    <img class="imagelan" src="${anime.thumb}">
+    <img class="imagelan" src="${thumb}">
       <div class="time"><span>Lançado em ${checkdata(anime.day,anime.month,anime.year,anime.hour,anime.minute)}</span></div>
       <div class"lanarea" style="position:relative;display:flex;justify-content:center">
           <label class="lanname"><strong>${animename(anime.name)}</strong></label>
@@ -44,6 +49,20 @@ function load2() {
   }else{
     lan();
   }
+}
+
+function capture(video, scaleFactor) {
+  if(scaleFactor == null){
+      scaleFactor = 1;
+  }
+  var w = video.videoWidth * scaleFactor;
+  var h = video.videoHeight * scaleFactor;
+  var canvas = document.createElement('canvas');
+      canvas.width  = w;
+      canvas.height = h;
+  var ctx = canvas.getContext('2d');
+      ctx.drawImage(video, 0, 0, w, h);
+  return canvas;
 }
 
 function checkdata(day,month,year,hour,minutes){
