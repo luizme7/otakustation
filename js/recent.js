@@ -27,9 +27,14 @@ function load2() {
   var r = Object.keys(news).length-loaded2;
   if(loaded2<13){
     var anime = news[r]
+    var thumb = anime.thumb
+    if(anime.nativo==""){
+    }else{
+      thumb = `https://fv2-2.failiem.lv/thumb_video_picture.php?i=${anime.nativo}`;
+    }
     inner2=inner2+`
     <button class="titulolan" onclick="redirecionar('${anime.mega}','${anime.name} - S${anime.season} Episódio ${anime.ep}','${anime.nativo}','${anime.ep}','${anime.url}')">
-    <img class="imagelan" src="${anime.thumb}">
+    <img class="imagelan" src="${thumb}">
       <div class="time"><span>Lançado em ${checkdata(anime.day,anime.month,anime.year,anime.hour,anime.minute)}</span></div>
       <div class"lanarea" style="position:relative;display:flex;justify-content:center">
           <label class="lanname"><strong>${animename(anime.name)}</strong></label>

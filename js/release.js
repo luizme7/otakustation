@@ -28,7 +28,7 @@ function load2() {
     var thumb = anime.thumb
     if(anime.nativo==""){
     }else{
-      thumb = `https://fv2-2.failiem.lv/thumb_video_picture.php?i=${anime.nativo}&amp;download_checksum=63b27cabda849c7e8d5fddce8b625cb4f5af2219&amp;download_timestamp=1629574077`;
+      thumb = `https://fv2-2.failiem.lv/thumb_video_picture.php?i=${anime.nativo}`;
     }
     inner2=inner2+`
     <button class="titulolan" onclick="redirecionar('${anime.mega}','${anime.name} - S${anime.season} Episódio ${anime.ep}','${anime.nativo}','${anime.ep}','${anime.url}')">
