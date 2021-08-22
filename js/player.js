@@ -3,9 +3,6 @@ var volume = localStorage.getItem("nativovolume")
 if(!volume){
   localStorage.setItem("nativovolume",1)
 }
-if(localStorage.getItem(anim()+"ep"+episode())){
-  document.getElementById("nativovideo").currentTime = localStorage.getItem(anim()+"ep"+episode());
-}
 var menu = document.querySelectorAll(".menu");
 if (document.addEventListener) {
   document.addEventListener('contextmenu', function(e) {
@@ -198,15 +195,22 @@ function listaep(anime)
     document.getElementById('videomega').src = videoid()+"?autoplay=0&fs=1&iv_load_policy=3&showinfo=0&rel=0&cc_load_policy=0&start=0"
     var video = document.getElementsByClassName('logo-container')[0]
     var auded = false;
+    var timed = false;
     var checkExist = setInterval(function() {
-      if(document.getElementById("nativovideo").currentTime>30){
-        if(localStorage.getItem(anim()+"ep"+episode())){
-          localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
-        }else{
-          localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
-        }
-      }
           if(document.getElementById('nativovideo')){
+            if(timed==false){
+              if(localStorage.getItem(anim()+"ep"+episode())){
+                timed=true;
+                document.getElementById("nativovideo").currentTime = localStorage.getItem(anim()+"ep"+episode());
+              }
+            }
+            if(document.getElementById("nativovideo").currentTime>30){
+              if(localStorage.getItem(anim()+"ep"+episode())){
+                localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
+              }else{
+                localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
+              }
+            }
             if(localStorage.getItem("nativovolume")){
               if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
               }else{
