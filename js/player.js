@@ -126,12 +126,20 @@ function listaep(anime)
        if(document.getElementById(epcurrent-1)){
          prev = document.getElementById(epcurrent-1).getAttribute("onclick");
        }else{
+        if(document.getElementById(Number(epcurrent)-0.5)){
+         prev = document.getElementById(epcurrent-0.5).getAttribute("onclick");
+        }else{
          document.getElementById("prev").style.opacity = 0.2;
+        }
        }
        if(document.getElementById(Number(epcurrent)+1)){
          next = document.getElementById(Number(epcurrent)+1).getAttribute("onclick");
        }else{
-         document.getElementById("next").style.opacity = 0.2;
+         if(document.getElementById(Number(epcurrent)+0.5)){
+          next = document.getElementById(Number(epcurrent)+0.5).getAttribute("onclick");
+         }else{
+          document.getElementById("next").style.opacity = 0.2;
+         }
        }
        page.remove();
     }
