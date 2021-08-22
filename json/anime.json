@@ -1035,6 +1035,62 @@
       "url":"mairimashita-iruma-kun",
       "mega":"",
       "nativo":"xb634pmbr"
+    },  
+    {
+      "name":"Shinigami Bocchan to Kuro Maid",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629064200/animes/thumb/shinigami-bocchan-to-kuro-maid_k7t2mb.jpg",
+      "day":"22",
+      "month":"8",
+      "year":"2021",
+      "hour":"13",
+      "minute":"30",
+      "ep":"8",
+      "season":"1",
+      "url":"shinigami-bocchan-to-kuro-maid",
+      "mega":"",
+      "nativo":"5zbgqtwx7"
+    },  
+    {
+      "name":"Tantei wa Mou, Shindeiru",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628356175/animes/thumb/tantei-wa-mou-shindeiru_j2tcad.jpg",
+      "day":"22",
+      "month":"8",
+      "year":"2021",
+      "hour":"13",
+      "minute":"30",
+      "ep":"8",
+      "season":"1",
+      "url":"tantei-wa-mou-shindeiru",
+      "mega":"",
+      "nativo":"ck4dzb6q6"
+    },  
+    {
+      "name":"Kaizoku Oujo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629053588/animes/thumb/kaizoku-oujo-thumb_af9owr.jpg",
+      "day":"22",
+      "month":"8",
+      "year":"2021",
+      "hour":"13",
+      "minute":"30",
+      "ep":"3",
+      "season":"1",
+      "url":"kaizoku-oujo",
+      "mega":"",
+      "nativo":"yg588n9f5"
+    },  
+    {
+      "name":"Idoly Pride",
+      "thumb":"",
+      "day":"22",
+      "month":"8",
+      "year":"2021",
+      "hour":"13",
+      "minute":"30",
+      "ep":"11",
+      "season":"1",
+      "url":"idoly-pride",
+      "mega":"",
+      "nativo":"m87k65jgx"
     }
     
 
@@ -1892,7 +1948,7 @@
     },
     
     {
-      "id":60,
+      "id":61,
       "name":"Enen no Shouboutai: Ni no Shou",
       "altname":"Fire Force",
       "data":"2020",
@@ -1906,7 +1962,7 @@
     },
     
     {
-      "id":61,
+      "id":62,
       "name":"Darling in the FranXX",
       "altname":"",
       "data":"2018",
