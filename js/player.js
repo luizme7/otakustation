@@ -11,6 +11,11 @@ if (document.addEventListener) {
     menu[0].style.marginTop = e.clientY + 'px';
     e.preventDefault();
   }, false);
+  document.addEventListener("click",function(event){
+      menu[0].style.display = "none";
+      menu[0].style.marginLeft = "";
+      menu[0].style.marginTop = "";
+  },false);
 } else {
   document.attachEvent('oncontextmenu', function() {
     menu[0].style.display = 'block';
