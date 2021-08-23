@@ -23,6 +23,8 @@
     embed_container.style.maxWidth = '90%';
     embed_container.style.overflow = 'visible';
     embed_container.style.margin = "0 auto";
+    embed_container.style.background = "#343a40";
+    embed_container.style.borderRadius = "5px";
     
     var autoload = true;
     var autoplay = false;
