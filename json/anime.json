@@ -1091,6 +1091,20 @@
       "url":"idoly-pride",
       "mega":"",
       "nativo":"m87k65jgx"
+    },  
+    {
+      "name":"Tonikaku Kawaii: SNS",
+      "thumb":"",
+      "day":"23",
+      "month":"8",
+      "year":"2021",
+      "hour":"12",
+      "minute":"00",
+      "ep":"1",
+      "season":".Ova",
+      "url":"tonikaku-kawaii-sns",
+      "mega":"",
+      "nativo":"n2nuf2kks"
     }
     
 
@@ -1973,6 +1987,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/darling-in-the-franxx",
       "format":"Anime"
+    },
+    
+    {
+      "id":63,
+      "name":"Tonikaku Kawaii: SNS",
+      "altname":"Tonikaku Kawaii OVA",
+      "data":"18 de agosto de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629729948/animes/icon/tonikaku-kawaii-sns-icon_vpfjxc.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/tonikaku-kawaii-sns",
+      "format":"Ova"
     }
   ]
 }
