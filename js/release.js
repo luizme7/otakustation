@@ -22,7 +22,7 @@ var inner2 = ""
 function load2() {
   var r = Object.keys(news).length-loaded2;
   loaded2=loaded2+1;
-  if(loaded2<49 && r>0){
+  if(loaded2<1000 && r>0){
    if(r>0){
     var anime = news[r]
     var thumb = anime.thumb
