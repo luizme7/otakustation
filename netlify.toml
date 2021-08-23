@@ -1,0 +1,8 @@
+[[plugins]]
+package = "@netlify/plugin-sitemap"
+
+  [plugins.inputs]
+  changeFreq = "daily"
+  priority = 0.8
+  prettyURLs = true
+  trailingSlash = true

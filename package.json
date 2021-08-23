@@ -1,3 +1,4 @@
+> npm install -D @netlify/plugin-sitemap
 {
   "name": "defresh",
   "main": "server.js",
