@@ -16,8 +16,8 @@
     existing_script_tag.parentNode.insertBefore( embed_container, existing_script_tag );
     
     /* Set container size */
-    embed_container.style.width = 'auto';
-    embed_container.style.height = 'auto';
+    embed_container.style.width = '100%';
+    embed_container.style.height = '75%';
     embed_container.style.minHeight = '30px';
     embed_container.style.maxHeight = '75%';
     embed_container.style.maxWidth = '90%';
@@ -275,7 +275,7 @@
                                 var content_dom = embed_container.lastChild;
                                 content_dom.style.background = "black";
                                 content_dom.style.width = '100%';
-                                content_dom.style.height = '75%';
+                                content_dom.style.height = '100%';
                                 content_dom.style.minWidth = '100%';
                                 content_dom.style.minHeight = '35px';
                                 content_dom.style.border = 'solid';
