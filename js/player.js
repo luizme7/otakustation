@@ -204,9 +204,11 @@ function listaep(anime)
     var checkExist = setInterval(function() {
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem(anim()+"ep"+episode())){
-              if(timed==false){
-                timed=true;
-                document.getElementById("nativovideo").currentTime = localStorage.getItem(anim()+"ep"+episode());
+              if(document.getElementById("nativovideo").currentTime>0){
+                if(timed==false){
+                  timed=true;
+                  document.getElementById("nativovideo").currentTime = localStorage.getItem(anim()+"ep"+episode());
+                }
               }
             }else{
               if(timed==false){
