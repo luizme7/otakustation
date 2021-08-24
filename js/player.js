@@ -117,6 +117,7 @@ function listaep(anime)
         console.log(nativo)
         console.log(ep)
         console.log(getInput)
+        redirecionar(`'${getInput}','${title}','${nativo}','${ep}'`)
         return(title,nativo,ep,getInput)
     }
     function redirecionar(value)
@@ -153,7 +154,7 @@ function listaep(anime)
           var value = "";
           value=document.getElementById(epadd+0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep" onclick="${value}">
+          <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -166,7 +167,7 @@ function listaep(anime)
             var value = "";
             value=document.getElementById(epadd+1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep" onclick="${value}">
+            <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
             ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -192,7 +193,7 @@ function listaep(anime)
           var value = "";
           value=document.getElementById(epadd-0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep" onclick="${value}">
+          <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -204,7 +205,7 @@ function listaep(anime)
             var value = "";
             value=document.getElementById(epadd-1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep" onclick="${value}">
+            <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
             ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
