@@ -154,7 +154,7 @@ function listaep(anime)
           var value = "";
           value=document.getElementById(epadd+0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
+          <button class="ep" id="ep">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -167,7 +167,7 @@ function listaep(anime)
             var value = "";
             value=document.getElementById(epadd+1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
+            <button class="ep" id="ep">
             ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -193,7 +193,7 @@ function listaep(anime)
           var value = "";
           value=document.getElementById(epadd-0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
+          <button class="ep" id="ep">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -205,7 +205,7 @@ function listaep(anime)
             var value = "";
             value=document.getElementById(epadd-1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep" onclick="redirect(${value.substring(13,value.length-1)})">
+            <button class="ep" id="ep">
             ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
