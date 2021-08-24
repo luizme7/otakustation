@@ -126,7 +126,8 @@ function listaep(anime)
     }
     var end = ""
     function ended(){
-      document.getElementById('eps').innerHTML = end
+      document.getElementById('eps').innerHTML = end;
+      document.getElementById('animepage').remove();
     }
     var epadd = "";
     var current = "";
@@ -135,7 +136,7 @@ function listaep(anime)
       if(current==""||current=="+"){
         if(document.getElementById(epadd+0.5)){
           end = end+`
-          <button class="ep" id="ep" ${document.getElementById(epadd+0.5).getAttribute("onclick")}>
+          <button class="ep" id="ep" onclick="${document.getElementById(epadd+0.5).getAttribute("onclick")}">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label").innerHTML}
           </button>
           `
@@ -146,7 +147,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd+1)){
             end = end+`
-            <button class="ep" id="ep" ${document.getElementById(epadd+1).getAttribute("onclick")}>
+            <button class="ep" id="ep" onclick="${document.getElementById(epadd+1).getAttribute("onclick")}">
             ${document.getElementById(epadd+1).getElementsByTagName("label").innerHTML}
             </button>
             `
@@ -170,7 +171,7 @@ function listaep(anime)
       if(current=="-"){
         if(document.getElementById(epadd-0.5)){
           end = end+`
-          <button class="ep" id="ep" ${document.getElementById(epadd-0.5).getAttribute("onclick")}>
+          <button class="ep" id="ep" onclick="${document.getElementById(epadd-0.5).getAttribute("onclick")}">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label").innerHTML}
           </button>
           `
@@ -180,7 +181,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd-1)){
             end = end+`
-            <button class="ep" id="ep" ${document.getElementById(epadd-1).getAttribute("onclick")}>
+            <button class="ep" id="ep" onclick="${document.getElementById(epadd-1).getAttribute("onclick")}">
             ${document.getElementById(epadd-1).getElementsByTagName("label").innerHTML}
             </button>
             `
@@ -197,6 +198,7 @@ function listaep(anime)
     }
     function eppage(div){
        var page = document.getElementById('animepage');
+       page.style.display="none";
        episodes = div.innerHTML;
        var epcurrent = episode();
        epinlist(epcurrent);
@@ -220,7 +222,6 @@ function listaep(anime)
           document.getElementById("next").style.opacity = 0.2;
          }
        }
-       page.remove();
     }
     function animn() {
       return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
