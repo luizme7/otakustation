@@ -133,10 +133,10 @@ function listaep(anime)
     function epinlist(epc) {
       if(epc!=""){epadd=epc};
       if(current==""||current=="+"){
-        if(document.getElementById(epcurrent+0.5)){
+        if(document.getElementById(epadd+0.5)){
           end = end+`
-          <button class="ep" id="ep" ${document.getElementById(epcurrent+0.5).getAttribute("onclick")}>
-          ${document.getElementById(epcurrent+0.5).getElementsByTagName("label").innerHTML}
+          <button class="ep" id="ep" ${document.getElementById(epadd+0.5).getAttribute("onclick")}>
+          ${document.getElementById(epadd+0.5).getElementsByTagName("label").innerHTML}
           </button>
           `
           epadd=epadd+0.5;
@@ -144,10 +144,10 @@ function listaep(anime)
           epinlist("");
           return;
         }else{
-          if(document.getElementById(epcurrent+1)){
+          if(document.getElementById(epadd+1)){
             end = end+`
-            <button class="ep" id="ep" ${document.getElementById(epcurrent+1).getAttribute("onclick")}>
-            ${document.getElementById(epcurrent+1).getElementsByTagName("label").innerHTML}
+            <button class="ep" id="ep" ${document.getElementById(epadd+1).getAttribute("onclick")}>
+            ${document.getElementById(epadd+1).getElementsByTagName("label").innerHTML}
             </button>
             `
             epadd=epadd+1;
@@ -168,20 +168,20 @@ function listaep(anime)
         }
       }
       if(current=="-"){
-        if(document.getElementById(epcurrent-0.5)){
+        if(document.getElementById(epadd-0.5)){
           end = end+`
-          <button class="ep" id="ep" ${document.getElementById(epcurrent-0.5).getAttribute("onclick")}>
-          ${document.getElementById(epcurrent-0.5).getElementsByTagName("label").innerHTML}
+          <button class="ep" id="ep" ${document.getElementById(epadd-0.5).getAttribute("onclick")}>
+          ${document.getElementById(epadd-0.5).getElementsByTagName("label").innerHTML}
           </button>
           `
           epadd=epadd-0.5;
           epinlist("");
           return;
         }else{
-          if(document.getElementById(epcurrent-1)){
+          if(document.getElementById(epadd-1)){
             end = end+`
-            <button class="ep" id="ep" ${document.getElementById(epcurrent-1).getAttribute("onclick")}>
-            ${document.getElementById(epcurrent-1).getElementsByTagName("label").innerHTML}
+            <button class="ep" id="ep" ${document.getElementById(epadd-1).getAttribute("onclick")}>
+            ${document.getElementById(epadd-1).getElementsByTagName("label").innerHTML}
             </button>
             `
             epadd=epadd-1;
