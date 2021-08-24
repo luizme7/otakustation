@@ -157,7 +157,7 @@ function listaep(anime)
           ${document.getElementById(Number(epadd)+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
-          epadd=epadd+0.5;
+          epadd=Number(epadd)+0.5;
           current="+";
           epinlist("");
         }else{
@@ -169,7 +169,7 @@ function listaep(anime)
             ${document.getElementById(Number(epadd)+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
-            epadd=epadd+1;
+            epadd=Number(epadd)+1;
             current="+";
             epinlist("");
           }else{
