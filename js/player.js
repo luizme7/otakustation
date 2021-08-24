@@ -145,17 +145,17 @@ function listaep(anime)
       badend=badend+1;
     }
 
-    var epadd = "";
+    var epadd = 0;
     var current = "";
     function epinlist(epc) {
       if(epc!=""){epadd=epc};
       if(current==""||current=="+"){
-        if(document.getElementById(epadd+0.5)){
+        if(document.getElementById(Number(epadd)+0.5)){
           var value = "";
-          value=document.getElementById(epadd+0.5).getAttribute("onclick");
+          value=document.getElementById(Number(epadd)+0.5).getAttribute("onclick");
           end = end+`
           <button class="ep" id="ep">
-          ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
+          ${document.getElementById(Number(epadd)+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
           epadd=epadd+0.5;
@@ -163,12 +163,12 @@ function listaep(anime)
           epinlist("");
           return;
         }else{
-          if(document.getElementById(epadd+1)){
+          if(document.getElementById(Number(epadd)+1)){
             var value = "";
-            value=document.getElementById(epadd+1).getAttribute("onclick");
+            value=document.getElementById(Number(epadd)+1).getAttribute("onclick");
             end = end+`
             <button class="ep" id="ep">
-            ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
+            ${document.getElementById(Number(epadd)+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
             epadd=epadd+1;
@@ -189,24 +189,24 @@ function listaep(anime)
         }
       }
       if(current=="-"){
-        if(document.getElementById(epadd-0.5)){
+        if(document.getElementById(Number(epadd)-0.5)){
           var value = "";
-          value=document.getElementById(epadd-0.5).getAttribute("onclick");
+          value=document.getElementById(Number(epadd)-0.5).getAttribute("onclick");
           end = end+`
           <button class="ep" id="ep">
-          ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
+          ${document.getElementById(Number(epadd)-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
           epadd=epadd-0.5;
           epinlist("");
           return;
         }else{
-          if(document.getElementById(epadd-1)){
+          if(document.getElementById(Number(epadd)-1)){
             var value = "";
-            value=document.getElementById(epadd-1).getAttribute("onclick");
+            value=document.getElementById(Number(epadd)-1).getAttribute("onclick");
             end = end+`
             <button class="ep" id="ep">
-            ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
+            ${document.getElementById(Number(epadd)-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
             epadd=epadd-1;
@@ -228,11 +228,11 @@ function listaep(anime)
        epinlist(epcurrent);
 
        
-       if(document.getElementById(epcurrent-0.5)){
-         prev = document.getElementById(epcurrent-0.5).getAttribute("onclick");
+       if(document.getElementById(Number(epcurrent)-0.5)){
+         prev = document.getElementById(Number(epcurrent)-0.5).getAttribute("onclick");
        }else{
         if(document.getElementById(Number(epcurrent)-1)){
-         prev = document.getElementById(epcurrent-1).getAttribute("onclick");
+         prev = document.getElementById(Number(epcurrent)-1).getAttribute("onclick");
         }else{
          document.getElementById("prev").style.opacity = 0.2;
         }
