@@ -152,7 +152,6 @@ function listaep(anime)
         if(document.getElementById(Number(epadd)+0.5)){
           var value = "";
           value=document.getElementById(Number(epadd)+0.5).getAttribute("onclick");
-          console.log(value);
           end = end+`
           <button class="ep" id="ep">
           ${document.getElementById(Number(epadd)+0.5).getElementsByTagName("label")[0].innerHTML}
@@ -165,7 +164,6 @@ function listaep(anime)
           if(document.getElementById(Number(epadd)+1)){
             var value = "";
             value=document.getElementById(Number(epadd)+1).getAttribute("onclick");
-            console.log(value);
             end = end+`
             <button class="ep" id="ep">
             ${document.getElementById(Number(epadd)+1).getElementsByTagName("label")[0].innerHTML}
@@ -189,7 +187,6 @@ function listaep(anime)
         if(document.getElementById(Number(epadd)-0.5)){
           var value = "";
           value=document.getElementById(Number(epadd)-0.5).getAttribute("onclick");
-          console.log(value);
           end = end+`
           <button class="ep" id="ep">
           ${document.getElementById(Number(epadd)-0.5).getElementsByTagName("label")[0].innerHTML}
@@ -201,7 +198,6 @@ function listaep(anime)
           if(document.getElementById(Number(epadd)-1)){
             var value = "";
             value=document.getElementById(Number(epadd)-1).getAttribute("onclick");
-            console.log(value);
             end = end+`
             <button class="ep" id="ep">
             ${document.getElementById(Number(epadd)-1).getElementsByTagName("label")[0].innerHTML}
