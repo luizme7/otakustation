@@ -158,7 +158,7 @@ function listaep(anime)
       if(current==""||current=="+"){
         if(document.getElementById(epadd+0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="${document.getElementById(epadd+0.5).getAttribute("onclick").substring(1,value.length-1)}">
+          <button class="ep" id="ep" onclick="${document.getElementById(epadd+0.5).getAttribute("onclick").substring(1,document.getElementById(epadd+0.5).getAttribute("onclick").length-1)}">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -169,7 +169,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd+1)){
             end = end+`
-            <button class="ep" id="ep" onclick="${document.getElementById(epadd+1).getAttribute("onclick").substring(1,value.length-1)}">
+            <button class="ep" id="ep" onclick="${document.getElementById(epadd+1).getAttribute("onclick").substring(1,document.getElementById(epadd+1).getAttribute("onclick").length-1)}">
             ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -193,7 +193,7 @@ function listaep(anime)
       if(current=="-"){
         if(document.getElementById(epadd-0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="${document.getElementById(epadd-0.5).getAttribute("onclick").substring(1,value.length-1)}">
+          <button class="ep" id="ep" onclick="${document.getElementById(epadd-0.5).getAttribute("onclick").substring(1,document.getElementById(epadd-0.5).getAttribute("onclick").length-1)}">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -203,7 +203,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd-1)){
             end = end+`
-            <button class="ep" id="ep" onclick="${document.getElementById(epadd-1).getAttribute("onclick").substring(1,value.length-1)}">
+            <button class="ep" id="ep" onclick="${document.getElementById(epadd-1).getAttribute("onclick").substring(1,document.getElementById(epadd-1).getAttribute("onclick").length-1)}">
             ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
