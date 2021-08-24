@@ -125,9 +125,19 @@ function listaep(anime)
         window.location.href = "https://otakustation.cf/watch/player"
     }
     var end = ""
+    var badend = 0
     function ended(){
       document.getElementById('eps').innerHTML = end;
-      document.getElementById('animepage').remove();
+      badend=badend+1;
+      checkbad();
+    }
+    function checkbad(){
+      if(badend==2){
+        document.getElementById('animepage').remove();
+      }else{
+        checkbad();
+        return;
+      }
     }
     var epadd = "";
     var current = "";
@@ -222,6 +232,7 @@ function listaep(anime)
           document.getElementById("next").style.opacity = 0.2;
          }
        }
+       badend=badend+1;
     }
     function animn() {
       return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
