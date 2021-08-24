@@ -133,9 +133,12 @@ function listaep(anime)
        episodes = div.innerHTML;
        var epcurrent = episode();
        var epadd = epcurrent;
-       var current = ""
+       var current = "";
+       var check = 0;
        epinlist();
         function epinlist() {
+          if(check>9){return}
+          check=check+1;
           if(current==""||current=="+"){
             if(document.getElementById(epcurrent+0.5)){
               end = end+`
