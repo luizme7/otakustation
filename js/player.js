@@ -106,6 +106,18 @@ function listaep(anime)
         redirecionar(next.substring(13,next.length-1))
       }
     }
+    function redirect(value){
+        var id = value.split("'", 10)[1];
+        var title = value.split("'", 10)[3];
+        var nativo = value.split("'", 10)[5];
+        var ep = value.split("'", 10)[7];
+        var getInput = 'https://mega.nz/embed/' + id
+        console.log(id)
+        console.log(title)
+        console.log(nativo)
+        console.log(ep)
+        console.log(getInput)
+    }
     function redirecionar(value)
     {
         var id = value.split("'", 10)[1];
@@ -146,7 +158,7 @@ function listaep(anime)
       if(current==""||current=="+"){
         if(document.getElementById(epadd+0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd+0.5).getAttribute("onclick").substring(13,document.getElementById(epadd+0.5).getAttribute("onclick").length-1)})">
+          <button class="ep" id="ep" onclick="redirect(${document.getElementById(epadd+0.5).getAttribute("onclick").substring(13,document.getElementById(epadd+0.5).getAttribute("onclick").length-1)})">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -157,7 +169,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd+1)){
             end = end+`
-            <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd+1).getAttribute("onclick").substring(13,document.getElementById(epadd+1).getAttribute("onclick").length-1)})">
+            <button class="ep" id="ep" onclick="redirect(${document.getElementById(epadd+1).getAttribute("onclick").substring(13,document.getElementById(epadd+1).getAttribute("onclick").length-1)})">
             ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -181,7 +193,7 @@ function listaep(anime)
       if(current=="-"){
         if(document.getElementById(epadd-0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd-0.5).getAttribute("onclick").substring(13,document.getElementById(epadd-0.5).getAttribute("onclick").length-1)})">
+          <button class="ep" id="ep" onclick="redirect(${document.getElementById(epadd-0.5).getAttribute("onclick").substring(13,document.getElementById(epadd-0.5).getAttribute("onclick").length-1)})">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -191,7 +203,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd-1)){
             end = end+`
-            <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd-1).getAttribute("onclick").substring(13,document.getElementById(epadd-1).getAttribute("onclick").length-1)})">
+            <button class="ep" id="ep" onclick="redirect(${document.getElementById(epadd-1).getAttribute("onclick").substring(13,document.getElementById(epadd-1).getAttribute("onclick").length-1)})">
             ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
