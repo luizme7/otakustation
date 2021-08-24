@@ -147,8 +147,7 @@ function listaep(anime)
 
     var epadd = 0;
     var current = "";
-    function epinlist(epc) {
-      if(epc!=""){epadd=epc};
+    function epinlist() {
       if(current=="" || current=="+"){
         if(document.getElementById(Number(epadd)+0.5)){
           var value = "";
@@ -218,7 +217,10 @@ function listaep(anime)
        page.style.display="none";
        episodes = div.innerHTML;
        var epcurrent = episode();
-       epinlist(epcurrent);
+       if(epadd==0){
+         epadd=epcurrent;
+       }
+       epinlist();
 
        
        if(document.getElementById(Number(epcurrent)-0.5)){
