@@ -124,10 +124,74 @@ function listaep(anime)
         }
         window.location.href = "https://otakustation.cf/watch/player"
     }
+    var end = ""
+    function ended(){
+      document.getElementById('eps').innerHTML = end
+    }
     function eppage(div){
        var page = document.getElementById('animepage');
        episodes = div.innerHTML;
        var epcurrent = episode();
+       var epadd = epcurrent;
+       var current = ""
+       epsn();
+       function epsn(){
+         if(current==""||current=="+"){
+          if(document.getElementById(epcurrent+0.5)){
+            end = end+`
+            <button class="ep" id="ep" ${document.getElementById(epcurrent+0.5).getAttribute("onclick")}>
+            ${document.getElementById(epcurrent+0.5).getElementsByTagName("label").innerHTML}
+            </button>
+            `
+            epadd=epadd+0.5;
+            epsn();
+            current="+";
+          }else{
+            if(document.getElementById(epcurrent+1)){
+              end = end+`
+              <button class="ep" id="ep" ${document.getElementById(epcurrent+1).getAttribute("onclick")}>
+              ${document.getElementById(epcurrent+1).getElementsByTagName("label").innerHTML}
+              </button>
+              `
+              epadd=epadd+1;
+              epsn();
+              current="+";
+            }else{
+              if(current=="+"){
+                ended();
+              }else{
+                current="-";
+                epsn();
+              }
+            }
+          }
+        }
+        if(current=="-"){
+          if(document.getElementById(epcurrent-0.5)){
+            end = end+`
+            <button class="ep" id="ep" ${document.getElementById(epcurrent-0.5).getAttribute("onclick")}>
+            ${document.getElementById(epcurrent-0.5).getElementsByTagName("label").innerHTML}
+            </button>
+            `
+            epadd=epadd-0.5;
+            epsn();
+          }else{
+            if(document.getElementById(epcurrent-1)){
+              end = end+`
+              <button class="ep" id="ep" ${document.getElementById(epcurrent-1).getAttribute("onclick")}>
+              ${document.getElementById(epcurrent-1).getElementsByTagName("label").innerHTML}
+              </button>
+              `
+              epadd=epadd-1;
+              epsn();
+            }else{
+              ended();
+            }
+          }
+        }
+      }
+
+       
        if(document.getElementById(epcurrent-0.5)){
          prev = document.getElementById(epcurrent-0.5).getAttribute("onclick");
        }else{

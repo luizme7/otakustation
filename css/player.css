@@ -1,3 +1,27 @@
+.eps{
+  background-color: black;
+  width: 89.9%;
+  justify-content: center;
+  height: 150px;
+  margin: 0 auto;
+  overflow-y: auto;
+}
+
+.ep{
+  color:white;
+  margin: 0 auto;
+  background: #343a40;
+  width: 100%;
+  height: 50px;
+  display: block;
+  position: relative;
+  flex-wrap: wrap;
+  padding-top: 1rem;
+  border-color: black;
+  border: double;
+}
+
+
 .navbar-brand{
   z-index:1;
   padding-left: 16px;
