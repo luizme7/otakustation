@@ -191,7 +191,7 @@ function listaep(anime)
               }
             }
           }
-        }, 100);
+        }
 
        
        if(document.getElementById(epcurrent-0.5)){
