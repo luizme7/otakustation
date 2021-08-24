@@ -128,7 +128,10 @@ function listaep(anime)
     function ended(){
       document.getElementById('eps').innerHTML = end
     }
-    function epinlist() {
+    var epadd = "";
+    var current = "";
+    function epinlist(epc) {
+      if(epc!=""){epadd=epc};
       if(current==""||current=="+"){
         if(document.getElementById(epcurrent+0.5)){
           end = end+`
@@ -138,7 +141,7 @@ function listaep(anime)
           `
           epadd=epadd+0.5;
           current="+";
-          epinlist();
+          epinlist("");
           return;
         }else{
           if(document.getElementById(epcurrent+1)){
@@ -149,7 +152,7 @@ function listaep(anime)
             `
             epadd=epadd+1;
             current="+";
-            epinlist();
+            epinlist("");
             return;
           }else{
             if(current=="+"){
@@ -158,7 +161,7 @@ function listaep(anime)
               return;
             }else{
               current="-";
-              epinlist();
+              epinlist("");
               return;
             }
           }
@@ -172,7 +175,7 @@ function listaep(anime)
           </button>
           `
           epadd=epadd-0.5;
-          epinlist();
+          epinlist("");
           return;
         }else{
           if(document.getElementById(epcurrent-1)){
@@ -182,7 +185,7 @@ function listaep(anime)
             </button>
             `
             epadd=epadd-1;
-            epinlist();
+            epinlist("");
             return;
           }else{
             ended();
@@ -196,9 +199,7 @@ function listaep(anime)
        var page = document.getElementById('animepage');
        episodes = div.innerHTML;
        var epcurrent = episode();
-       var epadd = epcurrent;
-       var current = "";
-       epinlist();
+       epinlist(epcurrent);
 
        
        if(document.getElementById(epcurrent-0.5)){
