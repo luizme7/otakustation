@@ -1175,6 +1175,20 @@
       "url":"love-live-superstar",
       "mega":"",
       "nativo":"cckkr2xqt"
+    },
+    {
+      "name":"Tensei Shitara Slime Datta Ken 2nd Season",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628786785/animes/thumb/tensei-shitara-slime-datta-ken-thumb_u8u853.jpg",
+      "day":"24",
+      "month":"8",
+      "year":"2021",
+      "hour":"12",
+      "minute":"15",
+      "ep":"20",
+      "season":"2",
+      "url":"tensei-shitara-slime-datta-ken-2nd-season",
+      "mega":"",
+      "nativo":"sxd2jqphe"
     }
     
 
@@ -2071,6 +2085,34 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/tonikaku-kawaii-sns",
       "format":"Ova"
+    },
+    
+    {
+      "id":64,
+      "name":"Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+      "altname":"The world's best assassin",
+      "data":"?? de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629819209/animes/icon/sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-icon_whvshh.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru",
+      "format":"Anime"
+    },
+    
+    {
+      "id":65,
+      "name":"Mushoku Tensei: Isekai Ittara Honki Dasu",
+      "altname":"Mushoku Tensei: Jobless Reincarnation",
+      "data":"11 de janeiro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629820669/animes/icon/mushoku-tensei-isekai-ittara-honki-dasu-icon_rzurn3.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/mushoku-tensei-isekai-ittara-honki-dasu",
+      "format":"Anime"
     }
   ]
 }
