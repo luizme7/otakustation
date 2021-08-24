@@ -158,7 +158,7 @@ function listaep(anime)
           ${document.getElementById(Number(epadd)+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
-          epadd=epadd+0.5;
+          Number(epadd)=Number(epadd)+0.5;
           current="+";
           epinlist("");
           return;
@@ -171,7 +171,7 @@ function listaep(anime)
             ${document.getElementById(Number(epadd)+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
-            epadd=epadd+1;
+            Number(epadd)=Number(epadd)+1;
             current="+";
             epinlist("");
             return;
@@ -197,7 +197,7 @@ function listaep(anime)
           ${document.getElementById(Number(epadd)-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
-          epadd=epadd-0.5;
+          Number(epadd)=Number(epadd)-0.5;
           epinlist("");
           return;
         }else{
@@ -209,7 +209,7 @@ function listaep(anime)
             ${document.getElementById(Number(epadd)-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
-            epadd=epadd-1;
+            Number(epadd)=Number(epadd)-1;
             epinlist("");
             return;
           }else{
