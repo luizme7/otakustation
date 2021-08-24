@@ -117,6 +117,7 @@ function listaep(anime)
         console.log(nativo)
         console.log(ep)
         console.log(getInput)
+        return(title,nativo,ep,getInput)
     }
     function redirecionar(value)
     {
@@ -158,7 +159,8 @@ function listaep(anime)
       if(current==""||current=="+"){
         if(document.getElementById(epadd+0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="r${document.getElementById(epadd+0.5).getAttribute("onclick").substring(1,document.getElementById(epadd+0.5).getAttribute("onclick").length-1)})">
+          redirecionar('','Tensei shitara Slime Datta Ken 2nd Season - Episódio 19','fw9zzhw8h','19')
+          <button class="ep" id="ep" onclick="'${redirect(document.getElementById(epadd+0.5).getAttribute("onclick")).getInput}','${redirect(document.getElementById(epadd+0.5).getAttribute("onclick")).title}','${redirect(document.getElementById(epadd+0.5).getAttribute("onclick")).nativo}','${redirect(document.getElementById(epadd+0.5).getAttribute("onclick")).ep}'">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -169,7 +171,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd+1)){
             end = end+`
-            <button class="ep" id="ep" onclick="r${document.getElementById(epadd+1).getAttribute("onclick").substring(1,document.getElementById(epadd+1).getAttribute("onclick").length-1)})">
+            <button class="ep" id="ep" onclick="'${redirect(document.getElementById(epadd+1).getAttribute("onclick")).getInput}','${redirect(document.getElementById(epadd+1).getAttribute("onclick")).title}','${redirect(document.getElementById(epadd+1).getAttribute("onclick")).nativo}','${redirect(document.getElementById(epadd+1).getAttribute("onclick")).ep}'">
             ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -193,7 +195,7 @@ function listaep(anime)
       if(current=="-"){
         if(document.getElementById(epadd-0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="r${document.getElementById(epadd-0.5).getAttribute("onclick").substring(1,document.getElementById(epadd-0.5).getAttribute("onclick").length-1)})">
+          <button class="ep" id="ep" onclick="'${redirect(document.getElementById(epadd-0.5).getAttribute("onclick")).getInput}','${redirect(document.getElementById(epadd-0.5).getAttribute("onclick")).title}','${redirect(document.getElementById(epadd-0.5).getAttribute("onclick")).nativo}','${redirect(document.getElementById(epadd-0.5).getAttribute("onclick")).ep}'">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -203,7 +205,7 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd-1)){
             end = end+`
-            <button class="ep" id="ep" onclick="r${document.getElementById(epadd-1).getAttribute("onclick").substring(1,document.getElementById(epadd-1).getAttribute("onclick").length-1)})">
+            <button class="ep" id="ep" onclick="'${redirect(document.getElementById(epadd-1).getAttribute("onclick")).getInput}','${redirect(document.getElementById(epadd-1).getAttribute("onclick")).title}','${redirect(document.getElementById(epadd-1).getAttribute("onclick")).nativo}','${redirect(document.getElementById(epadd-1).getAttribute("onclick")).ep}'">
             ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
