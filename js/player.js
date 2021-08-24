@@ -136,8 +136,8 @@ function listaep(anime)
       if(current==""||current=="+"){
         if(document.getElementById(epadd+0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="${document.getElementById(epadd+0.5).getAttribute("onclick")}">
-          ${document.getElementById(epadd+0.5).getElementsByTagName("label").innerHTML}
+          <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd+0.5).getAttribute("onclick").substring(13,document.getElementById(epadd+0.5).getAttribute("onclick").length-1)})">
+          ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
           epadd=epadd+0.5;
@@ -147,8 +147,8 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd+1)){
             end = end+`
-            <button class="ep" id="ep" onclick="${document.getElementById(epadd+1).getAttribute("onclick")}">
-            ${document.getElementById(epadd+1).getElementsByTagName("label").innerHTML}
+            <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd+1).getAttribute("onclick").substring(13,document.getElementById(epadd+1).getAttribute("onclick").length-1)})">
+            ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
             epadd=epadd+1;
@@ -171,8 +171,8 @@ function listaep(anime)
       if(current=="-"){
         if(document.getElementById(epadd-0.5)){
           end = end+`
-          <button class="ep" id="ep" onclick="${document.getElementById(epadd-0.5).getAttribute("onclick")}">
-          ${document.getElementById(epadd-0.5).getElementsByTagName("label").innerHTML}
+          <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd-0.5).getAttribute("onclick").substring(13,document.getElementById(epadd-0.5).getAttribute("onclick").length-1)})">
+          ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
           epadd=epadd-0.5;
@@ -181,8 +181,8 @@ function listaep(anime)
         }else{
           if(document.getElementById(epadd-1)){
             end = end+`
-            <button class="ep" id="ep" onclick="${document.getElementById(epadd-1).getAttribute("onclick")}">
-            ${document.getElementById(epadd-1).getElementsByTagName("label").innerHTML}
+            <button class="ep" id="ep" onclick="redirecionar(${document.getElementById(epadd-1).getAttribute("onclick").substring(13,document.getElementById(epadd-1).getAttribute("onclick").length-1)})">
+            ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
             epadd=epadd-1;
