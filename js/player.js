@@ -136,59 +136,60 @@ function listaep(anime)
        var current = ""
        epsn();
        function epsn(){
-         if(current==""||current=="+"){
-          if(document.getElementById(epcurrent+0.5)){
-            end = end+`
-            <button class="ep" id="ep" ${document.getElementById(epcurrent+0.5).getAttribute("onclick")}>
-            ${document.getElementById(epcurrent+0.5).getElementsByTagName("label").innerHTML}
-            </button>
-            `
-            epadd=epadd+0.5;
-            epsn();
-            current="+";
-          }else{
-            if(document.getElementById(epcurrent+1)){
+         setInterval(function() {
+          if(current==""||current=="+"){
+            if(document.getElementById(epcurrent+0.5)){
               end = end+`
-              <button class="ep" id="ep" ${document.getElementById(epcurrent+1).getAttribute("onclick")}>
-              ${document.getElementById(epcurrent+1).getElementsByTagName("label").innerHTML}
+              <button class="ep" id="ep" ${document.getElementById(epcurrent+0.5).getAttribute("onclick")}>
+              ${document.getElementById(epcurrent+0.5).getElementsByTagName("label").innerHTML}
               </button>
               `
-              epadd=epadd+1;
-              epsn();
+              epadd=epadd+0.5;
               current="+";
             }else{
-              if(current=="+"){
-                ended();
+              if(document.getElementById(epcurrent+1)){
+                end = end+`
+                <button class="ep" id="ep" ${document.getElementById(epcurrent+1).getAttribute("onclick")}>
+                ${document.getElementById(epcurrent+1).getElementsByTagName("label").innerHTML}
+                </button>
+                `
+                epadd=epadd+1;
+                current="+";
               }else{
-                current="-";
-                epsn();
+                if(current=="+"){
+                  ended();
+                  current="end";
+                  return;
+                }else{
+                  current="-";
+                }
               }
             }
           }
-        }
-        if(current=="-"){
-          if(document.getElementById(epcurrent-0.5)){
-            end = end+`
-            <button class="ep" id="ep" ${document.getElementById(epcurrent-0.5).getAttribute("onclick")}>
-            ${document.getElementById(epcurrent-0.5).getElementsByTagName("label").innerHTML}
-            </button>
-            `
-            epadd=epadd-0.5;
-            epsn();
-          }else{
-            if(document.getElementById(epcurrent-1)){
+          if(current=="-"){
+            if(document.getElementById(epcurrent-0.5)){
               end = end+`
-              <button class="ep" id="ep" ${document.getElementById(epcurrent-1).getAttribute("onclick")}>
-              ${document.getElementById(epcurrent-1).getElementsByTagName("label").innerHTML}
+              <button class="ep" id="ep" ${document.getElementById(epcurrent-0.5).getAttribute("onclick")}>
+              ${document.getElementById(epcurrent-0.5).getElementsByTagName("label").innerHTML}
               </button>
               `
-              epadd=epadd-1;
-              epsn();
+              epadd=epadd-0.5;
             }else{
-              ended();
+              if(document.getElementById(epcurrent-1)){
+                end = end+`
+                <button class="ep" id="ep" ${document.getElementById(epcurrent-1).getAttribute("onclick")}>
+                ${document.getElementById(epcurrent-1).getElementsByTagName("label").innerHTML}
+                </button>
+                `
+                epadd=epadd-1;
+              }else{
+                ended();
+                current="end";
+                return;
+              }
             }
           }
-        }
+        }, 100);
       }
 
        
