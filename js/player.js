@@ -149,7 +149,7 @@ function listaep(anime)
     var current = "";
     function epinlist(epc) {
       if(epc!=""){epadd=epc};
-      if(current==""||current=="+"){
+      if(current=="" || current=="+"){
         if(document.getElementById(Number(epadd)+0.5)){
           var value = "";
           value=document.getElementById(Number(epadd)+0.5).getAttribute("onclick");
@@ -158,7 +158,7 @@ function listaep(anime)
           ${document.getElementById(Number(epadd)+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
-          Number(epadd)=Number(epadd)+0.5;
+          epadd=epadd+0.5;
           current="+";
           epinlist("");
           return;
@@ -171,7 +171,7 @@ function listaep(anime)
             ${document.getElementById(Number(epadd)+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
-            Number(epadd)=Number(epadd)+1;
+            epadd=epadd+1;
             current="+";
             epinlist("");
             return;
@@ -197,7 +197,7 @@ function listaep(anime)
           ${document.getElementById(Number(epadd)-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
-          Number(epadd)=Number(epadd)-0.5;
+          epadd=epadd-0.5;
           epinlist("");
           return;
         }else{
@@ -209,7 +209,7 @@ function listaep(anime)
             ${document.getElementById(Number(epadd)-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
-            Number(epadd)=Number(epadd)-1;
+            epadd=epadd-1;
             epinlist("");
             return;
           }else{
