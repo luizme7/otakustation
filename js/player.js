@@ -161,7 +161,6 @@ function listaep(anime)
           epadd=epadd+0.5;
           current="+";
           epinlist("");
-          return;
         }else{
           if(document.getElementById(Number(epadd)+1)){
             var value = "";
@@ -174,16 +173,13 @@ function listaep(anime)
             epadd=epadd+1;
             current="+";
             epinlist("");
-            return;
           }else{
             if(current=="+"){
               ended();
               current="end";
-              return;
             }else{
               current="-";
               epinlist("");
-              return;
             }
           }
         }
@@ -199,7 +195,6 @@ function listaep(anime)
           `
           epadd=epadd-0.5;
           epinlist("");
-          return;
         }else{
           if(document.getElementById(Number(epadd)-1)){
             var value = "";
@@ -211,11 +206,9 @@ function listaep(anime)
             `
             epadd=epadd-1;
             epinlist("");
-            return;
           }else{
             ended();
             current="end";
-            return;
           }
         }
       }
