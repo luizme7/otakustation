@@ -150,9 +150,10 @@ function listaep(anime)
       if(epc!=""){epadd=epc};
       if(current==""||current=="+"){
         if(document.getElementById(epadd+0.5)){
+          var value = "";
+          value=document.getElementById(epadd+0.5).getAttribute("onclick");
           end = end+`
-          redirecionar('','Tensei shitara Slime Datta Ken 2nd Season - Episódio 19','fw9zzhw8h','19')
-          <button class="ep" id="ep" onclick="${document.getElementById(epadd+0.5).getAttribute("onclick")}">
+          <button class="ep" id="ep" onclick="${value}">
           ${document.getElementById(epadd+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -162,8 +163,10 @@ function listaep(anime)
           return;
         }else{
           if(document.getElementById(epadd+1)){
+            var value = "";
+            value=document.getElementById(epadd+1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep" onclick="${document.getElementById(epadd+1).getAttribute("onclick")}">
+            <button class="ep" id="ep" onclick="${value}">
             ${document.getElementById(epadd+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -186,8 +189,10 @@ function listaep(anime)
       }
       if(current=="-"){
         if(document.getElementById(epadd-0.5)){
+          var value = "";
+          value=document.getElementById(epadd-0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep" onclick="${document.getElementById(epadd-0.5).getAttribute("onclick")}">
+          <button class="ep" id="ep" onclick="${value}">
           ${document.getElementById(epadd-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -196,8 +201,10 @@ function listaep(anime)
           return;
         }else{
           if(document.getElementById(epadd-1)){
+            var value = "";
+            value=document.getElementById(epadd-1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep" onclick="${document.getElementById(epadd-1).getAttribute("onclick")}">
+            <button class="ep" id="ep" onclick="${value}">
             ${document.getElementById(epadd-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -295,7 +302,9 @@ function listaep(anime)
     var timed = false;
     var checkExist = setInterval(function() {
       if(badend>1){
-        document.getElementById('animepage').remove();
+        if(document.getElementById('animepage')){
+          document.getElementById('animepage').remove();
+        }
       }
           if(document.getElementById('nativovideo')){
             if(localStorage.getItem(anim()+"ep"+episode())){
