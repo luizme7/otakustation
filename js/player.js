@@ -134,7 +134,8 @@ function listaep(anime)
        var epcurrent = episode();
        var epadd = epcurrent;
        var current = ""
-        var EpinList = setInterval(function() {
+       epinlist();
+        function epinlist() {
           if(current==""||current=="+"){
             if(document.getElementById(epcurrent+0.5)){
               end = end+`
@@ -144,6 +145,7 @@ function listaep(anime)
               `
               epadd=epadd+0.5;
               current="+";
+              epinlist();
             }else{
               if(document.getElementById(epcurrent+1)){
                 end = end+`
@@ -153,13 +155,14 @@ function listaep(anime)
                 `
                 epadd=epadd+1;
                 current="+";
+                epinlist();
               }else{
                 if(current=="+"){
                   ended();
                   current="end";
-                  return;
                 }else{
                   current="-";
+                  epinlist();
                 }
               }
             }
@@ -172,6 +175,7 @@ function listaep(anime)
               </button>
               `
               epadd=epadd-0.5;
+              epinlist();
             }else{
               if(document.getElementById(epcurrent-1)){
                 end = end+`
@@ -180,10 +184,10 @@ function listaep(anime)
                 </button>
                 `
                 epadd=epadd-1;
+                epinlist();
               }else{
                 ended();
                 current="end";
-                return;
               }
             }
           }
