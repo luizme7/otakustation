@@ -134,9 +134,7 @@ function listaep(anime)
        var epcurrent = episode();
        var epadd = epcurrent;
        var current = ""
-       epsn();
-       function epsn(){
-         setInterval(function() {
+        var EpinList = setInterval(function() {
           if(current==""||current=="+"){
             if(document.getElementById(epcurrent+0.5)){
               end = end+`
@@ -190,7 +188,6 @@ function listaep(anime)
             }
           }
         }, 100);
-      }
 
        
        if(document.getElementById(epcurrent-0.5)){
