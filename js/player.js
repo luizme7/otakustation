@@ -2,7 +2,7 @@ setTimeout(function(){
   if(document.getElementById('load')){
     document.getElementById('load').remove();
   }
-}, 5000);
+}, 6500);
 var playeratual = localStorage.getItem("playeratual")
 var volume = localStorage.getItem("nativovolume")
 if(!volume){
