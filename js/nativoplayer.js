@@ -120,7 +120,6 @@
     
         /*****************************/
         /* Embed preloader */
-        embed_container.appendChild( preloader );
 
         
         preloader = document.getElementById("preloader_videoelement");
