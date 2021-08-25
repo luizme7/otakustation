@@ -308,23 +308,27 @@ function listaep(anime)
         }
       }
           if(document.getElementById('nativovideo')){
-            if(localStorage.getItem(anim()+"ep"+episode())){
-              if(document.getElementById("nativovideo").currentTime>0){
+            if(document.getElementById('title').innerHTML == videotitle()){
+              if(localStorage.getItem(anim()+"ep"+episode())){
+                if(document.getElementById("nativovideo").currentTime>0){
+                  if(timed==false){
+                    timed=true;
+                    document.getElementById("nativovideo").currentTime = localStorage.getItem(anim()+"ep"+episode());
+                  }
+                }
+              }else{
                 if(timed==false){
                   timed=true;
-                  document.getElementById("nativovideo").currentTime = localStorage.getItem(anim()+"ep"+episode());
                 }
-              }
-            }else{
-              if(timed==false){
-                timed=true;
               }
             }
             if(document.getElementById("nativovideo").currentTime>5){
-              if(localStorage.getItem(anim()+"ep"+episode())){
-                localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
-              }else{
-                localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
+              if(document.getElementById('title').innerHTML == videotitle()){
+                if(localStorage.getItem(anim()+"ep"+episode())){
+                  localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
+                }else{
+                  localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
+                }
               }
             }
             if(localStorage.getItem("nativovolume")){
