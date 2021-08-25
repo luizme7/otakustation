@@ -1,3 +1,8 @@
+setTimeout(function(){
+  if(document.getElementById('load')){
+    document.getElementById('load').remove();
+  }
+}, 5000);
 var playeratual = localStorage.getItem("playeratual")
 var volume = localStorage.getItem("nativovolume")
 if(!volume){
@@ -315,7 +320,7 @@ function listaep(anime)
                 timed=true;
               }
             }
-            if(document.getElementById("nativovideo").currentTime>30){
+            if(document.getElementById("nativovideo").currentTime>5){
               if(localStorage.getItem(anim()+"ep"+episode())){
                 localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
               }else{

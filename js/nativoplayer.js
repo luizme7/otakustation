@@ -125,6 +125,7 @@
 
         
         preloader = document.getElementById("preloader_videoelement");
+        preloader.remove();
         
         /*****************************/
 
