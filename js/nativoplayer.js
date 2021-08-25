@@ -120,12 +120,10 @@
     
         /*****************************/
         /* Embed preloader */
-        var preloader = document.createElement( 'svg' );
         embed_container.appendChild( preloader );
 
         
         preloader = document.getElementById("preloader_videoelement");
-        preloader.remove();
         
         /*****************************/
 
