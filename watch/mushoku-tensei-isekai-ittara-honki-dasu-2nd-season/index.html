@@ -84,12 +84,22 @@
    <div class="pag1" id="pag1">
     </div>
       
-    </div>
+  </div>
+</div>
+
+<div class="scurrent">
+  <a href="#" class="backseason" id="currentpage"> Temporada <</a>
+  <a href="#" class="nextseason" id="currentpage"> > Temporada</a>
+</div>
       
       
       
     <div style="margin-top:150px"></div>
       <script>    
+        var back = document.getElementsByClassName("backseason")[0];
+        var next = document.getElementsByClassName("nextseason")[0];
+        back.style.color = "white";
+        back.href = "https://otakustation.cf/watch/mushoku-tensei-isekai-ittara-honki-dasu"
         
         function redirecionar(id,title,nativo,ep)
         {
