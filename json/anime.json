@@ -2239,6 +2239,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/peach-boy-riverside",
       "format":"Anime"
+    },
+    
+    {
+      "id":67,
+      "name":"Os Cavaleiros do Zodíaco",
+      "altname":"Saint Seiya: Knights of the Zodiac",
+      "data":"1986",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1629993151/animes/icon/os-cavaleiros-do-zodiaco-icon_twi5ts.jp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/os-cavaleiros-do-zodiaco",
+      "format":"Anime"
     }
   ]
 }
