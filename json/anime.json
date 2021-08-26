@@ -2281,6 +2281,34 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/os-cavaleiros-do-zodiaco",
       "format":"Anime"
+    },
+    
+    {
+      "id":68,
+      "name":"Mushoku Tensei: Isekai Ittara Honki Dasu 2nd Season",
+      "altname":"Mushoku Tensei: Jobless Reincarnation Part 2",
+      "data":"4 de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1630009798/animes/icon/mushoku-tensei-isekai-ittara-honki-dasu-2nd-season-icon_b1nnna.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/mushoku-tensei-isekai-ittara-honki-dasu-2nd-season",
+      "format":"Anime"
+    },
+    
+    {
+      "id":69,
+      "name":"Sword art Online",
+      "altname":"",
+      "data":"2012",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1630010133/animes/icon/sword-art-online-icon_lpjnmt.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/sword-art-online",
+      "format":"Anime"
     }
   ]
 }
