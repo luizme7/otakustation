@@ -264,6 +264,7 @@
                                 content_dom.style.borderColor = '#000';
                                 content_dom.className = "nativovideo";
                                 content_dom.id = "nativovideo";
+                                content_dom.removeAttribute("controls");
                                 content_dom.style.outline = "none";
                                 var video = content_dom;document.addEventListener ('keypress', (event) => {const keyName = event.key; if(keyName=="f"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){if(video.requestFullscreen) video.requestFullscreen();else if(video.webkitRequestFullscreen) video.webkitRequestFullscreen();else if(video.msRequestFullScreen) video.msRequestFullScreen();}}if(keyName=="4"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){video.currentTime=video.currentTime-10;}}if(keyName=="5"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){video.pause();}else{if(video.currentTime > 0 && video.paused && !video.ended && video.readyState > 2){video.play();}}}if(keyName=="m"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){if(video.muted) {video.muted=false;} else {video.muted=true;}}}if(keyName=="6"){if(video.currentTime > 0 && !video.paused && !video.ended && video.readyState > 2){video.currentTime=video.currentTime+10;}}});
                                                                 
@@ -314,7 +315,7 @@
     
     function getPlayButton()
     {
-        if(document.getElementById("nativovideo")){document.getElementById("nativovideo").removeAttribute("controls")};
+        console.log("1");
     	return `
         <button class="play-button" id="play-button" onclick="playbuttonstart()" type="button" aria-disabled="false">
             <img class="play-image" scr="https://cdn2.iconfinder.com/data/icons/media-player-ui/512/Media-Icon-13-512.png">
@@ -324,6 +325,7 @@
 
     function playbuttonstart()
     {
+        console.log("2");
         if(document.getElementById("nativovideo")){
             document.getElementById("nativovideo").setAttribute("controls","");
             document.getElementById("play-button").remove();
