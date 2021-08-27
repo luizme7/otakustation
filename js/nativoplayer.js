@@ -277,7 +277,7 @@
                                     console.log("start");
                                     if(content_dom){
                                         content_dom.setAttribute("controls","");
-                                        play_button.remove();
+                                        play_button.style.display = "none";
                                         content_dom.play();
                                     };
                                 };
