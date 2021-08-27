@@ -85,7 +85,7 @@
         }
         
         var play_button_id = "nativo_palyer__play_button__videoelement";
-        var play_button = document.createElement('svg');
+        var play_button = document.createElement('button');
         embed_container.appendChild( play_button );
         
         play_button.outerHTML = getPlayButton();
@@ -334,7 +334,7 @@
     
     function getPlayButton()
     {
-    	return '<div id="'+ play_button_id +'"><img style="height: 100%; background-color: rgba(0, 0, 0, 0.2); border-radius: 100%;" src="https://files.fm/images/player/play.svg" alt="Play" /></div>';
+    	return '<button id="'+ play_button_id +'"><img style="height: 100%; background-color: rgba(0, 0, 0, 0.2); border-radius: 100%;" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385" alt="Play" /></button>';
     }
 })();
 
