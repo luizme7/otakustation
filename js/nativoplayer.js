@@ -279,7 +279,6 @@
                                         content_dom.setAttribute("controls","");
                                         play_button.remove();
                                         content_dom.play();
-                                        initPlayer();
                                     };
                                 };
 
