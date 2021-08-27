@@ -84,30 +84,10 @@
             window.addEventListener('resize', refreshSize);
         }
         
-        var play_button_id = "nativo_palyer__play_button__videoelement";
-        var play_button = document.createElement('button');
+        var play_button = document.createElement('div');
         embed_container.appendChild( play_button );
         
-        play_button.outerHTML = getPlayButton();
-    
-        play_button = document.getElementById( play_button_id );
-        play_button.style.zIndex=1;
-        play_button.style.position="absolute";
-        play_button.style.cursor='pointer';
-        play_button.style.top = "50%";
-        play_button.style.left = "50%";
-        play_button.style.height = "10vh";
-        play_button.style.minHeight = "60px";
-        play_button.style.width = "10vh";
-        play_button.style.minWidth = "60px";
-        play_button.style.transform = "translate( -50%, -50% )";
-        play_button.className = "nativo_palyer__play_button";
-        play_button.onclick = function ()
-        {
-            play_button.style.display = 'none';
-            autoplay = true;
-            initPlayer()
-        };
+        play_button.innerHTML = getPlayButton();
     }
     else
     {
@@ -334,7 +314,22 @@
     
     function getPlayButton()
     {
-    	return '<button id="'+ play_button_id +'"><img style="height: 100%; background-color: rgba(0, 0, 0, 0.2); border-radius: 100%;" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385" alt="Play" /></button>';
+        if(document.getElementById("nativovideo")){document.getElementById("nativovideo").removeAttribute("controls")};
+    	return `
+        <button class="play-button" id="play-button" onclick="playbuttonstart()" type="button" aria-disabled="false">
+            <img class="play-image" scr="https://cdn2.iconfinder.com/data/icons/media-player-ui/512/Media-Icon-13-512.png">
+        </button>
+        `;
+    }
+
+    function playbuttonstart()
+    {
+        if(document.getElementById("nativovideo")){
+            document.getElementById("nativovideo").setAttribute("controls","");
+            document.getElementById("play-button").remove();
+            autoplay = true;
+            initPlayer();
+        };
     }
 })();
 

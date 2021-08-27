@@ -1,3 +1,27 @@
+.play-button{
+  width: auto;
+  height: auto;
+  background: none;
+  position: absolute;
+  outline: none;
+  border: none;
+  left: 50%;
+  top: 45%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.play-image{
+  width: 10vh;
+  height: 10vh;
+  outline: none;
+  border: none;
+  background: none;
+  z-index: 10;
+}
+
+
+
 .eps{
   background-color: black;
   width: 89.9%;
