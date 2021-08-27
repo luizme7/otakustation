@@ -266,15 +266,14 @@
                                 var play_button = document.createElement("div")               
                                 play_button.innerHTML =
                                 `
-                                <button class="play-button" id="play-button" onclick="playbuttonstart()" type="button" aria-disabled="false">
-                                    <img class="play-image" scr="https://cdn2.iconfinder.com/data/icons/media-player-ui/512/Media-Icon-13-512.png">
+                                <button class="play-button" id="play-button" type="button" aria-disabled="false">
+                                    <img class="play-image" src="https://res.cloudinary.com/otakustation/image/upload/v1630096162/play-button.png">
                                 </button>
                                 `
                                 embed_container.insertBefore(play_button, content_dom);
 
                                 var playb = document.getElementById("play-button")
                                 playb.onclick = function(){
-                                    console.log("start");
                                     if(content_dom){
                                         content_dom.setAttribute("controls","");
                                         play_button.style.display = "none";

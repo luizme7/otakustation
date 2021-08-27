@@ -334,11 +334,13 @@ function listaep(anime)
             if(localStorage.getItem("nativovolume")){
               if(localStorage.getItem("nativovolume")==document.getElementById('nativovideo').volume){
               }else{
-               if(auded==false){
-                auded=true;
-                document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
-               }
-               localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
+                if(document.getElementById("nativovideo").currentTime>0){
+                  if(auded==false){
+                    auded=true;
+                    document.getElementById('nativovideo').volume = localStorage.getItem("nativovolume");
+                  }
+                  localStorage.setItem("nativovolume",document.getElementById('nativovideo').volume);
+                }
               }
             }
           }
