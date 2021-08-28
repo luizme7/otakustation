@@ -1,6 +1,16 @@
 setTimeout(function(){
   if(document.getElementById('load')){
-    document.getElementById('load').remove();
+    if(!document.getElementById('loaderror')){
+      var label = document.createElement('label');
+      label.style.width = "100%";
+      label.style.height = "100%";
+      label.style.fontSize = "3vh";
+      label.style.zIndex = "10";
+      label.style.color = "white";
+      label.id = "loaderror";
+      label.innerHTML = "<label>Iniciando os players..</label>"
+      document.body.insertBefore(label, document.getElementById('load'));
+    }
   }
 }, 6500);
 var playeratual = localStorage.getItem("playeratual")
@@ -305,6 +315,25 @@ function listaep(anime)
       if(badend>1){
         if(document.getElementById('animepage')){
           document.getElementById('animepage').remove();
+        }
+      }
+      if(document.getElementById('nativovideo')){
+        if(document.getElementById('nativovideo').duration>0){
+          if(document.getElementById('load')){
+            document.getElementById('load').remove();
+          }
+          if(document.getElementById('loaderror')){
+            document.getElementById('loaderror').remove();
+          }
+        }
+      }else{
+        if(nativof()==""){
+          if(document.getElementById('load')){
+            document.getElementById('load').remove();
+          }
+          if(document.getElementById('loaderror')){
+            document.getElementById('loaderror').remove();
+          }
         }
       }
           if(document.getElementById('nativovideo')){
