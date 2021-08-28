@@ -7,6 +7,10 @@ setTimeout(function(){
       label.style.fontSize = "3vh";
       label.style.zIndex = "10";
       label.style.color = "white";
+      label.style.position = "fixed";
+      label.style.display = "block";
+      label.style.textAlign = "center";
+      label.style.top = "40%";
       label.id = "loaderror";
       label.innerHTML = "<label>Iniciando os players..</label>"
       document.body.insertBefore(label, document.getElementById('load'));
