@@ -229,18 +229,14 @@
         }
     </script>
 <script>
-  var allimg = document.getElementsByTagName('img');
   var checkimg = 0;
-  cimg();
-  function cimg()
-  {
+  var checkExist = setInterval(function() {
+    var allimg = document.getElementsByTagName('img');
     if(allimg[checkimg]){
       allimg[checkimg].setAttribute("onload","this.style.opacity=1");
-      checkimg=Number(checkimg)+1;
-      cimg();
-      return;
+      checkimg=checkimg+1;
     }
-  }
+  }, 100);
 </script>
   
 </html>
