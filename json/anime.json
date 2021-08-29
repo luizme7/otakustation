@@ -2491,6 +2491,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/sword-art-online",
       "format":"Anime"
+    },
+    
+    {
+      "id":70,
+      "name":"Code Geass: Hangyaku no Lelouch",
+      "altname":"Code Geass: Lelouch of the Rebellion",
+      "data":"2008",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1630196163/animes/icon/code-geass-hangyaku-no-lelouch-icon_iorhko.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/code-geass-hangyaku-no-lelouch",
+      "format":"Anime"
     }
   ]
 }
