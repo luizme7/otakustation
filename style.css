@@ -1,3 +1,12 @@
+img{
+  opacity: 0;
+  -webkit-transition: all 2s ease; 
+  -moz-transition: all 2s ease; 
+  -ms-transition: all 2s ease; 
+  -o-transition: all 2s ease; 
+}
+
+
 .lancamentos{
   margin-top: calc(((40px - 2vw) + 7vh) + 1vw);
   background-color: #212529;
