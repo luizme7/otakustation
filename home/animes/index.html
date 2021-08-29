@@ -230,9 +230,16 @@
     </script>
 <script>
   var allimg = document.getElementsByTagName('img');
-  for (var i = 0; i < allimg.length; ++i) {
-      var item = allimg[i];  
-      item.setAttribute("onload","this.style.opacity=1");
+  var checkimg = 0;
+  cimg();
+  function cimg()
+  {
+    if(allimg[checkimg]){
+      allimg[checkimg].setAttribute("onload","this.style.opacity=1");
+      checkimg=Number(checkimg)+1;
+      cimg();
+      return;
+    }
   }
 </script>
   
