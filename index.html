@@ -541,8 +541,14 @@
   var checkExist = setInterval(function() {
     var allimg = document.getElementsByTagName('img');
     if(allimg[checkimg]){
-      allimg[checkimg].setAttribute("onload","this.style.opacity=1");
+      if(allimg[checkimg].complete==true){
+        if(allimg[checkimg].style.opacity!=1){
+          allimg[checkimg].style.opacity=1;
+        }
+      }
       checkimg=checkimg+1;
+    }else{
+      checkimg=0;
     }
   }, 100);
 </script>
