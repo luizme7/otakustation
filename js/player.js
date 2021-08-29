@@ -235,6 +235,13 @@ function listaep(anime)
        var page = document.getElementById('animepage');
        page.style.display="none";
        episodes = div.innerHTML;
+       if(document.getElementById("s18")){
+        var s18 = document.createElement("div");
+        s18.innerHTML = `
+        <div class="s18"><label class="selo18">Selo <strong>+18</strong></label><button class="infob18" id="infob18"></button><div class="info18" id="info18"><label>Esta obra apresenta conteúdo não indicado para menores de 18 anos.</label></div></div><script>const b18 = document.getElementById('infob18');const i18 = document.getElementById('info18');b18.addEventListener('mouseenter', e => {i18.style.left = "0";});b18.addEventListener('mouseleave', e => {i18.style.left = "-1000px";});</script>
+        `
+        document.body.insertBefore(s18, document.getElementById('title'));
+       }
        var epcurrent = episode();
        if(epadd==0){
          epadd=epcurrent;

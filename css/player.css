@@ -1,3 +1,48 @@
+.infob18{
+  margin-top: 25px;
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  padding-right: 45px;
+  padding-left: 10px;
+  background: #08022d;
+  border-top-right-radius: 100px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  outline: none;
+  border: groove;
+}
+
+.info18{
+  margin-top: 25px; 
+  position: absolute; 
+  z-index: 1; 
+  left: -1000px; 
+  padding-right: 45px; 
+  padding-left: 60px; 
+  background: rgb(8, 2, 45); 
+  border-top-right-radius: 100px; 
+  transition: all 1s ease-in-out 0s;
+}
+
+.selo18{
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  padding-right: 15px;
+  padding-left: 8px;
+  background: #08022d;
+  border-bottom-right-radius: 100px;
+  border: groove;
+}
+
+.s18{
+  color: white;
+  padding-left: 10px;
+}
+
+
 .play-button{
   width: auto;
   height: auto;
@@ -131,6 +176,7 @@
 }
 
 .title{
+  margin-top: 30px;
   margin:auto;
   display:block;
   text-align:center;

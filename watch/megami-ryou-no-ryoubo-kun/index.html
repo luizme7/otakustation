@@ -35,6 +35,27 @@
      <hr class="divider">
   </div>
 </nav>
+<div class="s18">
+  <label class="selo18">Selo <strong>+18</strong></label>
+  <button class="infob18" id="infob18"></button>
+  <div class="info18" id="info18">
+    <label>
+      Esta obra apresenta conteúdo não indicado para menores de 18 anos.
+    </label>
+  </div>
+</div>
+  <script>
+    const b18 = document.getElementById('infob18');
+    const i18 = document.getElementById('info18');
+
+    b18.addEventListener('mouseenter', e => {
+      i18.style.left = "0";
+    });
+
+    b18.addEventListener('mouseleave', e => {
+      i18.style.left = "-1000px";
+    });
+  </script>
   <div class="animeinf">
     <img src="https://res.cloudinary.com/otakustation/image/upload/v1628167278/animes/icon/megami-ryou-no-ryoubo-kun-icon_t03q4u.webp" align="left" style="width:200px;height:325px;border-radius:20px">
         <div style="position:relative">
