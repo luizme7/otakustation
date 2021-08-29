@@ -201,7 +201,8 @@ body {
 }
 
 .titulolan{
-  background:none;
+  background: #212529;
+  border-radius: 10px;
   height:170px;
   position:relative;
   width:50%;
