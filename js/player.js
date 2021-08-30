@@ -278,7 +278,7 @@ function listaep(anime)
        if(document.getElementById("infoL")){
         var sL = document.createElement("div");
         sL.innerHTML = `
-        <div class="sL"><label class="seloL"><strong>Indicação</strong></label><button class="infobL" id="infobL">L</button><div class="infoL" id="infoL"><label>Esta obra apresenta conteúdo indicado a todos os públicos.</label></div></div>
+        <div class="sL"><label class="seloL"><strong>Indicação</strong></label><button class="infobL" id="infobL">L</button><div class="infoL" id="infoL"><label>Esta obra apresenta conteúdo indicado para todos os públicos.</label></div></div>
         `
         document.body.insertBefore(sL, document.getElementById('title'));
         const bL = document.getElementById('infobL');const iL = document.getElementById('infoL');bL.addEventListener('mouseenter', e => {iL.style.left = "0";});bL.addEventListener('mouseleave', e => {iL.style.left = "-1000px";});

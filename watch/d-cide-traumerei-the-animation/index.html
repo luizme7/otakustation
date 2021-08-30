@@ -33,25 +33,25 @@
      <hr class="divider">
   </div>
 </nav>
-<div class="s14">
-  <label class="selo14"><strong>Indicação</strong></label>
-  <button class="infob14" id="infob14">14</button>
-  <div class="info14" id="info14">
+<div class="sL">
+  <label class="seloL"><strong>Indicação</strong></label>
+  <button class="infobL" id="infobL">L</button>
+  <div class="infoL" id="infoL">
     <label>
-      Esta obra apresenta conteúdo não indicado para menores de 14 anos.
+      Esta obra apresenta conteúdo indicado para todos os públicos.
     </label>
   </div>
 </div>
 <script>
-  const b14 = document.getElementById('infob14');
-  const i14 = document.getElementById('info14');
+  const bL = document.getElementById('infobL');
+  const iL = document.getElementById('infoL');
 
-  b14.addEventListener('mouseenter', e => {
-    i14.style.left = "0";
+  bL.addEventListener('mouseenter', e => {
+    iL.style.left = "0";
   });
 
-  b14.addEventListener('mouseleave', e => {
-    i14.style.left = "-1000px";
+  bL.addEventListener('mouseleave', e => {
+    iL.style.left = "-1000px";
   });
 </script>
   <div class="animeinf">

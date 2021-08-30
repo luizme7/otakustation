@@ -32,6 +32,27 @@
      <hr class="divider">
   </div>
 </nav>
+<div class="s16">
+  <label class="selo16"><strong>Indicação</strong></label>
+  <button class="infob16" id="infob16">16</button>
+  <div class="info16" id="info16">
+    <label>
+      Esta obra apresenta conteúdo não indicado para menores de 16 anos.
+    </label>
+  </div>
+</div>
+<script>
+  const b16 = document.getElementById('infob16');
+  const i16 = document.getElementById('info16');
+
+  b16.addEventListener('mouseenter', e => {
+    i16.style.left = "0";
+  });
+
+  b16.addEventListener('mouseleave', e => {
+    i16.style.left = "-1000px";
+  });
+</script>
   <div class="animeinf">
     <img src="https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/tokyo-revengers-icon_wf68qy.webp" align="left" style="width:200px;height:325px;border-radius:20px">
         <div style="position:relative">

@@ -33,6 +33,27 @@
      <hr class="divider">
   </div>
 </nav>
+<div class="s12">
+  <label class="selo12"><strong>Indicação</strong></label>
+  <button class="infob12" id="infob12">12</button>
+  <div class="info12" id="info12">
+    <label>
+      Esta obra apresenta conteúdo não indicado para menores de 12 anos.
+    </label>
+  </div>
+</div>
+<script>
+  const b12 = document.getElementById('infob12');
+  const i12 = document.getElementById('info12');
+
+  b12.addEventListener('mouseenter', e => {
+    i12.style.left = "0";
+  });
+
+  b12.addEventListener('mouseleave', e => {
+    i12.style.left = "-1000px";
+  });
+</script>
   <div class="animeinf">
     <img src="
             https://res.cloudinary.com/otakustation/image/upload/v1629391121/animes/icon/non-non-biyori-icon_frrncl.webp
