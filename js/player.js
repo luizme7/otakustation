@@ -238,9 +238,50 @@ function listaep(anime)
        if(document.getElementById("info18")){
         var s18 = document.createElement("div");
         s18.innerHTML = `
-        <div class="s18"><label class="selo18">Selo <strong>+18</strong></label><button class="infob18" id="infob18"></button><div class="info18" id="info18"><label>Esta obra apresenta conteúdo não indicado para menores de 18 anos.</label></div></div><script>const b18 = document.getElementById('infob18');const i18 = document.getElementById('info18');b18.addEventListener('mouseenter', e => {i18.style.left = "0";});b18.addEventListener('mouseleave', e => {i18.style.left = "-1000px";});</script>
+        <div class="s18"><label class="selo18"><strong>18 anos</strong></label><button class="infob18" id="infob18"></button><div class="info18" id="info18"><label>Esta obra apresenta conteúdo não indicado para menores de 18 anos.</label></div></div>
         `
         document.body.insertBefore(s18, document.getElementById('title'));
+        const b18 = document.getElementById('infob18');const i18 = document.getElementById('info18');b18.addEventListener('mouseenter', e => {i18.style.left = "0";});b18.addEventListener('mouseleave', e => {i18.style.left = "-1000px";});
+       }
+       if(document.getElementById("info16")){
+        var s16 = document.createElement("div");
+        s16.innerHTML = `
+        <div class="s16"><label class="selo16"><strong>16 anos</strong></label><button class="infob16" id="infob16"></button><div class="info16" id="info16"><label>Esta obra apresenta conteúdo não indicado para menores de 16 anos.</label></div></div>
+        `
+        document.body.insertBefore(s16, document.getElementById('title'));
+        const b16 = document.getElementById('infob16');const i16 = document.getElementById('info16');b16.addEventListener('mouseenter', e => {i16.style.left = "0";});b16.addEventListener('mouseleave', e => {i16.style.left = "-1000px";});
+       }
+       if(document.getElementById("info14")){
+        var s14 = document.createElement("div");
+        s14.innerHTML = `
+        <div class="s14"><label class="selo14"><strong>14 anos</strong></label><button class="infob14" id="infob14"></button><div class="info14" id="info14"><label>Esta obra apresenta conteúdo não indicado para menores de 14 anos.</label></div></div>
+        `
+        document.body.insertBefore(s14, document.getElementById('title'));
+        const b14 = document.getElementById('infob14');const i14 = document.getElementById('info14');b14.addEventListener('mouseenter', e => {i14.style.left = "0";});b14.addEventListener('mouseleave', e => {i14.style.left = "-1000px";});
+       }
+       if(document.getElementById("info12")){
+        var s12 = document.createElement("div");
+        s12.innerHTML = `
+        <div class="s12"><label class="selo12"><strong>12 anos</strong></label><button class="infob12" id="infob12"></button><div class="info12" id="info12"><label>Esta obra apresenta conteúdo não indicado para menores de 12 anos.</label></div></div>
+        `
+        document.body.insertBefore(s12, document.getElementById('title'));
+        const b12 = document.getElementById('infob12');const i12 = document.getElementById('info12');b12.addEventListener('mouseenter', e => {i12.style.left = "0";});b12.addEventListener('mouseleave', e => {i12.style.left = "-1000px";});
+       }
+       if(document.getElementById("info10")){
+        var s10 = document.createElement("div");
+        s10.innerHTML = `
+        <div class="s10"><label class="selo10"><strong>10 anos</strong></label><button class="infob10" id="infob10"></button><div class="info10" id="info10"><label>Esta obra apresenta conteúdo não indicado para menores de 10 anos.</label></div></div>
+        `
+        document.body.insertBefore(s10, document.getElementById('title'));
+        const b10 = document.getElementById('infob10');const i10 = document.getElementById('info10');b10.addEventListener('mouseenter', e => {i10.style.left = "0";});b10.addEventListener('mouseleave', e => {i10.style.left = "-1000px";});
+       }
+       if(document.getElementById("infoL")){
+        var sL = document.createElement("div");
+        sL.innerHTML = `
+        <div class="sL"><label class="seloL"><strong>Livre</strong></label><button class="infobL" id="infobL"></button><div class="infoL" id="infoL"><label>Esta obra apresenta conteúdo indicado a todos os públicos.</label></div></div>
+        `
+        document.body.insertBefore(sL, document.getElementById('title'));
+        const bL = document.getElementById('infobL');const iL = document.getElementById('infoL');bL.addEventListener('mouseenter', e => {iL.style.left = "0";});bL.addEventListener('mouseleave', e => {iL.style.left = "-1000px";});
        }
        var epcurrent = episode();
        if(epadd==0){
