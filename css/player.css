@@ -1,4 +1,5 @@
 .infob18{
+  color: white;
   margin-top: 55px;
   position: absolute;
   z-index: 2;
@@ -6,16 +7,16 @@
   padding-right: 45px;
   padding-left: 10px;
   background: #08022d;
-  border-top-right-radius: 100px;
+  border-bottom-right-radius: 10px;
   width: 30px;
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info18{
-  margin-top: 55px; 
+  margin-top: 50px; 
   position: absolute; 
   z-index: 1; 
   left: -1000px; 
@@ -34,7 +35,7 @@
   padding-left: 8px;
   background: #08022d;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
   margin-top: 30px;
 }
 
@@ -45,6 +46,7 @@
 
 
 .infob16{
+  color: white;
   margin-top: 55px;
   position: absolute;
   z-index: 2;
@@ -52,16 +54,16 @@
   padding-right: 45px;
   padding-left: 10px;
   background: #fe0000;
-  border-top-right-radius: 100px;
+  border-bottom-right-radius: 10px;
   width: 30px;
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info16{
-  margin-top: 55px; 
+  margin-top: 50px; 
   position: absolute; 
   z-index: 1; 
   left: -1000px; 
@@ -80,7 +82,7 @@
   padding-left: 8px;
   background: #fe0000;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
   margin-top: 30px;
 }
 
@@ -91,6 +93,7 @@
 
 
 .infob14{
+  color: white;
   margin-top: 55px;
   position: absolute;
   z-index: 2;
@@ -98,16 +101,16 @@
   padding-right: 45px;
   padding-left: 10px;
   background: #ff6600;
-  border-top-right-radius: 100px;
+  border-bottom-right-radius: 10px;
   width: 30px;
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info14{
-  margin-top: 55px; 
+  margin-top: 50px; 
   position: absolute; 
   z-index: 1; 
   left: -1000px; 
@@ -126,7 +129,7 @@
   padding-left: 8px;
   background: #ff6600;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
   margin-top: 30px;
 }
 
@@ -137,6 +140,7 @@
 
 
 .infob12{
+  color: white;
   margin-top: 55px;
   position: absolute;
   z-index: 2;
@@ -144,16 +148,16 @@
   padding-right: 45px;
   padding-left: 10px;
   background: #ffcc00;
-  border-top-right-radius: 100px;
+  border-bottom-right-radius: 10px;
   width: 30px;
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info12{
-  margin-top: 55px; 
+  margin-top: 50px; 
   position: absolute; 
   z-index: 1; 
   left: -1000px; 
@@ -172,7 +176,7 @@
   padding-left: 8px;
   background: #ffcc00;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
   margin-top: 30px;
 }
 
@@ -183,6 +187,7 @@
 
 
 .infob10{
+  color: white;
   margin-top: 55px;
   position: absolute;
   z-index: 2;
@@ -190,16 +195,16 @@
   padding-right: 45px;
   padding-left: 10px;
   background: #00adff;
-  border-top-right-radius: 100px;
+  border-bottom-right-radius: 10px;
   width: 30px;
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info10{
-  margin-top: 55px; 
+  margin-top: 50px; 
   position: absolute; 
   z-index: 1; 
   left: -1000px; 
@@ -218,7 +223,7 @@
   padding-left: 8px;
   background: #00adff;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
   margin-top: 30px;
 }
 
@@ -229,6 +234,7 @@
 
 
 .infobL{
+  color: white;
   margin-top: 55px;
   position: absolute;
   z-index: 2;
@@ -236,16 +242,16 @@
   padding-right: 45px;
   padding-left: 10px;
   background: #00b150;
-  border-top-right-radius: 100px;
+  border-bottom-right-radius: 10px;
   width: 30px;
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .infoL{
-  margin-top: 55px; 
+  margin-top: 50px; 
   position: absolute; 
   z-index: 1; 
   left: -1000px; 
@@ -264,7 +270,7 @@
   padding-left: 8px;
   background: #00b150;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
   margin-top: 30px;
 }
 

@@ -1,4 +1,5 @@
 .infob18{
+  color: white;
   margin-top: 25px;
   position: fixed;
   z-index: 2;
@@ -11,11 +12,11 @@
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info18{
-  margin-top: 25px; 
+  margin-top: 20px; 
   position: fixed; 
   z-index: 1; 
   left: -1000px; 
@@ -34,7 +35,7 @@
   padding-left: 8px;
   background: #08022d;
   border-bottom-right-radius: 100px;
-  border: groove;
+  border: none;
 }
 
 .s18{
@@ -44,7 +45,8 @@
 
 
 .infob16{
-  margin-top: 55px;
+  color: white;
+  margin-top: 25px;
   position: fixed;
   z-index: 2;
   left: 0;
@@ -56,11 +58,11 @@
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info16{
-  margin-top: 55px; 
+  margin-top: 20px; 
   position: fixed; 
   z-index: 1; 
   left: -1000px; 
@@ -79,8 +81,8 @@
   padding-left: 8px;
   background: #fe0000;
   border-bottom-right-radius: 100px;
-  border: groove;
-  margin-top: 30px;
+  border: none;
+  
 }
 
 .s16{
@@ -90,7 +92,8 @@
 
 
 .infob14{
-  margin-top: 55px;
+  color: white;
+  margin-top: 25px;
   position: fixed;
   z-index: 2;
   left: 0;
@@ -102,11 +105,11 @@
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info14{
-  margin-top: 55px; 
+  margin-top: 20px; 
   position: fixed; 
   z-index: 1; 
   left: -1000px; 
@@ -125,8 +128,8 @@
   padding-left: 8px;
   background: #ff6600;
   border-bottom-right-radius: 100px;
-  border: groove;
-  margin-top: 30px;
+  border: none;
+  
 }
 
 .s14{
@@ -136,7 +139,8 @@
 
 
 .infob12{
-  margin-top: 55px;
+  color: white;
+  margin-top: 25px;
   position: fixed;
   z-index: 2;
   left: 0;
@@ -148,11 +152,11 @@
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info12{
-  margin-top: 55px; 
+  margin-top: 20px; 
   position: fixed; 
   z-index: 1; 
   left: -1000px; 
@@ -171,8 +175,8 @@
   padding-left: 8px;
   background: #ffcc00;
   border-bottom-right-radius: 100px;
-  border: groove;
-  margin-top: 30px;
+  border: none;
+  
 }
 
 .s12{
@@ -182,7 +186,8 @@
 
 
 .infob10{
-  margin-top: 55px;
+  color: white;
+  margin-top: 25px;
   position: fixed;
   z-index: 2;
   left: 0;
@@ -194,11 +199,11 @@
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .info10{
-  margin-top: 55px; 
+  margin-top: 20px; 
   position: fixed; 
   z-index: 1; 
   left: -1000px; 
@@ -217,8 +222,8 @@
   padding-left: 8px;
   background: #00adff;
   border-bottom-right-radius: 100px;
-  border: groove;
-  margin-top: 30px;
+  border: none;
+  
 }
 
 .s10{
@@ -228,7 +233,8 @@
 
 
 .infobL{
-  margin-top: 55px;
+  color: white;
+  margin-top: 25px;
   position: fixed;
   z-index: 2;
   left: 0;
@@ -240,11 +246,11 @@
   height: 30px;
   cursor: pointer;
   outline: none;
-  border: groove;
+  border: none;
 }
 
 .infoL{
-  margin-top: 55px; 
+  margin-top: 20px; 
   position: fixed; 
   z-index: 1; 
   left: -1000px; 
@@ -263,8 +269,8 @@
   padding-left: 8px;
   background: #00b150;
   border-bottom-right-radius: 100px;
-  border: groove;
-  margin-top: 30px;
+  border: none;
+  
 }
 
 .sL{
