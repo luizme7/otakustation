@@ -42,6 +42,18 @@
     </label>
   </div>
 </div>
+<script>
+  const b12 = document.getElementById('infob12');
+  const i12 = document.getElementById('info12');
+
+  b12.addEventListener('mouseenter', e => {
+    i12.style.left = "0";
+  });
+
+  b12.addEventListener('mouseleave', e => {
+    i12.style.left = "-1000px";
+  });
+</script>
   <div class="animeinf">
     <img src="https://res.cloudinary.com/otakustation/image/upload/v1629317848/animes/icon/kobayashi-san-chi-no-maid-dragon-icon_yhqc4x.webp" align="left" style="width:200px;height:325px;border-radius:20px">
         <div style="position:relative">

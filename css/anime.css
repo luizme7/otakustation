@@ -45,7 +45,7 @@
 
 .infob16{
   margin-top: 55px;
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 45px;
@@ -61,7 +61,7 @@
 
 .info16{
   margin-top: 55px; 
-  position: absolute; 
+  position: fixed; 
   z-index: 1; 
   left: -1000px; 
   padding-right: 45px; 
@@ -72,7 +72,7 @@
 }
 
 .selo16{
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 15px;
@@ -91,7 +91,7 @@
 
 .infob14{
   margin-top: 55px;
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 45px;
@@ -107,7 +107,7 @@
 
 .info14{
   margin-top: 55px; 
-  position: absolute; 
+  position: fixed; 
   z-index: 1; 
   left: -1000px; 
   padding-right: 45px; 
@@ -118,7 +118,7 @@
 }
 
 .selo14{
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 15px;
@@ -137,7 +137,7 @@
 
 .infob12{
   margin-top: 55px;
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 45px;
@@ -153,7 +153,7 @@
 
 .info12{
   margin-top: 55px; 
-  position: absolute; 
+  position: fixed; 
   z-index: 1; 
   left: -1000px; 
   padding-right: 45px; 
@@ -164,7 +164,7 @@
 }
 
 .selo12{
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 15px;
@@ -183,7 +183,7 @@
 
 .infob10{
   margin-top: 55px;
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 45px;
@@ -199,7 +199,7 @@
 
 .info10{
   margin-top: 55px; 
-  position: absolute; 
+  position: fixed; 
   z-index: 1; 
   left: -1000px; 
   padding-right: 45px; 
@@ -210,7 +210,7 @@
 }
 
 .selo10{
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 15px;
@@ -229,7 +229,7 @@
 
 .infobL{
   margin-top: 55px;
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 45px;
@@ -245,7 +245,7 @@
 
 .infoL{
   margin-top: 55px; 
-  position: absolute; 
+  position: fixed; 
   z-index: 1; 
   left: -1000px; 
   padding-right: 45px; 
@@ -256,7 +256,7 @@
 }
 
 .seloL{
-  position: absolute;
+  position: fixed;
   z-index: 2;
   left: 0;
   padding-right: 15px;

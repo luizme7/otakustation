@@ -42,6 +42,18 @@
     </label>
   </div>
 </div>
+<script>
+  const bL = document.getElementById('infobL');
+  const iL = document.getElementById('infoL');
+
+  bL.addEventListener('mouseenter', e => {
+    iL.style.left = "0";
+  });
+
+  bL.addEventListener('mouseleave', e => {
+    iL.style.left = "-1000px";
+  });
+</script>
   <div class="animeinf">
     <img src="
              https://res.cloudinary.com/otakustation/image/upload/v1628972740/animes/icon/kageki-shoujo-icon_ids090.jpg
