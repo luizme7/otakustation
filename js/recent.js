@@ -116,7 +116,53 @@ function checkdata(day,month,year,hour,minutes){
       }
     }else{
       if(year==ryear){
-        return rmonth-month+` meses atrás`;
+        if(rday-day>-1){
+          if(rmonth-month>0){
+            if(rmonth-month==1){
+              return `1 mês atrás`;
+            }else{
+              return rmonth-month+` meses atrás`;
+            }
+          }
+        }else{
+          if(rmonth-month>1){
+            if((rmonth-month)-1==1){
+              return `1 mês atrás`;
+            }else{
+              return (rmonth-month)-1+` meses atrás`;
+            }
+          }else{
+            if(rday-day==1&&24-(hour-rhour)<25){
+              if(rminutes>minutes || rminutes==minutes){
+               return 24-(hour-rhour)+` horas atrás`;
+              }else{
+               return 24-((hour-rhour)+1)+` horas atrás`;
+              }
+             }else{
+              if(rday-day>0 && (rhour>hour || rhour==hour)){
+               if((rminutes>minutes || rminutes==minutes)||(rhour-hour>0)){
+                if(rday-day==1){
+                 return `1 dia atrás`;
+                }else{
+                 return rday-day+` dias atrás`;
+                }
+               }else{
+                if(rday-day==1){
+                 return `1 dia atrás`;
+                }else{
+                 return (rday-day)-1+` dias atrás`;
+                }
+               }
+              }else{
+               if(rday-day==1){
+                return `1 dia atrás`;
+               }else{
+                return (rday-day)-1+` dias atrás`;
+               }
+              }
+             }
+          }
+        }
       }else{
         return ryear-year+` anos atrás`;
       }
