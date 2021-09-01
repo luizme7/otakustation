@@ -1,1 +1,2 @@
-RedirectMatch 404 ^/anime.json$
+Deny from all
+ErrorDocument 404 "https://otakustation.cf/404.html"
