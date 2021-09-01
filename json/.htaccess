@@ -1,2 +1,1 @@
-Deny from all
-ErrorDocument 404 "https://otakustation.cf/404.html"
+deny from all
