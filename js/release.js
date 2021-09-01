@@ -130,32 +130,32 @@ function checkdata(day,month,year,hour,minutes){
               return (rmonth-month)-1+` meses atrás`;
             }
           }else{
-            if(day-rday==1&&24-(hour-rhour)<25){
+            if((rday-day)+31==1&&24-(hour-rhour)<25){
               if(rminutes>minutes || rminutes==minutes){
                return 24-(hour-rhour)+` horas atrás`;
               }else{
                return 24-((hour-rhour)+1)+` horas atrás`;
               }
              }else{
-              if(day-rday>0 && (rhour>hour || rhour==hour)){
+              if((rday-day)+31>0 && (rhour>hour || rhour==hour)){
                if((rminutes>minutes || rminutes==minutes)||(rhour-hour>0)){
-                if(day-rday==1){
+                if((rday-day)+31==1){
                  return `1 dia atrás`;
                 }else{
-                 return day-rday+` dias atrás`;
+                 return (rday-day)+31+` dias atrás`;
                 }
                }else{
-                if(day-rday==1){
+                if((rday-day)+31==1){
                  return `1 dia atrás`;
                 }else{
-                 return (day-rday)-1+` dias atrás`;
+                 return ((rday-day)+31)-1+` dias atrás`;
                 }
                }
               }else{
-               if(day-rday==1){
+               if((rday-day)+31==1){
                 return `1 dia atrás`;
                }else{
-                return (day-rday)-1+` dias atrás`;
+                return ((rday-day)+31)-1+` dias atrás`;
                }
               }
              }
