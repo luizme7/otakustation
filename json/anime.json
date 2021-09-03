@@ -1791,6 +1791,20 @@
       "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
       "mega":"",
       "nativo":"cf5xb5bg4"
+    },
+    {
+      "name":"Kanojo mo Kanojo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628894208/animes/thumb/kanojo-mo-kanojo-thumb_eb7fip.jpg",
+      "day":"03",
+      "month":"9",
+      "year":"2021",
+      "hour":"17",
+      "minute":"00",
+      "ep":"10",
+      "season":"1",
+      "url":"kanojo-mo-kanojo",
+      "mega":"",
+      "nativo":"szxwb8a65"
     }
     
 
@@ -2812,6 +2826,34 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/saihate-no-paladin",
+      "format":"Anime"
+    },
+    
+    {
+      "id":73,
+      "name":"Rakudai Kishi No Cavalry",
+      "altname":"Chivalry of a Failed Knight",
+      "data":"2015",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1630703702/animes/icon/rakudai-kishi-no-cavalry-icon_zoaxrj.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/rakudai-kishi-no-cavalry",
+      "format":"Anime"
+    },
+    
+    {
+      "id":74,
+      "name":"Gakusen Toshi Asterisk",
+      "altname":"The Asterisk War",
+      "data":"2015",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1630705404/animes/icon/gakusen-toshi-asterisk-icon_dahxgm.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/gakusen-toshi-asterisk",
       "format":"Anime"
     }
   ]
