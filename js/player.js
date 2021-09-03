@@ -1,19 +1,41 @@
 setTimeout(function(){
-  if(document.getElementById('load')){
-    if(!document.getElementById('loaderror')){
-      var label = document.createElement('label');
-      label.style.width = "100%";
-      label.style.height = "100%";
-      label.style.fontSize = "3vh";
-      label.style.zIndex = "11";
-      label.style.color = "white";
-      label.style.position = "fixed";
-      label.style.display = "block";
-      label.style.textAlign = "center";
-      label.style.top = "40%";
-      label.id = "loaderror";
-      label.innerHTML = "<label>Buscando nativo..</label>"
-      document.body.insertBefore(label, document.getElementById('load'));
+  if(videoid()=="https://mega.nz/embed/" && nativof()==""){
+    if(document.getElementById('load')){
+      document.getElementById('load').remove();
+      document.getElementById('videomega').remove();
+      document.getElementById('players').remove();
+      document.getElementById('setts').remove();
+      document.body.write("<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>");
+      if(document.getElementById("load")){
+        document.getElementById("load").remove();
+        }
+        if(document.getElementById("loaderror")){
+        document.getElementById("loaderror").remove();
+        }
+        if(document.getElementById("nativo_container__videoelement")){
+        document.getElementById("nativo_container__videoelement").remove();
+        }
+        if(document.getElementById("eps")){
+        document.getElementById("eps").remove();
+      }
+    }
+  }else{
+    if(document.getElementById('load')){
+      if(!document.getElementById('loaderror')){
+        var label = document.createElement('label');
+        label.style.width = "100%";
+        label.style.height = "100%";
+        label.style.fontSize = "3vh";
+        label.style.zIndex = "11";
+        label.style.color = "white";
+        label.style.position = "fixed";
+        label.style.display = "block";
+        label.style.textAlign = "center";
+        label.style.top = "40%";
+        label.id = "loaderror";
+        label.innerHTML = "<label>Buscando nativo..</label>"
+        document.body.insertBefore(label, document.getElementById('load'));
+      }
     }
   }
 }, 6500);
