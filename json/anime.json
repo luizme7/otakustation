@@ -2855,6 +2855,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/gakusen-toshi-asterisk",
       "format":"Anime"
+    },
+    
+    {
+      "id":75,
+      "name":"Hajimete no Gal",
+      "altname":"My First Girlfriend is a Gal",
+      "data":"2017",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1630706338/animes/icon/hajimete-no-gal-icon_zane6g.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/hajimete-no-gal",
+      "format":"Anime"
     }
   ]
 }
