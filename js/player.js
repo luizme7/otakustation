@@ -1,7 +1,27 @@
 setTimeout(function(){
   if(videoid()=="https://mega.nz/embed/" && nativof()==""){
     if(document.getElementById('load')){
-      document.getElementsByTagName("body")[0].innerHTML = "<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>";
+      document.getElementsByTagName("body")[0].innerHTML = `
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+      <nav class="navbar">
+        <a class="navbar-brand" href="https://otakustation.cf">
+          <img class="imagelogo" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Foslogo.png?v=1627848219800">
+        </a>
+        <div class="details" id="details" style="display:">
+          <a class="discordp" href="https://discord.gg/SkAHKCBw2w">
+            <i class="fab fa-discord"><label style="padding-left:5px;position:absolute;cursor:pointer;">Discord</label></i>
+          </a>
+          <a class="homep" href="https://otakustation.cf">Home</a>
+          <a class="animesp" href="https://otakustation.cf/home/animes">Animes</a>
+            <a href="https://otakustation.cf/watch/search" class="searchp">
+              <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height:25px;width:25px">
+            </a>
+           <hr class="divider">
+        </div>
+      </nav>
+      <i style="color:white;padding-left:10px;position:fixed;top:20%" class="fas fa-arrow-left"><a href="#" onclick="listaep(anim())" style="color: white;font-size: 20px;padding-left:10px;">Página do Anime</a></i>
+      <label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;width:100%;top:40%'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>
+      `;
     }
   }else{
     if(document.getElementById('load')){
@@ -350,7 +370,27 @@ function listaep(anime)
       }
     }
     if(videoid()=="https://mega.nz/embed/" && nativof()==""){
-      document.getElementsByTagName("body")[0].innerHTML = "<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>";
+      document.getElementsByTagName("body")[0].innerHTML = `
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+      <nav class="navbar">
+        <a class="navbar-brand" href="https://otakustation.cf">
+          <img class="imagelogo" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Foslogo.png?v=1627848219800">
+        </a>
+        <div class="details" id="details" style="display:">
+          <a class="discordp" href="https://discord.gg/SkAHKCBw2w">
+            <i class="fab fa-discord"><label style="padding-left:5px;position:absolute;cursor:pointer;">Discord</label></i>
+          </a>
+          <a class="homep" href="https://otakustation.cf">Home</a>
+          <a class="animesp" href="https://otakustation.cf/home/animes">Animes</a>
+            <a href="https://otakustation.cf/watch/search" class="searchp">
+              <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height:25px;width:25px">
+            </a>
+           <hr class="divider">
+        </div>
+      </nav>
+      <i style="color:white;padding-left:10px;position:fixed;top:20%" class="fas fa-arrow-left"><a href="#" onclick="listaep(anim())" style="color: white;font-size: 20px;padding-left:10px;">Página do Anime</a></i>
+      <label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;width:100%;top:40%'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>
+      `;
       if(document.getElementById("load")){
         document.getElementById("load").remove()
         }
