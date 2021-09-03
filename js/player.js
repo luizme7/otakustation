@@ -1,23 +1,7 @@
 setTimeout(function(){
   if(videoid()=="https://mega.nz/embed/" && nativof()==""){
     if(document.getElementById('load')){
-      document.getElementById('load').remove();
-      document.getElementById('videomega').remove();
-      document.getElementById('players').remove();
-      document.getElementById('setts').remove();
-      document.body.write("<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>");
-      if(document.getElementById("load")){
-        document.getElementById("load").remove();
-        }
-        if(document.getElementById("loaderror")){
-        document.getElementById("loaderror").remove();
-        }
-        if(document.getElementById("nativo_container__videoelement")){
-        document.getElementById("nativo_container__videoelement").remove();
-        }
-        if(document.getElementById("eps")){
-        document.getElementById("eps").remove();
-      }
+      document.getElementsByTagName("body")[0].innerHTML = "<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>";
     }
   }else{
     if(document.getElementById('load')){
@@ -366,10 +350,7 @@ function listaep(anime)
       }
     }
     if(videoid()=="https://mega.nz/embed/" && nativof()==""){
-      document.getElementById('videomega').remove()
-      document.getElementById('players').remove()
-      document.getElementById('setts').remove()
-      document.body.write("<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>")
+      document.getElementsByTagName("body")[0].innerHTML = "<label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>";
       if(document.getElementById("load")){
         document.getElementById("load").remove()
         }
