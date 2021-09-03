@@ -19,7 +19,7 @@ setTimeout(function(){
            <hr class="divider">
         </div>
       </nav>
-      <i style="color:white;padding-left:10px;position:fixed;top:20%" class="fas fa-arrow-left"><a href="#" onclick="listaep(anim())" style="color: white;font-size: 20px;padding-left:10px;">Página do Anime</a></i>
+      <i style="color:white;padding-left:10px;position:relative;padding-top:15px" class="fas fa-arrow-left"><a href="#" onclick="listaep(anim())" style="color: white;font-size: 20px;padding-left:10px;">Página do Anime</a></i>
       <label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;width:100%;top:40%'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>
       `;
     }
@@ -388,7 +388,7 @@ function listaep(anime)
            <hr class="divider">
         </div>
       </nav>
-      <i style="color:white;padding-left:10px;position:fixed;top:20%" class="fas fa-arrow-left"><a href="#" onclick="listaep(anim())" style="color: white;font-size: 20px;padding-left:10px;">Página do Anime</a></i>
+      <i style="color:white;padding-left:10px;position:relative;padding-top:15px" class="fas fa-arrow-left"><a href="#" onclick="listaep(anim())" style="color: white;font-size: 20px;padding-left:10px;">Página do Anime</a></i>
       <label style='color:white;text-align:center;display:block;font-size:20px;z-index:11;position:fixed;width:100%;top:40%'><strong>Este conteúdo ainda não foi adicionado ou houve algum problema. Contate-nos para solucionarmos o problema!</strong></label>
       `;
       if(document.getElementById("load")){
