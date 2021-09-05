@@ -1917,6 +1917,62 @@
       "url":"tokyo-revengers",
       "mega":"",
       "nativo":"p8t5yn8ng"
+    },
+    {
+      "name":"Edens Zero",
+      "thumb":"",
+      "day":"05",
+      "month":"9",
+      "year":"2021",
+      "hour":"13",
+      "minute":"00",
+      "ep":"21",
+      "season":"1",
+      "url":"edens-zero",
+      "mega":"",
+      "nativo":"v6txzq4cq"
+    },  
+    {
+      "name":"Kaizoku Oujo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629053588/animes/thumb/kaizoku-oujo-thumb_af9owr.jpg",
+      "day":"05",
+      "month":"9",
+      "year":"2021",
+      "hour":"13",
+      "minute":"00",
+      "ep":"5",
+      "season":"1",
+      "url":"kaizoku-oujo",
+      "mega":"",
+      "nativo":"fwq7nh57x"
+    },  
+    {
+      "name":"Tantei wa Mou, Shindeiru",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628356175/animes/thumb/tantei-wa-mou-shindeiru_j2tcad.jpg",
+      "day":"05",
+      "month":"9",
+      "year":"2021",
+      "hour":"13",
+      "minute":"00",
+      "ep":"10",
+      "season":"1",
+      "url":"tantei-wa-mou-shindeiru",
+      "mega":"",
+      "nativo":"zpuwabbd7"
+    },  
+    {
+      "name":"Shinigami Bocchan to Kuro Maid",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629064200/animes/thumb/shinigami-bocchan-to-kuro-maid_k7t2mb.jpg",
+      "day":"05",
+      "month":"9",
+      "year":"2021",
+      "hour":"13",
+      "minute":"00",
+      "ep":"10",
+      "season":"1",
+      "url":"shinigami-bocchan-to-kuro-maid",
+      "mega":"",
+      "nativo":"zgdetrexs"
     }
     
 
