@@ -72,7 +72,7 @@ function load2(ploaded,pageload,pageloaded,page) {
       </div>
     </button>
       `;
-      load2();
+      load2(ploaded,pageload,pageloaded,page);
       return;
     }
     }else{
