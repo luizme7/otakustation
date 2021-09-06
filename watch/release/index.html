@@ -37,45 +37,71 @@
     </div>
   </div>
  </body>
-<script>
-    function redirecionar(id,title,nativo,ep,anime)
-    {
-        var getInput = 'https://mega.nz/embed/' + id
-        localStorage.setItem("video",getInput);
-        localStorage.setItem("videotitle",title);
-        localStorage.setItem("anime",anime);
-        localStorage.setItem("episodio",ep)
-        if(!nativo==""){
-          localStorage.setItem("nativo",nativo);
-        }else{
-          localStorage.setItem("nativo","");
-        }
-        window.location.href = "https://otakustation.cf/watch/player"
-    }
-</script>
-<script>
-  var checkimg = 0;
-  var checkExist = setInterval(function() {
-    var allimg = document.getElementsByTagName('img');
-    if(allimg[checkimg]){
-      if(allimg[checkimg].complete==true){
-        if(allimg[checkimg].style.opacity!=1){
-          allimg[checkimg].style.opacity=1;
-        }
+  <script>
+      function redirecionar(id,title,nativo,ep,anime)
+      {
+          var getInput = 'https://mega.nz/embed/' + id
+          localStorage.setItem("video",getInput);
+          localStorage.setItem("videotitle",title);
+          localStorage.setItem("anime",anime);
+          localStorage.setItem("episodio",ep)
+          if(!nativo==""){
+            localStorage.setItem("nativo",nativo);
+          }else{
+            localStorage.setItem("nativo","");
+          }
+          window.location.href = "https://otakustation.cf/watch/player"
       }
-      checkimg=checkimg+1;
-    }else{
-      checkimg=0;
-    }
-  }, 1);
-</script>
-<style>
-img{
-  opacity: 0;
-  -webkit-transition: opacity 2s ease; 
-  -moz-transition: opacity 2s ease; 
-  -ms-transition: opacity 2s ease; 
-  -o-transition: opacity 2s ease; 
-}
-</style>
+  </script>
+  <script>
+    var checkimg = 0;
+    var checkExist = setInterval(function() {
+      var allimg = document.getElementsByTagName('img');
+      if(allimg[checkimg]){
+        if(allimg[checkimg].complete==true){
+          if(allimg[checkimg].style.opacity!=1){
+            allimg[checkimg].style.opacity=1;
+          }
+        }
+        checkimg=checkimg+1;
+      }else{
+        checkimg=0;
+      }
+    }, 1);
+  </script>
+  <style>
+  img{
+    opacity: 0;
+    -webkit-transition: opacity 2s ease; 
+    -moz-transition: opacity 2s ease; 
+    -ms-transition: opacity 2s ease; 
+    -o-transition: opacity 2s ease; 
+  }
+  </style>
+  <div class="pagel" id="pagel">
+    <a class="init" id="init" href="?page=1">
+      <i class="fas fa-angle-double-left" style="font-size: 51px;background-color: #212529;border-bottom-left-radius: 20px;border-bottom-right-radius: 5px;border-top-right-radius: 15px;transform: translateY(38.5%);">
+      </i>
+    </a>
+    <a class="back" id="back" href="#">
+      <i class="fas fa-angle-left" style="font-size: 50px;padding-left: 5px;padding-right: 5px;background-color: #212529;border-bottom-left-radius: 20px;border-bottom-right-radius: 5px;border-top-right-radius: 15px;transform: translateY(40%);">
+      </i>
+    </a>
+    <a class="pagep" id="pagep1" href="#">
+      <label class="pageptext">..</label>
+    </a>
+    <a class="pagep" id="pagep2" href="#">
+      <label class="pageptext">..</label>
+    </a>
+    <a class="pagep" id="pagep3" href="#">
+      <label class="pageptext">..</label>
+    </a>
+    <a class="pagep" id="pagep4" href="#">
+      <label class="pageptext">..</label>
+    </a>
+    <a class="next" id="next" href="#">
+      <i class="fas fa-angle-right" style="font-size: 50px;padding-left: 5px;padding-right: 5px;background-color: #212529;border-bottom-left-radius: 20px;border-bottom-right-radius: 5px;border-top-right-radius: 15px;transform: translateY(40%);">
+      </i>
+    </a>
+  </div>
 </html>

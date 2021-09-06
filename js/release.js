@@ -26,8 +26,10 @@ function load() {
   if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){
     if(page>0){
       list.back = page-1;
+      document.getElementById("next").href = "?page="+list.back;
       if(Object.keys(news).length==pageloaded+Number(12)||Object.keys(news).length>pageloaded+Number(12)){
         list.next = Number(page)+1;
+        document.getElementById("next").href = "?page="+list.next;
       }
     }
     ploaded=true;
@@ -36,6 +38,40 @@ function load() {
     if(pageloaded-soluction>0){
       pageloaded=pageloaded-soluction;
       ploaded=true;
+    }
+  }
+  if(Object.keys(news).length-(pageload-12)>-1||Object.keys(news).length-(pageload-12)==0){
+    if(page>1){
+      document.getElementById("pagep1").href = "?page="+Number(page)-1;
+      document.getElementById("pagep1").getElementsByTagName("label")[0].innerText = Number(page)-1;
+    }
+  }
+  if(Object.keys(news).length-(pageloaded+Number(12))>-1||Object.keys(news).length-(pageloaded-Number(12))==0){
+    if(page==1){
+      document.getElementById("pagep1").href = "?page="+page;
+      document.getElementById("pagep1").getElementsByTagName("label")[0].innerText = page;
+      document.getElementById("pagep2").href = "?page="+Number(page)+1;
+      document.getElementById("pagep2").getElementsByTagName("label")[0].innerText = Number(page)+1;
+    }else{
+      document.getElementById("pagep2").href = "?page="+page;
+      document.getElementById("pagep2").getElementsByTagName("label")[0].innerText = page;
+      document.getElementById("pagep3").href = "?page="+Number(page)+1;
+      document.getElementById("pagep3").getElementsByTagName("label")[0].innerText = Number(page)+1;
+    }
+  }
+  if(Object.keys(news).length-(pageloaded+Number(24))>-1||Object.keys(news).length-(pageloaded-Number(24))==0){
+    if(page==1){
+      document.getElementById("pagep3").href = "?page="+Number(page)+2;
+      document.getElementById("pagep3").getElementsByTagName("label")[0].innerText = Number(page)+2;
+    }else{
+      document.getElementById("pagep4").href = "?page="+Number(page)+2;
+      document.getElementById("pagep4").getElementsByTagName("label")[0].innerText = Number(page)+2;
+    }
+  }
+  if(Object.keys(news).length-(pageloaded+Number(36))>-1||Object.keys(news).length-(pageloaded-Number(36))==0){
+    if(page==1){
+      document.getElementById("pagep4").href = "?page="+Number(page)+3;
+      document.getElementById("pagep4").getElementsByTagName("label")[0].innerText = Number(page)+3;
     }
   }
   console.log(list);
