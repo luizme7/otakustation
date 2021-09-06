@@ -54,7 +54,7 @@ function load2(ploaded,pageload,pageloaded,page) {
       load = Number(pageload);
     }
     var r = Object.keys(news).length-load;
-    if(load<pageloaded+2 && r>0){
+    if(load<pageloaded+1 && r>0){
     load=load+1;
     if(r>0){
       var anime = news[r]
