@@ -40,10 +40,14 @@ function load2() {
   }
   console.log(list);
   console.log(page);
+  console.log(pageload);
+  console.log(pageloaded);
+  console.log(ploaded);
   if(ploaded==true){
-    var r = Object.keys(news).length-pageload;
-    pageload=pageload+1;
-    if(pageload<pageloaded+1 && r>0){
+    var load = Number(pageload);
+    var r = Object.keys(news).length-load;
+    load=load+1;
+    if(load<pageloaded && r>0){
     if(r>0){
       var anime = news[r]
       var thumb = anime.thumb
