@@ -26,10 +26,12 @@ function load() {
   if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){
     if(page>0){
       list.back = page-1;
-      document.getElementById("next").href = "?page="+list.back;
+      document.getElementById("back").href = "?page="+list.back;
+      document.getElementById("back").style.color = "white";
       if(Object.keys(news).length==pageloaded+Number(12)||Object.keys(news).length>pageloaded+Number(12)){
         list.next = Number(page)+1;
         document.getElementById("next").href = "?page="+list.next;
+        document.getElementById("next").style.color = "white";
       }
     }
     ploaded=true;
@@ -50,10 +52,12 @@ function load() {
     if(page==1){
       document.getElementById("pagep1").href = "?page="+page;
       document.getElementById("pagep1").getElementsByTagName("label")[0].innerText = page;
+      document.getElementById("pagep1").style.color = "white";
       document.getElementById("pagep2").href = "?page="+(Number(page)+1);
       document.getElementById("pagep2").getElementsByTagName("label")[0].innerText = Number(page)+Number(1);
     }else{
       document.getElementById("pagep2").href = "?page="+page;
+      document.getElementById("pagep2").style.color = "white";
       document.getElementById("pagep2").getElementsByTagName("label")[0].innerText = page;
       document.getElementById("pagep3").href = "?page="+(Number(page)+1);
       document.getElementById("pagep3").getElementsByTagName("label")[0].innerText = Number(page)+Number(1);
