@@ -72,7 +72,6 @@ function load2() {
     }
   }else{
     document.location.reload();
-    return
   }
 }
 
