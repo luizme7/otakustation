@@ -52,6 +52,8 @@ function load() {
     if(page>1){
       document.getElementById("pagep1").href = "?page="+(Number(page)-1);
       document.getElementById("pagep1").getElementsByTagName("label")[0].innerText = Number(page)-Number(1);
+      document.getElementById("pagep2").href = "?page="+page;
+      document.getElementById("pagep2").getElementsByTagName("label")[0].innerText = page;
     }
   }
   if(Object.keys(news).length-(pageloaded+Number(1))>-1||Object.keys(news).length-(pageloaded-Number(1))==0){
@@ -84,11 +86,6 @@ function load() {
       document.getElementById("pagep4").getElementsByTagName("label")[0].innerText = Number(page)+Number(3);
     }
   }
-  console.log(list);
-  console.log(page);
-  console.log(pageload);
-  console.log(pageloaded);
-  console.log(ploaded);
   load2(ploaded,pageload,pageloaded,page);
 }
 var typed = false;
