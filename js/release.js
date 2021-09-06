@@ -27,7 +27,7 @@ function load2() {
     if(page>0){
       list.back = page-1;
       if(Object.keys(news).length==pageloaded+Number(9)||Object.keys(news).length>pageloaded+Number(9)){
-        list.next = page+Number(1);
+        list.next = Number(page)+1;
       }
     }
     ploaded=true;
@@ -43,7 +43,7 @@ function load2() {
   if(ploaded==true){
     var r = Object.keys(news).length-pageload;
     pageload=pageload+1;
-    if(pageload<pageloaded+Number(1) && r>0){
+    if(pageload<pageloaded+1 && r>0){
     if(r>0){
       var anime = news[r]
       var thumb = anime.thumb
