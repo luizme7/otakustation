@@ -20,13 +20,13 @@ function includeHTML() {
 var inner2 = ""
 function load() {
   var urlAsString = document.location.href;var url = new URL(urlAsString);var search = url.search;var page = 1;var list = new Object();list.init = 1;list.back = 0;list.next = 0;var that = url;url.entries = {};var start = search[0] == "?" ? 1 : 0;var params = search.substring(start).split("&");params.forEach(function (str) {var array = str.split("=");var prop = array[0];var value = array[1];that.entries[prop] = value;if(prop=="page"){page = value;}});
-  var pageloaded = page*9;
-  var pageload = pageloaded-8;
+  var pageloaded = page*11;
+  var pageload = pageloaded-10;
   var ploaded = false;
   if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){
     if(page>0){
       list.back = page-1;
-      if(Object.keys(news).length==pageloaded+Number(9)||Object.keys(news).length>pageloaded+Number(9)){
+      if(Object.keys(news).length==pageloaded+Number(11)||Object.keys(news).length>pageloaded+Number(11)){
         list.next = Number(page)+1;
       }
     }
