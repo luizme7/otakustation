@@ -20,13 +20,13 @@ function includeHTML() {
 var inner2 = ""
 function load() {
   var urlAsString = document.location.href;var url = new URL(urlAsString);var search = url.search;var page = 1;var list = new Object();list.init = 1;list.back = 0;list.next = 0;var that = url;url.entries = {};var start = search[0] == "?" ? 1 : 0;var params = search.substring(start).split("&");params.forEach(function (str) {var array = str.split("=");var prop = array[0];var value = array[1];that.entries[prop] = value;if(prop=="page"){page = value;}});
-  var pageloaded = page*11;
-  var pageload = pageloaded-10;
+  var pageloaded = page*12;
+  var pageload = pageloaded-11;
   var ploaded = false;
   if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){
     if(page>0){
       list.back = page-1;
-      if(Object.keys(news).length==pageloaded+Number(11)||Object.keys(news).length>pageloaded+Number(11)){
+      if(Object.keys(news).length==pageloaded+Number(12)||Object.keys(news).length>pageloaded+Number(12)){
         list.next = Number(page)+1;
       }
     }
@@ -54,8 +54,8 @@ function load2(ploaded,pageload,pageloaded,page) {
       load = Number(pageload);
     }
     var r = Object.keys(news).length-load;
+    if(load<pageloaded+2 && r>0){
     load=load+1;
-    if(load<pageloaded+1 && r>0){
     if(r>0){
       var anime = news[r]
       var thumb = anime.thumb
