@@ -17,37 +17,44 @@ function includeHTML() {
     return;
 }
 
-var loaded2 = 1
 var inner2 = ""
 function load2() {
-  var r = Object.keys(news).length-loaded2;
-  loaded2=loaded2+1;
-  if(loaded2<1000 && r>0){
-   if(r>0){
-    var anime = news[r]
-    var thumb = anime.thumb
-    if(anime.nativo==""){
-    }else{
-      thumb = `https://fv2-2.failiem.lv/thumb_video_picture.php?i=${anime.nativo}`;
-    }
-    inner2=inner2+`
-    <button class="titulolan" onclick="redirecionar('${anime.mega}','${anime.name} - S${anime.season} Episódio ${anime.ep}','${anime.nativo}','${anime.ep}','${anime.url}')">
-    <img class="imagelan" src="${thumb}">
-      <div class="time"><span>Lançado em ${checkdata(anime.day,anime.month,anime.year,anime.hour,anime.minute)}</span></div>
-      <div class"lanarea" style="position:relative;display:flex;justify-content:center">
-          <label class="lanname"><strong>${animename(anime.name)}</strong></label>
-          <label class="lanepe">Episódio ${anime.ep}</label>
+  var urlAsString = document.location.href;var url = new URL(urlAsString);var search = url.search;var page = 1;var list = new Object();list.init = 1;list.back = 0;list.next = 0;var that = url;url.entries = {};var start = search[0] == "?" ? 1 : 0;var params = search.substring(start).split("&");params.forEach(function (str) {var array = str.split("=");var prop = array[0];var value = array[1];that.entries[prop] = value;if(prop=="page"){page = value;}});var pageloaded = page*9;var pageload = pageloaded-9;var ploaded = false;if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){if(page>0){list.back = page-1;if(Object.keys(news).length==pageloaded+Number(9)||Object.keys(news).length>pageloaded+Number(9)){list.next = page+1;}}ploaded=true;}else{var soluction = Object.keys(news).length-pageloaded;if(pageloaded-soluction>0){pageloaded=pageloaded-soluction;ploaded=true;}};
+  console.log(list);
+  console.log(page);
+  if(ploaded==true){
+    var r = Object.keys(news).length-pageload;
+    pageload=pageload+1;
+    if(pageload<pageloaded && r>0){
+    if(r>0){
+      var anime = news[r]
+      var thumb = anime.thumb
+      if(anime.nativo==""){
+      }else{
+        thumb = `https://fv2-2.failiem.lv/thumb_video_picture.php?i=${anime.nativo}`;
+      }
+      inner2=inner2+`
+      <button class="titulolan" onclick="redirecionar('${anime.mega}','${anime.name} - S${anime.season} Episódio ${anime.ep}','${anime.nativo}','${anime.ep}','${anime.url}')">
+      <img class="imagelan" src="${thumb}">
+        <div class="time"><span>Lançado em ${checkdata(anime.day,anime.month,anime.year,anime.hour,anime.minute)}</span></div>
+        <div class"lanarea" style="position:relative;display:flex;justify-content:center">
+            <label class="lanname"><strong>${animename(anime.name)}</strong></label>
+            <label class="lanepe">Episódio ${anime.ep}</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
       </div>
-     <div class="overlay">
-       <div class="oback"></div>
-      <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
-    </div>
-   </button>
-    `;
-    load2();
-   }
+    </button>
+      `;
+      load2();
+    }
+    }else{
+      lan();
+    }
   }else{
-    lan();
+    document.location.reload();
+    return
   }
 }
 
