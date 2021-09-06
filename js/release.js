@@ -54,6 +54,7 @@ function load() {
       document.getElementById("pagep1").getElementsByTagName("label")[0].innerText = Number(page)-Number(1);
       document.getElementById("pagep2").href = "?page="+page;
       document.getElementById("pagep2").getElementsByTagName("label")[0].innerText = page;
+      document.getElementById("pagep2").style.color = "white";
     }
   }
   if(Object.keys(news).length-(pageloaded+Number(1))>-1||Object.keys(news).length-(pageloaded-Number(1))==0){
