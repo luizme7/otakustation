@@ -45,9 +45,14 @@ function load() {
   console.log(ploaded);
   load2(ploaded,pageload,pageloaded,page);
 }
+var typed = false;
+var load;
 function load2(ploaded,pageload,pageloaded,page) {
   if(ploaded==true){
-    var load = Number(pageload);
+    if(typed==false){
+      typed = true;
+      load = Number(pageload);
+    }
     var r = Object.keys(news).length-load;
     load=load+1;
     if(load<pageloaded && r>0){
