@@ -23,7 +23,7 @@ function load() {
   var pageloaded = page*12;
   var pageload = pageloaded-11;
   var ploaded = false;
-  if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){
+  if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded||Object.keys(news).length<pageloaded){
     if(page>0){
       if(page>1){
         list.back = page-1;
@@ -43,6 +43,10 @@ function load() {
       pageloaded=pageloaded-soluction;
       ploaded=true;
     }
+  }
+  if(page>0){
+    document.getElementById("pagep1").href = "?page="+page;
+    document.getElementById("pagep1").getElementsByTagName("label")[0].innerText = page;
   }
   if(Object.keys(news).length-(pageloaded-1)>-1||Object.keys(news).length-(pageloaded-1)==0){
     if(page>1){
