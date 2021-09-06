@@ -19,13 +19,31 @@ function includeHTML() {
 
 var inner2 = ""
 function load2() {
-  var urlAsString = document.location.href;var url = new URL(urlAsString);var search = url.search;var page = 1;var list = new Object();list.init = 1;list.back = 0;list.next = 0;var that = url;url.entries = {};var start = search[0] == "?" ? 1 : 0;var params = search.substring(start).split("&");params.forEach(function (str) {var array = str.split("=");var prop = array[0];var value = array[1];that.entries[prop] = value;if(prop=="page"){page = value;}});var pageloaded = page*9;var pageload = pageloaded-9;var ploaded = false;if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){if(page>0){list.back = page-1;if(Object.keys(news).length==pageloaded+Number(9)||Object.keys(news).length>pageloaded+Number(9)){list.next = page+1;}}ploaded=true;}else{var soluction = Object.keys(news).length-pageloaded;if(pageloaded-soluction>0){pageloaded=pageloaded-soluction;ploaded=true;}};
+  var urlAsString = document.location.href;var url = new URL(urlAsString);var search = url.search;var page = 1;var list = new Object();list.init = 1;list.back = 0;list.next = 0;var that = url;url.entries = {};var start = search[0] == "?" ? 1 : 0;var params = search.substring(start).split("&");params.forEach(function (str) {var array = str.split("=");var prop = array[0];var value = array[1];that.entries[prop] = value;if(prop=="page"){page = value;}});
+  var pageloaded = page*9;
+  var pageload = pageloaded-9;
+  var ploaded = false;
+  if(Object.keys(news).length==pageloaded||Object.keys(news).length>pageloaded){
+    if(page>0){
+      list.back = page-1;
+      if(Object.keys(news).length==pageloaded+Number(9)||Object.keys(news).length>pageloaded+Number(9)){
+        list.next = page+Number(1);
+      }
+    }
+    ploaded=true;
+  }else{
+    var soluction = Object.keys(news).length-pageloaded;
+    if(pageloaded-soluction>0){
+      pageloaded=pageloaded-soluction;
+      ploaded=true;
+    }
+  }
   console.log(list);
   console.log(page);
   if(ploaded==true){
     var r = Object.keys(news).length-pageload;
     pageload=pageload+1;
-    if(pageload<pageloaded && r>0){
+    if(pageload<pageloaded+Number(1) && r>0){
     if(r>0){
       var anime = news[r]
       var thumb = anime.thumb
