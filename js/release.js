@@ -7,7 +7,7 @@ function includeHTML() {
         if (this.status == 200) {
           var response = this.responseText;
           news = JSON.parse(response).episodes;
-          load2();
+          load();
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
       }
@@ -18,7 +18,7 @@ function includeHTML() {
 }
 
 var inner2 = ""
-function load2() {
+function load() {
   var urlAsString = document.location.href;var url = new URL(urlAsString);var search = url.search;var page = 1;var list = new Object();list.init = 1;list.back = 0;list.next = 0;var that = url;url.entries = {};var start = search[0] == "?" ? 1 : 0;var params = search.substring(start).split("&");params.forEach(function (str) {var array = str.split("=");var prop = array[0];var value = array[1];that.entries[prop] = value;if(prop=="page"){page = value;}});
   var pageloaded = page*9;
   var pageload = pageloaded-8;
@@ -43,6 +43,9 @@ function load2() {
   console.log(pageload);
   console.log(pageloaded);
   console.log(ploaded);
+  load2(ploaded,pageload,pageloaded,page);
+}
+function load2(ploaded,pageload,pageloaded,page) {
   if(ploaded==true){
     var load = Number(pageload);
     var r = Object.keys(news).length-load;
