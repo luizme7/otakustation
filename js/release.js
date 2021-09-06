@@ -70,11 +70,15 @@ function load2() {
     </button>
       `;
       load2();
+      return;
     }
     }else{
       lan();
+      return;
     }
   }else{
+    document.location.reload();
+    return;
   }
 }
 
