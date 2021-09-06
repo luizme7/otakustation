@@ -55,7 +55,7 @@ function load2(ploaded,pageload,pageloaded,page) {
     }
     var r = Object.keys(news).length-load;
     load=load+1;
-    if(load<pageloaded && r>0){
+    if(load<pageloaded+1 && r>0){
     if(r>0){
       var anime = news[r]
       var thumb = anime.thumb
