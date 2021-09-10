@@ -1786,7 +1786,7 @@
       "year":"2021",
       "hour":"14",
       "minute":"15",
-      "ep":"8",
+      "ep":"9",
       "season":"2",
       "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
       "mega":"",
@@ -2169,6 +2169,48 @@
       "url":"sonny-boy",
       "mega":"",
       "nativo":"bm8jqgqjz"
+    },
+    {
+      "name":"Meikyuu Black Company",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357066/animes/thumb/meikyuu-black-company-thumb_lth5lc.jpg",
+      "day":"10",
+      "month":"9",
+      "year":"2021",
+      "hour":"11",
+      "minute":"25",
+      "ep":"10",
+      "season":"1",
+      "url":"meikyuu-black-company",
+      "mega":"",
+      "nativo":"2gk7tp66w"
+    },
+    {
+      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357085/animes/thumb/i-m-standing-on-a-million-lives-thumb_yfn9am.jpg",
+      "day":"10",
+      "month":"9",
+      "year":"2021",
+      "hour":"13",
+      "minute":"25",
+      "ep":"10",
+      "season":"2",
+      "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
+      "mega":"",
+      "nativo":"h9uqfqpbu"
+    },
+    {
+      "name":"Vanitas no Carte",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357185/animes/thumb/vanitas-no-carte-thumb_wqckfd.jpg",
+      "day":"10",
+      "month":"9",
+      "year":"2021",
+      "hour":"14",
+      "minute":"50",
+      "ep":"11",
+      "season":"1",
+      "url":"vanitas-no-carte",
+      "mega":"",
+      "nativo":"f4qqaab7k"
     }
     
 
