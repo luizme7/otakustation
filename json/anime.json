@@ -2337,6 +2337,48 @@
       "url":"tokyo-revengers",
       "mega":"",
       "nativo":"m64x6gsr2"
+    },  
+    {
+      "name":"Kaizoku Oujo",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629053588/animes/thumb/kaizoku-oujo-thumb_af9owr.jpg",
+      "day":"12",
+      "month":"9",
+      "year":"2021",
+      "hour":"9",
+      "minute":"00",
+      "ep":"6",
+      "season":"1",
+      "url":"kaizoku-oujo",
+      "mega":"",
+      "nativo":"7j6zdzuu3"
+    },  
+    {
+      "name":"Tantei wa Mou, Shindeiru",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628356175/animes/thumb/tantei-wa-mou-shindeiru_j2tcad.jpg",
+      "day":"12",
+      "month":"9",
+      "year":"2021",
+      "hour":"11",
+      "minute":"00",
+      "ep":"11",
+      "season":"1",
+      "url":"tantei-wa-mou-shindeiru",
+      "mega":"",
+      "nativo":""
+    },  
+    {
+      "name":"Shinigami Bocchan to Kuro Maid",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629064200/animes/thumb/shinigami-bocchan-to-kuro-maid_k7t2mb.jpg",
+      "day":"12",
+      "month":"9",
+      "year":"2021",
+      "hour":"11",
+      "minute":"00",
+      "ep":"11",
+      "season":"1",
+      "url":"shinigami-bocchan-to-kuro-maid",
+      "mega":"",
+      "nativo":""
     }
     
 
