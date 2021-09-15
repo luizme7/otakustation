@@ -2518,7 +2518,7 @@
       "season":"1",
       "url":"kobayashi-san-chi-no-maid-dragon-s",
       "mega":"",
-      "nativo":""
+      "nativo":"arx7qegbb"
     }
     
 
@@ -3582,6 +3582,48 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/hajimete-no-gal",
+      "format":"Anime"
+    },
+    
+    {
+      "id":76,
+      "name":"Visual Prison",
+      "altname":"",
+      "data":"9 de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1631722860/animes/icon/visual-prison-icon_m77joz.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/visual-prison",
+      "format":"Anime"
+    },
+    
+    {
+      "id":77,
+      "name":"Tsuki to Laika to Nosferatu",
+      "altname":"Moon",
+      "data":"4 de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1631722896/animes/icon/tsuki-to-laika-to-nosferatu-icon_b2s4wc.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/tsuki-to-laika-to-nosferatu",
+      "format":"Anime"
+    },
+    
+    {
+      "id":78,
+      "name":"Build Divide: Code Black",
+      "altname":"Build Divide: #000000",
+      "data":"?? de outubro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1631722911/animes/icon/build-divide-code-black-icon_ianc0h.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/build-divide-code-black",
       "format":"Anime"
     }
   ]
