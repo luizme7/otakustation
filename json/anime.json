@@ -2575,6 +2575,34 @@
       "url":"peach-boy-riverside",
       "mega":"",
       "nativo":"vaxjp2nmc"
+    },
+    {
+      "name":"Sonny Boy",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628362454/animes/thumb/sonny-boy-thumb_d4vxot.jpg",
+      "day":"16",
+      "month":"9",
+      "year":"2021",
+      "hour":"20",
+      "minute":"00",
+      "ep":"10",
+      "season":"1",
+      "url":"sonny-boy",
+      "mega":"",
+      "nativo":"j3meg9trs"
+    },
+    {
+      "name":"Obey Me!",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1629459783/animes/thumb/obey-me-thumb_ofyrb7.jpg",
+      "day":"17",
+      "month":"9",
+      "year":"2021",
+      "hour":"5",
+      "minute":"00",
+      "ep":"5",
+      "season":"1",
+      "url":"obey-me",
+      "mega":"",
+      "nativo":"jbaheezpg"
     }
     
 
