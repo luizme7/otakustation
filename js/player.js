@@ -453,6 +453,10 @@ function listaep(anime)
       locall=2;
     }
     var checkExistS = setInterval(function() {
+      if(H==false){
+        H=true;
+        localStorage.setItem("nativov", nid);
+      }
       if(document.getElementById(hash[1])){
         if(HEP==0){
           HEP=1;
@@ -483,9 +487,7 @@ function listaep(anime)
         locall=2;
       }
     }, 1);
-    if(H==false){
-      localStorage.setItem("nativov", nid);
-    }
+
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
     if(nid.substring(0,4)=="http"){
