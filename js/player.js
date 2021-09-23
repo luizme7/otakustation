@@ -417,6 +417,7 @@ function listaep(anime)
     var Htitle = "";
     var Hept = "";
     var HEP = 0;
+    var H = false;
 
     var locall = 0;
 
@@ -439,6 +440,7 @@ function listaep(anime)
                 Hanime.innerHTML = response;
                 Hanime.style.display="none";
                 Hepisode = document.getElementById(Hepisode);
+                H=true;
               }
               if (this.status == 404) {Hanime.innerHTML = "Não encontramos o anime indicado no link inserido.";}
             }
@@ -481,7 +483,9 @@ function listaep(anime)
         locall=2;
       }
     }, 1);
-    localStorage.setItem("nativov", nid);
+    if(H==false){
+      localStorage.setItem("nativov", nid);
+    }
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
     if(nid.substring(0,4)=="http"){
