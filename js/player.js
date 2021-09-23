@@ -543,6 +543,21 @@ function listaep(anime)
                   timed=true;
                 }
               }
+            }else{
+              if(H==true){
+                if(localStorage.getItem(hash[0]+"ep"+hash[1])){
+                  if(document.getElementById("nativovideo").currentTime>0){
+                    if(timed==false){
+                      timed=true;
+                      document.getElementById("nativovideo").currentTime = localStorage.getItem(hash[0]+"ep"+hash[1]);
+                    }
+                  }
+                }else{
+                  if(timed==false){
+                    timed=true;
+                  }
+                }
+              }
             }
             if(document.getElementById("nativovideo").currentTime>5){
               if(document.getElementById('title').innerHTML == videotitle()){
@@ -550,6 +565,14 @@ function listaep(anime)
                   localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
                 }else{
                   localStorage.setItem(anim()+"ep"+episode(),document.getElementById("nativovideo").currentTime);
+                }
+              }else{
+                if(H==true){
+                  if(localStorage.getItem(hash[0]+"ep"+hash[1])){
+                    localStorage.setItem(hash[0]+"ep"+hash[1],document.getElementById("nativovideo").currentTime);
+                  }else{
+                    localStorage.setItem(hash[0]+"ep"+hash[1],document.getElementById("nativovideo").currentTime);
+                  }
                 }
               }
             }
