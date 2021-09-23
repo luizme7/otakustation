@@ -458,7 +458,7 @@ function listaep(anime)
         title=Hept;
       }
     }, 100);
-
+    localStorage.setItem("nativov", nid);
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
     if(nid.substring(0,4)=="http"){
