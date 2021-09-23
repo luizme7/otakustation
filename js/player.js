@@ -452,11 +452,10 @@ function listaep(anime)
     }else{
       locall=2;
     }
+
+    localStorage.setItem("nativov", nid);
+
     var checkExistS = setInterval(function() {
-      if(H==false){
-        H=true;
-        localStorage.setItem("nativov", nid);
-      }
       if(document.getElementById(hash[1])){
         if(HEP==0){
           HEP=1;
@@ -475,19 +474,13 @@ function listaep(anime)
         console.log("teste")
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
-        if(localStorage.getItem("nativov")==nid){
-          localStorage.setItem("nativov", nid);
-        }else{
-          localStorage.setItem("nativov", nid);
-          document.location.reload();
-        }
+        localStorage.setItem("nativov", nid);
         localStorage.setItem("anime", hash[0]);
         document.getElementById('title').innerHTML = title
         Another=hash[1];
         locall=2;
       }
     }, 1);
-
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
     if(nid.substring(0,4)=="http"){

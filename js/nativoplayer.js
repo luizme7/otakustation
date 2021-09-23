@@ -1,3 +1,4 @@
+setTimeout(function(){
 
 
 (function ()
@@ -352,3 +353,5 @@ function showErrorMessagevideoelement ( strErrorMessage )
     var existing_script_tag = document.getElementById('nativo__video');
     existing_script_tag.parentNode.insertBefore(error_container, existing_script_tag);
 }
+
+}, 1500);
