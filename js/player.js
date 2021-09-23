@@ -470,7 +470,7 @@ function listaep(anime)
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
         localStorage.setItem("nativov", nid);
-        localStorage.setItem("anime", Htitle);
+        localStorage.setItem("anime", hash[0]);
         document.getElementById('title').innerHTML = title
         Another=hash[1];
         locall=2;
