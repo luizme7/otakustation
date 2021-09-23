@@ -443,7 +443,7 @@ function listaep(anime)
     }
 
     var checkExistS = setInterval(function() {
-      if(document.getElementById(Hepisode)){
+      if(document.getElementById(hash[1])){
         if(HEP==0){
           HEP=1;
         }
@@ -451,10 +451,11 @@ function listaep(anime)
       if(HEP==1){
         HEP=2;
         //console.log(document.getElementsByClassName("episodios")[0]);
-        var epn = document.getElementById(Hepisode);
+        var epn = document.getElementById(hash[1]);
         id = epn.getAttribute("onclick").split("'")[0];
         nid = epn.getAttribute("onclick").split("'")[5];
-        Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+Hepisode;
+        console.log("teste")
+        Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
       }
     }, 100);
