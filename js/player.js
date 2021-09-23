@@ -339,8 +339,13 @@ function listaep(anime)
     function animn() {
       return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
     }
+    var Another = "";
     function episode() {  
-      return localStorage.getItem("episodio")
+      if(Another==""){
+        return localStorage.getItem("episodio")
+      }else{
+        return Another;
+      }
     }
     function anim() {  
       return localStorage.getItem("anime")
@@ -458,6 +463,9 @@ function listaep(anime)
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
         localStorage.setItem("nativov", nid);
+        document.getElementById('title').innerHTML = title
+        Another=hash[1];
+        eppage(document.getElementsByClassName("episodios")[0]);
       }
     }, 100);
     localStorage.setItem("nativov", nid);
