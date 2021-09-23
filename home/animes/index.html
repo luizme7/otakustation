@@ -50,22 +50,6 @@
   </div>
 </div>
 
-<div class="aviso" id="aviso#1" style="color:white;background-color: #343a40">
-  <button class="avisoclose" onclick="aviso('aviso#1')">X</button>
-<hr class="mr-2" style="color:white;margin-top:12px">
-  <label class="inform">Usúarios,
-    <div>
-    o site atualmente está sendo projetado, tenha consiência disto!
-    </div>
-    <div>
-      <strong>Por quê?</strong>
-      <div>
-        Nessa fase podemos entrar em manutenção a qualquer momento.
-      </div>
-    </div>
-  </label>
-<hr class="mr-2" style="color:white;margin-top:10px">
-</div>
 <div class="aviso" id="aviso#2" style="color:white;background-color: #343a40">
   <button class="avisoclose" onclick="aviso('aviso#2')">X</button>
 <hr class="mr-2" style="color:white;margin-top:12px">
@@ -77,6 +61,23 @@
       <strong>O que ganho?</strong>
       <div>
         O site "atualmente" não tem ganhos, portanto estará apenas ajudando.
+      </div>
+    </div>
+  </label>
+<hr class="mr-2" style="color:white;margin-top:10px">
+</div>
+<div class="aviso" id="aviso#3" style="color:white;background-color: #343a40">
+  <button class="avisoclose" onclick="aviso('aviso#3')">X</button>
+<hr class="mr-2" style="color:white;margin-top:12px">
+  <label class="inform">Usúarios,
+    <div>
+    adicionamos um novo recurso a página de nosso player.
+    o site atualmente está sendo projetado, tenha consiência disto!
+    </div>
+    <div>
+      <strong>digite o link otakustation.cf/watch/player/#/NOME-DO-ANIME/EPISODIO</strong>
+      <div>
+        Exemplo: otakustation.cf/watch/player/#/86/11
       </div>
     </div>
   </label>
@@ -177,34 +178,34 @@
       window.scroll(0, 0);
       if(localStorage.getItem("aviso")){
         var value = localStorage.getItem("aviso");
-        if(value=="aviso#1"){
-          document.getElementById("aviso#1").remove();
+        if(value=="aviso#2"){
+          document.getElementById("aviso#2").remove();
+        }
+        if(value=="aviso#4"){
+          document.getElementById("aviso#3").remove();
         }
         if(value=="aviso#3"){
           document.getElementById("aviso#2").remove();
-        }
-        if(value=="aviso#2"){
-          document.getElementById("aviso#1").remove();
-          document.getElementById("aviso#2").remove();
+          document.getElementById("aviso#3").remove();
         }
       }
       function aviso(avisoid)
       {
-        if(!document.getElementById("aviso#1")){
-          localStorage.setItem("aviso","aviso#2");
-          document.getElementById("aviso#2").remove();
+        if(!document.getElementById("aviso#2")){
+          localStorage.setItem("aviso","aviso#3");
+          document.getElementById("aviso#3").remove();
         }else{
-          if(!document.getElementById("aviso#2")){
-            localStorage.setItem("aviso","aviso#2");
-            document.getElementById("aviso#1").remove();
+          if(!document.getElementById("aviso#3")){
+            localStorage.setItem("aviso","aviso#3");
+            document.getElementById("aviso#2").remove();
           }else{
-            if(avisoid=="aviso#1"){
-              localStorage.setItem("aviso","aviso#1");
-              document.getElementById("aviso#1").remove();
-            }
             if(avisoid=="aviso#2"){
-              localStorage.setItem("aviso","aviso#3");
+              localStorage.setItem("aviso","aviso#2");
               document.getElementById("aviso#2").remove();
+            }
+            if(avisoid=="aviso#3"){
+              localStorage.setItem("aviso","aviso#4");
+              document.getElementById("aviso#3").remove();
             }
           }
         }
