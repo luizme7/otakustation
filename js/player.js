@@ -472,7 +472,6 @@ function listaep(anime)
         localStorage.setItem("nativov", nid);
         document.getElementById('title').innerHTML = title
         Another=hash[1];
-        document.location.reload();
         locall=2;
       }
     }, 100);
