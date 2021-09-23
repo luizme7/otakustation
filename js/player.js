@@ -475,7 +475,7 @@ function listaep(anime)
         Another=hash[1];
         locall=2;
       }
-    }, 100);
+    }, 1);
     localStorage.setItem("nativov", nid);
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
