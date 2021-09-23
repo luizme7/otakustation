@@ -455,7 +455,7 @@ function listaep(anime)
 
     function gotoanother(text){
       text=text.split(" ")
-      text[text.length-1]
+      text=text[text.length-1]
       if(HEP==1 || HEP==2){
         document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+text;
         document.location.reload();
