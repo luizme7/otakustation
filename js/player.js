@@ -81,7 +81,6 @@ function includeHTML() {
             var response = this.responseText;
             elmnt.innerHTML = response;
             document.getElementsByClassName("episodios")[0].setAttribute("id", "episodios");
-            eppage(document.getElementById("episodios"));
           }
           if (this.status == 404) {elmnt.innerHTML = "Ocorreu um erro de contato com nossa página!";}
           elmnt.removeAttribute("anime-include-html");
@@ -418,6 +417,9 @@ function listaep(anime)
     var Htitle = "";
     var Hept = "";
     var HEP = 0;
+
+    var locall = 0;
+
     if(hash){
       hash=hash.substring(2, hash.length);
       hash=hash.split("/");
@@ -445,13 +447,18 @@ function listaep(anime)
           xhttp.send();
         }
       
+    }else{
+      locall=2;
     }
-
     var checkExistS = setInterval(function() {
       if(document.getElementById(hash[1])){
         if(HEP==0){
           HEP=1;
         }
+      }
+      if(locall==2){
+        eppage(document.getElementsByClassName("episodios")[0]);
+        locall=0;
       }
       if(HEP==1){
         HEP=2;
@@ -465,7 +472,8 @@ function listaep(anime)
         localStorage.setItem("nativov", nid);
         document.getElementById('title').innerHTML = title
         Another=hash[1];
-        eppage(document.getElementsByClassName("episodios")[0]);
+        document.location.reload();
+        locall=2;
       }
     }, 100);
     localStorage.setItem("nativov", nid);
