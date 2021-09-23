@@ -457,6 +457,7 @@ function listaep(anime)
         console.log("teste")
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
+        localStorage.setItem("nativov", nid);
       }
     }, 100);
     localStorage.setItem("nativov", nid);
