@@ -197,7 +197,7 @@ function listaep(anime)
           var value = "";
           value=document.getElementById(Number(epadd)+0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep">
+          <button class="ep" id="ep" onclick="gotoanother(this.outerText)">
           ${document.getElementById(Number(epadd)+0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -209,7 +209,7 @@ function listaep(anime)
             var value = "";
             value=document.getElementById(Number(epadd)+1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep">
+            <button class="ep" id="ep" onclick="gotoanother(this.outerText)">
             ${document.getElementById(Number(epadd)+1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -232,7 +232,7 @@ function listaep(anime)
           var value = "";
           value=document.getElementById(Number(epadd)-0.5).getAttribute("onclick");
           end = end+`
-          <button class="ep" id="ep">
+          <button class="ep" id="ep" onclick="gotoanother(this.outerText)">
           ${document.getElementById(Number(epadd)-0.5).getElementsByTagName("label")[0].innerHTML}
           </button>
           `
@@ -243,7 +243,7 @@ function listaep(anime)
             var value = "";
             value=document.getElementById(Number(epadd)-1).getAttribute("onclick");
             end = end+`
-            <button class="ep" id="ep">
+            <button class="ep" id="ep" onclick="gotoanother(this.outerText)">
             ${document.getElementById(Number(epadd)-1).getElementsByTagName("label")[0].innerHTML}
             </button>
             `
@@ -451,6 +451,18 @@ function listaep(anime)
       
     }else{
       locall=2;
+    }
+
+    function gotoanother(text){
+      text=text.split(" ")
+      text[text.length-1]
+      if(HEP==1 || HEP==2){
+        document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+text;
+        document.location.reload();
+      }else{
+        document.location.href="https://otakustation.cf/watch/player/#/"+anim()+text;
+        document.location.reload();
+      }
     }
 
     localStorage.setItem("nativov", nid);
