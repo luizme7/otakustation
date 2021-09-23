@@ -407,6 +407,58 @@ function listaep(anime)
     var id = videoid()
     var title = videotitle()
     var nid = nativof()
+
+    var hash = document.location.hash;
+    var Hepisode = "";
+    var Htitle = "";
+    var Hept = "";
+    var HEP = 0;
+    if(hash){
+      hash=hash.substring(2, hash.length);
+      hash=hash.split("/");
+      Htitle="https://otakustation.cf/watch/"+hash[0]+"/index.html";
+      Hepisode=hash[1];
+      var Hanime = document.createElement("div");
+      document.body.insertBefore(Hanime, document.getElementsByClassName("menu")[0]);
+      Hanime.className="Hanime";
+      Hanime.id="Hanime";
+
+      if (Htitle) {
+          xhttp = new XMLHttpRequest();
+          xhttp.onreadystatechange = function() {
+            if (this.readyState == 4) {
+              if (this.status == 200) {
+                var response = this.responseText;
+                Hanime.innerHTML = response;
+                Hanime.style.display="none";
+                Hepisode = document.getElementById(Hepisode);
+              }
+              if (this.status == 404) {Hanime.innerHTML = "Não encontramos o anime indicado no link inserido.";}
+            }
+          }
+          xhttp.open("GET", Htitle, true);
+          xhttp.send();
+        }
+      
+    }
+
+    var checkExistS = setInterval(function() {
+      if(document.getElementById(Hepisode)){
+        if(HEP==0){
+          HEP=1;
+        }
+      }
+      if(HEP==1){
+        HEP=2;
+        //console.log(document.getElementsByClassName("episodios")[0]);
+        var epn = document.getElementById(Hepisode);
+        id = epn.getAttribute("onclick").split("'")[0];
+        nid = epn.getAttribute("onclick").split("'")[5];
+        Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+Hepisode;
+        title=Hept;
+      }
+    }, 100);
+
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
     if(nid.substring(0,4)=="http"){

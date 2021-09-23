@@ -2,7 +2,7 @@
 
 (function ()
 {
-    var nativovideo = localStorage.getItem("nativo")
+    var nativovideo = localStorage.getItem("nativov")
     /*** Get included script tag, here we will embed player */
     var existing_script_tag = document.getElementById( 'nativo__videoelement' );
     
