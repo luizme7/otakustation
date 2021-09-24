@@ -547,7 +547,7 @@ function listaep(anime)
           }
         }
       }else{
-        if(nativof()==""){
+        if(nativof()==""||hashed()==true){
           if(document.getElementById('load')){
             document.getElementById('load').remove();
           }
