@@ -59,7 +59,7 @@
                   var dropareaf=document.getElementById("dropbuttonf");
                   var droplistf=document.getElementById("droplistf");
                   dropareaf.style.transform = "rotate(180deg)"
-                  droplistf.style.display = "";
+                  droplistf.style.display = "flex";
                 }
               }
               var dropped=false;
@@ -86,8 +86,8 @@
           <button class="gendertext" onclick="drop()">
             <strong>Filtro</strong>
           </button>
-          
-          <div id="droplist" class="droplist" style="top:0px;display: flex;overflow-x: auto;">
+
+          <div id="droplist" class="droplist" style="top:0px;display: none;overflow-x: auto;">
 
             <div class="dropareaf" style="
                   display: flex;
