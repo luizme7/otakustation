@@ -1,5 +1,5 @@
 setTimeout(function(){
-  if(videoid()=="https://mega.nz/embed/" && nativof()==""){
+  if(videoid()=="https://mega.nz/embed/" && nativof()=="" && hashed()==false){
     if(document.getElementById('load')){
       document.getElementsByTagName("body")[0].innerHTML = `
       <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
@@ -419,6 +419,11 @@ function listaep(anime)
     var HEP = 0;
     var H = false;
 
+    function hashed()
+    {
+      return H;
+    }
+
     var locall = 0;
 
     if(hash){
@@ -481,9 +486,9 @@ function listaep(anime)
         HEP=2;
         //console.log(document.getElementsByClassName("episodios")[0]);
         var epn = document.getElementById(hash[1]);
+        console.log(epn.getAttribute("onclick").split("'"));
         id = epn.getAttribute("onclick").split("'")[0];
         nid = epn.getAttribute("onclick").split("'")[5];
-        console.log("teste")
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
         localStorage.setItem("nativov", nid);
@@ -520,7 +525,7 @@ function listaep(anime)
           }
         }
       }else{
-        if(nativof()==""){
+        if(nativof()=="" && hashed()==false){
           if(document.getElementById('load')){
             document.getElementById('load').remove();
           }
