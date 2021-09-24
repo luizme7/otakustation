@@ -465,8 +465,12 @@ function listaep(anime)
     }
 
     function gotoanother(text){
-      text=text.split(" ")
-      text=text[text.length-1]
+      var regex = /\d+/g;
+      var string = text;
+      var matches = string.match(regex);  // creates array from matches
+      console.log(matches);
+      text=text.split(" ");
+      text=text[text.length-1];
       if(HEP==1 || HEP==2){
         document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+"/"+text;
         document.location.reload();
