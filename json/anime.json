@@ -4157,6 +4157,34 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/mob-psycho-100",
       "format":"Anime"
+    },
+    
+    {
+      "id":83,
+      "name":"Mob Psycho 100 II",
+      "altname":"Mob Psycho 100",
+      "data":"2019",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632510597/animes/icon/mob-psycho-100-ii-icon_bwiie2.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/mob-psycho-100-2nd-season",
+      "format":"Anime"
+    },
+    
+    {
+      "id":84,
+      "name":"Saiki Kusuo no Ψ-nan",
+      "altname":"The Disastrous Life of Saiki K.",
+      "data":"2016",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632510890/animes/icon/saiki-kusuo-no--nan-icon_uyfnui.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/saiki-kusuo-no--nan",
+      "format":"Anime"
     }
   ]
 }
