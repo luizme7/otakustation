@@ -1,3 +1,13 @@
+.dropareaf{
+  display: flex;
+  background: #212529;
+  z-index: 1;
+  width: 40%;
+  height: 34px;
+  top: 75px;
+  right: 0;
+}
+
 .genderarea{
   display: flex;
   background: #212529;

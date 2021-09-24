@@ -89,15 +89,7 @@
           
           <div id="droplist" class="droplist" style="top:-235px;overflow-x: auto;">
 
-            <div class="dropareaf" style="
-                  display: flex;
-                  background: #212529;
-                  z-index: 1;
-                  width: 40%;
-                  height: 34px;
-                  top: 75px;
-                  right: 0;
-              " id="dropareaf">
+            <div class="dropareaf" id="dropareaf">
               <button class="dropbutton" id="dropbuttonf" onclick="dropf()">
               <i class="fas fa-caret-down" style="color: white;font-size: 30px;margin-top: -10px;"></i>
               </button>
@@ -106,28 +98,16 @@
               <strong>Ano</strong>
               </button>
               <div id="droplistf" class="droplist" style="top: 0px;display: none;">
-                <div style="
-                    display: inline-flex;
-                    padding-top: 10px;
-                ">
-                <label style="
-                    position: absolute;
-                    color: white;
-                    padding-left: 15px;
-                    padding-top: 10px;
-                ">De:</label>
-                <input style="border: none;outline: none;flex:1;margin-left: 50px;width: 65px;" placeholder="0000" autofocus=""></div>
-                <div style="
-                    display: inline-flex;
-                    padding-top: 10px;
-                ">
-                <label style="
-                    position: absolute;
-                    color: white;
-                    padding-left: 10px;
-                    padding-top: 10px;
-                ">Até:</label>
-                <input style="border: none;outline: none;flex:1;margin-left: 50px;width: 65px;" placeholder="0000" autofocus=""></div>
+                <div style="display: inline-flex;padding-top: 10px;">
+                <label style="position: absolute;color: white;padding-left: 15px;padding-top: 10px;">
+                  De:
+                </label>
+                <input maxlength="4" style="border: none;outline: none;flex:1;margin-left: 50px;width: 65px;" placeholder="0000" autofocus=""></div>
+                <div style="display: inline-flex;padding-top: 10px;">
+                <label style="position: absolute;color: white;padding-left: 10px;padding-top: 10px;">
+                    Até:
+                </label>
+                <input maxlength="4" style="border: none;outline: none;flex:1;margin-left: 50px;width: 65px;" placeholder="0000" autofocus=""></div>
               </div>
             </div>
 
