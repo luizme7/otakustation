@@ -3,10 +3,16 @@
   background: white;
   border-left: ridge;
   z-index:1;
-  width:60%;
+  width:40%;
   height:34px;
   position:fixed;
   top: 75px;
+  right: 0;
+}
+
+.droparea{
+  transform: rotate(0deg);
+  transition: all 0.1s ease-in-out 0s;
 }
 
 .droplist{
@@ -17,7 +23,7 @@
   position: absolute;
   z-index: -10;
   top: -235px;
-  transition: all 1s ease-in-out 0s;
+  transition: all 0.1s ease-in-out 0s;
 }
 
 .dropbutton{
@@ -198,6 +204,7 @@ input{
   position:fixed;
   z-index: 2;
   top: 75px;
+  left: 0;
 }
 
 .anime{

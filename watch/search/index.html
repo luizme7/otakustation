@@ -50,11 +50,15 @@
               {
                 if(dropped){
                   dropped=false;
+                  var droparea=document.getElementById("droparea");
                   var droplist=document.getElementById("droplist");
+                  droparea.style.transform = "rotate(0deg)"
                   droplist.style.top = "-235px";
                 }else{
                   dropped=true;
+                  var droparea=document.getElementById("droparea");
                   var droplist=document.getElementById("droplist");
+                  droparea.style.transform = "rotate(180deg)"
                   droplist.style.top = "0px";
                 }
               }
