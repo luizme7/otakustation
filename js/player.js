@@ -339,6 +339,7 @@ function listaep(anime)
       return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
     }
     var Another = "";
+    var id = videoid()
     function episode() {  
       if(Another==""){
         return localStorage.getItem("episodio")
@@ -353,7 +354,11 @@ function listaep(anime)
       return localStorage.getItem("nativo")
     }
     function videoid() {  
-      return localStorage.getItem("video")
+      if(H==false){
+        return localStorage.getItem("video")
+      }else{
+        return id;
+      }
     }
     function videotitle() {  
       return localStorage.getItem("videotitle")
@@ -410,7 +415,6 @@ function listaep(anime)
         document.getElementById("eps").remove()
       }
     }
-    var id = videoid()
     var title = videotitle()
     var nid = nativof()
 
@@ -489,7 +493,7 @@ function listaep(anime)
         //console.log(document.getElementsByClassName("episodios")[0]);
         var epn = document.getElementById(hash[1]);
         console.log(epn.getAttribute("onclick").split("'"));
-        id = epn.getAttribute("onclick").split("'")[0];
+        id = epn.getAttribute("onclick").split("'")[1];
         nid = epn.getAttribute("onclick").split("'")[5];
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
@@ -625,6 +629,7 @@ function listaep(anime)
          if(playeratual=="mega"){
            if(videoid()=="https://mega.nz/embed/"){
            }else{
+             if(hashed()==false){
              if(document.getElementById('videomega')){
                if(document.getElementById('videomega').hasAttribute('display')==false){
                 document.getElementById('videomega').style.display="block";
@@ -651,6 +656,7 @@ function listaep(anime)
                 }
               }
              }
+            }
            }
            
          }
