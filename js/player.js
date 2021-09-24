@@ -501,6 +501,7 @@ function listaep(anime)
         }
         if(nid!=""&&id==""){
           playeratual="nativo";
+          document.getElementById("videomega").style.display = "none";
         }
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
