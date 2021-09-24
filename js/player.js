@@ -494,9 +494,13 @@ function listaep(anime)
         var epn = document.getElementById(hash[1]);
         id = epn.getAttribute("onclick").split("'")[1];
         nid = epn.getAttribute("onclick").split("'")[5];
-        if(nid==""){
-          H=false;
+        if(nid==""&&id!=""){
           playeratual="mega";
+          document.getElementById("videomega").outerHTML = `<iframe class="videomega" id="videomega" width="90%" height="75%" frameborder="0" src="https://mega.nz/embed/`+id+`?autoplay=0&amp;fs=1&amp;iv_load_policy=3&amp;showinfo=0&amp;rel=0&amp;cc_load_policy=0&amp;start=0" allowfullscreen="" controls="controls" autoplay="autoplay" style="display: block;">
+</iframe>`
+        }
+        if(nid!=""&&id==""){
+          playeratual="nativo";
         }
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
@@ -519,9 +523,6 @@ function listaep(anime)
     var auded = false;
     var timed = false;
     var checkExist = setInterval(function() {
-      if(hashed()==true){
-        playeratual="nativo";
-      }
       if(badend>1){
         if(document.getElementById('animepage')){
           document.getElementById('animepage').remove();
@@ -537,7 +538,7 @@ function listaep(anime)
           }
         }
       }else{
-        if(nativof()=="" && hashed()==false){
+        if(nativof()==""){
           if(document.getElementById('load')){
             document.getElementById('load').remove();
           }
@@ -607,7 +608,7 @@ function listaep(anime)
             }
           }
       if(playeratual=="nativo"){
-        if(!nativof()==""||hashed()==true){
+        if(!nativof()==""){
           if(document.getElementById('nativovideo')){
             if(document.getElementById('nativovideo').hasAttribute('display')==false){
               document.getElementById('nativovideo').style.display="block";
@@ -635,7 +636,6 @@ function listaep(anime)
          if(playeratual=="mega"){
            if(videoid()=="https://mega.nz/embed/"){
            }else{
-             if(hashed()==false){
              if(document.getElementById('videomega')){
                if(document.getElementById('videomega').hasAttribute('display')==false){
                 document.getElementById('videomega').style.display="block";
@@ -662,7 +662,6 @@ function listaep(anime)
                 }
               }
              }
-            }
            }
            
          }
