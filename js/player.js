@@ -338,6 +338,7 @@ function listaep(anime)
     function animn() {
       return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
     }
+    var Nat = "";
     var Another = "";
     var id = videoid()
     function episode() {  
@@ -350,8 +351,12 @@ function listaep(anime)
     function anim() {  
       return localStorage.getItem("anime")
     }
-    function nativof() {  
-      return localStorage.getItem("nativo")
+    function nativof() {
+      if(hashed()==false){
+        return localStorage.getItem("nativo");
+      }else{
+        return Nat;
+      }
     }
     function videoid() {  
       if(H==false){
@@ -515,6 +520,7 @@ function listaep(anime)
         title=Hept;
         localStorage.setItem("nativov", nid);
         localStorage.setItem("anime", hash[0]);
+        Nat=nid;
         document.getElementById('title').innerHTML = title
         Another=hash[1];
         locall=2;
