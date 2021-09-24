@@ -45,6 +45,23 @@
           <div class="droparea" id="droparea">
           <button class="dropbutton" onclick="drop()">
             <script>
+              var dropped1=false;
+              function dropf()
+              {
+                if(dropped1){
+                  dropped1=false;
+                  var dropareaf=document.getElementById("dropareaf");
+                  var droplistf=document.getElementById("droplistf");
+                  dropareaf.style.transform = "rotate(0deg)"
+                  droplistf.style.display = "none";
+                }else{
+                  dropped1=true;
+                  var dropareaf=document.getElementById("dropareaf");
+                  var droplistf=document.getElementById("droplistf");
+                  dropareaf.style.transform = "rotate(180deg)"
+                  droplistf.style.display = "";
+                }
+              }
               var dropped=false;
               function drop()
               {
@@ -70,6 +87,28 @@
             <strong>Filtro</strong>
           </button>
           <div id="droplist" class="droplist">
+
+            <div class="dropareaf" style="
+                  display: flex;
+                  background: #212529;
+                  z-index: 1;
+                  width: 40%;
+                  height: 34px;
+                  top: 75px;
+                  right: 0;
+              " id="dropareaf">
+              <button class="dropbutton" onclick="dropf()">
+              <i class="fas fa-caret-down" style="color: white;font-size: 30px;margin-top: -10px;"></i>
+              </button>
+
+              <button class="gendertext" onclick="dropf()">
+              <strong>Ano</strong>
+              </button>
+              <div id="droplistf" class="droplist" style="top: 0px;display: none;">
+                  <input style="border: none;outline: none;flex:1;width: 65px;" placeholder="0000" autofocus="">
+              </div>
+            </div>
+
           </div>
         </div>
 
