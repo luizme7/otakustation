@@ -472,10 +472,10 @@ function listaep(anime)
       //text=text.split(" ");
       //text=text[text.length-1];
       if(HEP==1 || HEP==2){
-        document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+"/"+matches[1];
+        document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+"/"+matches[matches.length-1];
         document.location.reload();
       }else{
-        document.location.href="https://otakustation.cf/watch/player/#/"+anim()+"/"+matches[1];
+        document.location.href="https://otakustation.cf/watch/player/#/"+anim()+"/"+matches[matches.length-1];
         document.location.reload();
       }
     }
