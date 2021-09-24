@@ -1,9 +1,9 @@
 .genderarea{
   display: flex;
-  background: white;
+  background: #212529;
   border-left: ridge;
   z-index:1;
-  width:41%;
+  width:40%;
   height:34px;
   position:fixed;
   top: 75px;
@@ -38,7 +38,7 @@
   text-align: center;
   margin-top: -2px;
   background: none;
-  color: black;
+  color: white;
 }
 
 
