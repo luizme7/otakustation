@@ -492,7 +492,6 @@ function listaep(anime)
         HEP=2;
         //console.log(document.getElementsByClassName("episodios")[0]);
         var epn = document.getElementById(hash[1]);
-        console.log(epn.getAttribute("onclick").split("'"));
         id = epn.getAttribute("onclick").split("'")[1];
         nid = epn.getAttribute("onclick").split("'")[5];
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
