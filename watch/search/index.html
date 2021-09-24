@@ -50,13 +50,13 @@
               {
                 if(dropped1){
                   dropped1=false;
-                  var dropareaf=document.getElementById("dropareaf");
+                  var dropareaf=document.getElementById("dropbuttonf");
                   var droplistf=document.getElementById("droplistf");
                   dropareaf.style.transform = "rotate(0deg)"
                   droplistf.style.display = "none";
                 }else{
                   dropped1=true;
-                  var dropareaf=document.getElementById("dropareaf");
+                  var dropareaf=document.getElementById("dropbuttonf");
                   var droplistf=document.getElementById("droplistf");
                   dropareaf.style.transform = "rotate(180deg)"
                   droplistf.style.display = "";
@@ -97,7 +97,7 @@
                   top: 75px;
                   right: 0;
               " id="dropareaf">
-              <button class="dropbutton" onclick="dropf()">
+              <button class="dropbutton" id="dropbuttonf" onclick="dropf()">
               <i class="fas fa-caret-down" style="color: white;font-size: 30px;margin-top: -10px;"></i>
               </button>
 
