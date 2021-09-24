@@ -358,10 +358,12 @@ function listaep(anime)
     function videotitle() {  
       return localStorage.getItem("videotitle")
     }
-    if(nativof()==""){
+    if(nativof()=="" && hashed()==false){
       if(videoid()=="https://mega.nz/embed/"){
       }else{
-        document.getElementById('nativo_container__videoelement').style.display = "none";
+        if(document.getElementById('nativo_container__videoelement')){
+          document.getElementById('nativo_container__videoelement').style.display = "none";
+        }
         document.getElementById('playerb2').style.borderColor = "white";
         document.getElementById('playerb1').style.borderColor = "black";
         if(document.getElementById('videomega')){
