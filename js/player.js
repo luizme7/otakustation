@@ -42,10 +42,6 @@ setTimeout(function(){
       }
     }
   }
-  if(videoid()!="https://mega.nz/embed/" && nativof()=="" && hashed()==false){
-    localStorage.setItem("playeratual", "mega");
-    playeratual="mega";
-  }
 }, 6500);
 var playeratual = localStorage.getItem("playeratual")
 var volume = localStorage.getItem("nativovolume")
@@ -466,6 +462,10 @@ function listaep(anime)
       
     }else{
       locall=2;
+      if(videoid()!="https://mega.nz/embed/" && nativof()=="" && hashed()==false){
+        localStorage.setItem("playeratual", "mega");
+        playeratual="mega";
+      }
     }
 
     function gotoanother(text){
