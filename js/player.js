@@ -468,14 +468,14 @@ function listaep(anime)
       var regex = /\d+/g;
       var string = text;
       var matches = string.match(regex);  // creates array from matches
-      console.log(matches);
-      text=text.split(" ");
-      text=text[text.length-1];
+      //console.log(matches);
+      //text=text.split(" ");
+      //text=text[text.length-1];
       if(HEP==1 || HEP==2){
-        document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+"/"+text;
+        document.location.href="https://otakustation.cf/watch/player/#/"+hash[0]+"/"+matches[1];
         document.location.reload();
       }else{
-        document.location.href="https://otakustation.cf/watch/player/#/"+anim()+"/"+text;
+        document.location.href="https://otakustation.cf/watch/player/#/"+anim()+"/"+matches[1];
         document.location.reload();
       }
     }
