@@ -2981,6 +2981,20 @@
       "url":"meikyuu-black-company",
       "mega":"",
       "nativo":"kyjxhdvev"
+    },
+    {
+      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season",
+      "thumb":"https://res.cloudinary.com/otakustation/image/upload/v1628357085/animes/thumb/i-m-standing-on-a-million-lives-thumb_yfn9am.jpg",
+      "day":"24",
+      "month":"9",
+      "year":"2021",
+      "hour":"14",
+      "minute":"00",
+      "ep":"12",
+      "season":"2",
+      "url":"100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-2nd-season",
+      "mega":"",
+      "nativo":""
     }
     
 
@@ -4128,6 +4142,20 @@
       "likes":"0",
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/86-2nd-season",
+      "format":"Anime"
+    },
+    
+    {
+      "id":82,
+      "name":"Mob Psycho 100",
+      "altname":"",
+      "data":"2016",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632497998/animes/icon/mob-psycho-100-icon_in8gq2.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/mob-psycho-100",
       "format":"Anime"
     }
   ]
