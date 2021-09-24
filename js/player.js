@@ -494,6 +494,10 @@ function listaep(anime)
         var epn = document.getElementById(hash[1]);
         id = epn.getAttribute("onclick").split("'")[1];
         nid = epn.getAttribute("onclick").split("'")[5];
+        if(nid==""){
+          H=false;
+          playeratual="mega";
+        }
         Hept=document.getElementsByClassName("animeinf")[0].getElementsByTagName("strong")[0].outerText+" - Episódio "+hash[1];
         title=Hept;
         localStorage.setItem("nativov", nid);
