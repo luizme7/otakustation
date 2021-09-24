@@ -247,7 +247,7 @@ input{
   width: 100%;
   height: 100%;
   text-align: -webkit-left;
-  top: calc(calc(50px + 2vw) - 3vh);
+  padding-top: calc(calc(40px + 2vw) - 3vh);
 }
 
 .textarea{
