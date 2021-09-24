@@ -516,6 +516,9 @@ function listaep(anime)
     var auded = false;
     var timed = false;
     var checkExist = setInterval(function() {
+      if(hashed()==true){
+        playeratual="nativo";
+      }
       if(badend>1){
         if(document.getElementById('animepage')){
           document.getElementById('animepage').remove();
@@ -601,7 +604,7 @@ function listaep(anime)
             }
           }
       if(playeratual=="nativo"){
-        if(!nativof()==""){
+        if(!nativof()==""||hashed()==true){
           if(document.getElementById('nativovideo')){
             if(document.getElementById('nativovideo').hasAttribute('display')==false){
               document.getElementById('nativovideo').style.display="block";
