@@ -14,6 +14,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
 </head>
+
 <body onselectstart="return false" ondragstart="return false" style="background-color:#212529;font-family: cursive;">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
 <nav class="navbar" style="position: fixed;">
@@ -37,7 +38,35 @@
     <div id='Animes' class="search">
 
         <div class="searcharea" style='display: flex;'>
-            <input style='flex:1' placeholder="Busque por títulos" autofocus id='inputPesquisa' />
+            <input style='border: none;outline: none;flex:1' placeholder="Busque por títulos" autofocus id='inputPesquisa' />
+        </div>
+        
+        <div class="genderarea">
+          <div class="droparea">
+          <button class="dropbutton" onclick="drop()">
+            <script>
+              var dropped=false;
+              function drop()
+              {
+                if(dropped){
+                  dropped=false;
+                  var droplist=document.getElementById("droplist");
+                  droplist.style.top = "-235px";
+                }else{
+                  dropped=true;
+                  var droplist=document.getElementById("droplist");
+                  droplist.style.top = "0px";
+                }
+              }
+            </script>
+            <i class="fas fa-caret-down" style="color: black;font-size: 30px;margin-top: -10px;"></i>
+          </button>
+          </div>
+          <label class="gendertext">
+            <strong>Gêneros</strong>
+          </label>
+          <div id="droplist" class="droplist">
+          </div>
         </div>
 
         <table class="tsearch">
