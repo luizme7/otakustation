@@ -259,11 +259,7 @@ function listaep(anime)
     function eppage(div){
        var page = document.getElementById('animepage');
        page.style.display="none";
-       if(div){
-        if(div.innerHTML){
-          episodes = div.innerHTML;
-        }
-       }
+       episodes = div.innerHTML;
        if(document.getElementById("info18")){
         var s18 = document.createElement("div");
         s18.innerHTML = `
