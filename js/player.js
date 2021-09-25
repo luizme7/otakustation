@@ -37,7 +37,7 @@ setTimeout(function(){
         label.style.textAlign = "center";
         label.style.top = "40%";
         label.id = "loaderror";
-        label.innerHTML = "<label>Buscando nativo..</label>"
+        label.innerHTML = "<label>Buscando video..</label>"
         document.body.insertBefore(label, document.getElementById('load'));
       }
     }
@@ -103,7 +103,7 @@ function listaep(anime)
       var nativob = document.getElementById('playerb1')
       var mega = document.getElementById('videomega')
       var nativo = document.getElementById('nativovideo')
-      if(nativof()=="" || videoid()=="https://mega.nz/embed/"){
+      if(nativof()=="" || (videoid()=="https://mega.nz/embed/" || videoid()=="")){
         alert("Este video não tem outros players!")
       }else{
         if(player=="mega"){
@@ -363,7 +363,7 @@ function listaep(anime)
       return localStorage.getItem("videotitle")
     }
     if(nativof()=="" && hashed()==false){
-      if(videoid()=="https://mega.nz/embed/"){
+      if(videoid()=="https://mega.nz/embed/"||videoid()==""){
       }else{
         if(document.getElementById('nativo_container__videoelement')){
           document.getElementById('nativo_container__videoelement').style.display = "none";
@@ -379,7 +379,7 @@ function listaep(anime)
         localStorage.setItem("playeratual","mega");
       }
     }
-    if(videoid()=="https://mega.nz/embed/" && nativof()==""){
+    if((videoid()=="https://mega.nz/embed/" || videoid()=="") && (nativof()=="")){
       document.getElementsByTagName("body")[0].innerHTML = `
       <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
       <nav class="navbar">
@@ -469,7 +469,7 @@ function listaep(anime)
       
     }else{
       locall=2;
-      if(videoid()!="https://mega.nz/embed/" && nativof()=="" && hashed()==false){
+      if(videoid()!="https://mega.nz/embed/" && videoid()!="" && nativof()=="" && hashed()==false){
         localStorage.setItem("playeratual", "mega");
         playeratual="mega";
       }
@@ -653,7 +653,7 @@ function listaep(anime)
         }
        }else{
          if(playeratual=="mega"){
-           if(videoid()=="https://mega.nz/embed/"){
+           if(videoid()=="https://mega.nz/embed/"||videoid()==""){
            }else{
              if(document.getElementById('videomega')){
                if(document.getElementById('videomega').hasAttribute('display')==false){
@@ -666,7 +666,7 @@ function listaep(anime)
                 document.getElementById('playerb2').style.borderColor = "white";
                 document.getElementById('playerb1').style.borderColor = "black";
               }else{
-                if(videoid()=="https://mega.nz/embed/"){
+                if(videoid()=="https://mega.nz/embed/"||videoid()==""){
                 }else{
                   if(document.getElementById('videomega').style.display=="none"){
                     document.getElementById('videomega').style.display="block";
