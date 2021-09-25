@@ -351,13 +351,7 @@ function listaep(anime)
     function anim() {  
       return localStorage.getItem("anime")
     }
-    function nativof() {
-      if(hashed()==false){
-        return localStorage.getItem("nativo");
-      }else{
-        return Nat;
-      }
-    }
+
     function videoid() {  
       if(H==false){
         return localStorage.getItem("video")
@@ -430,6 +424,14 @@ function listaep(anime)
     var HEP = 0;
     var H = false;
 
+    function nativof() {
+      if(H==false){
+        return localStorage.getItem("nativo");
+      }else{
+        return Nat;
+      }
+    }
+    
     function hashed()
     {
       return H;
