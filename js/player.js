@@ -338,7 +338,7 @@ function listaep(anime)
     function animn() {
       return "https://otakustation.cf/watch/"+localStorage.getItem("anime")+"/index.html"
     }
-    var Nat = "";
+    var Nat = localStorage.getItem("nativo");
     var Another = "";
     var id = videoid()
     function episode() {  
@@ -494,9 +494,11 @@ function listaep(anime)
     localStorage.setItem("nativov", nid);
 
     var checkExistS = setInterval(function() {
-      if(document.getElementById(hash[1])){
-        if(HEP==0){
-          HEP=1;
+      if(H==true){
+        if(document.getElementById(hash[1])){
+          if(HEP==0){
+            HEP=1;
+          }
         }
       }
       if(locall==2){
