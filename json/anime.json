@@ -4297,6 +4297,20 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/saiki-kusuo-no--nan",
       "format":"Anime"
+    },
+    
+    {
+      "id":85,
+      "name":"Hyouka",
+      "altname":"",
+      "data":"2012",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632697976/animes/icon/hyouka-icon_awswnk.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/hyouka",
+      "format":"Anime"
     }
   ]
 }
