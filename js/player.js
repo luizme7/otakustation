@@ -532,11 +532,11 @@ function listaep(anime)
     }, 1);
     document.getElementById('title').innerHTML = title
     var nativovideo = nid
-    if(nid.substring(0,4)=="http"){
+    //if(nid.substring(0,4)=="http"){
       //document.getElementById('videonativo').src = nid
-    }else{
+    //}else{
       //document.getElementById('videonativo').src = "https://cdn.glitch.com/"+nid
-    }
+    //}
     document.getElementById('videomega').src = videoid()+"?autoplay=0&fs=1&iv_load_policy=3&showinfo=0&rel=0&cc_load_policy=0&start=0"
     var video = document.getElementsByClassName('logo-container')[0]
     var auded = false;
