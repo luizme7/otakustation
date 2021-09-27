@@ -4339,6 +4339,48 @@
       "deslikes":"0",
       "url":"https://otakustation.cf/watch/hyouka",
       "format":"Anime"
+    },
+    
+    {
+      "id":86,
+      "name":"Horimiya",
+      "altname":"",
+      "data":"10 de janeiro de 2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632768302/animes/icon/horimiya-icon_lt0qks.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/horimiya",
+      "format":"Anime"
+    },
+    
+    {
+      "id":87,
+      "name":"Kishuku Gakkou no Juliet",
+      "altname":"Boarding School Juliet",
+      "data":"2018",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632768892/animes/icon/kishuku-gakkou-no-juliet-icon_sjfez0.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/kishuku-gakkou-no-juliet",
+      "format":"Anime"
+    },
+    
+    {
+      "id":88,
+      "name":"Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
+      "altname":"Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+      "data":"2015",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1632769244/animes/icon/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-darou-ka-icon_wzkny0.webp",
+      "cape":"",
+      "views":"0",
+      "likes":"0",
+      "deslikes":"0",
+      "url":"https://otakustation.cf/watch/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-darou-ka",
+      "format":"Anime"
     }
   ]
 }
