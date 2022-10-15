@@ -1,621 +1,426 @@
-<html><head>
-<meta id="Viewport" name="viewport" content="initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"><script type="text/javascript">$(function(){if( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {var ww = ( $(window).width() < window.screen.width ) ? $(window).width() : window.screen.width; var mw = 480; var ratio =  ww / mw; if( ww < mw){ $('#Viewport').attr('content', 'initial-scale=' + ratio + ', maximum-scale=' + ratio + ', minimum-scale=' + ratio + ', user-scalable=yes, width=' + ww);}else{ $('#Viewport').attr('content', 'initial-scale=1.0, maximum-scale=2, minimum-scale=1.0, user-scalable=yes, width=' + ww);}}});</script>
-<title>Otakustation - Bleach</title>
-<link rel="stylesheet" type="text/css" href="https://otakustation.cf/css/anime.css">
-<link rel="canonical" href="https://otakustation.cf/">
-<link rel="apple-touch-icon" sizes="180x180" href="https://res.cloudinary.com/otakustation/image/upload/v1628712370/icon/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://res.cloudinary.com/otakustation/image/upload/v1628712369/icon/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="https://res.cloudinary.com/otakustation/image/upload/v1628712369/icon/favicon-16x16.png">
-<link rel="manifest" href="https://res.cloudinary.com/otakustation/raw/upload/v1628712689/icon/site.webmanifest">
-<meta name="description" content="Otakustation aqui você encontra o Melhor do Japão! Confira o melhor dos animes logo aqui. ©2022 Otakustation, Todos os copyrights reservados.">
-<meta property="title" content="Otakustation">
-</head>
-<body onselectstart="return false" ondragstart="return false">
-<style>.infob18{
-  color: white;
-  position: absolute;
-  z-index: 2;
-  left: 0;
-  margin-top: 0;
-  background: #08022d;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
+<html>
+    <head>
+	<meta id="Viewport" name="viewport" content="initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"><script type="text/javascript">$(function(){if( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {var ww = ( $(window).width() < window.screen.width ) ? $(window).width() : window.screen.width; var mw = 480; var ratio =  ww / mw; if( ww < mw){ $('#Viewport').attr('content', 'initial-scale=' + ratio + ', maximum-scale=' + ratio + ', minimum-scale=' + ratio + ', user-scalable=yes, width=' + ww);}else{ $('#Viewport').attr('content', 'initial-scale=1.0, maximum-scale=2, minimum-scale=1.0, user-scalable=yes, width=' + ww);}}});</script>
+	<title>Otakustation - Bleach</title>
+	<link rel="stylesheet" type="text/css" href="https://otakustation.cf/css/anime.css">
+	<link rel="canonical" href="https://otakustation.cf/">
+	<link rel="apple-touch-icon" sizes="180x180" href="https://res.cloudinary.com/otakustation/image/upload/v1628712370/icon/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="https://res.cloudinary.com/otakustation/image/upload/v1628712369/icon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="https://res.cloudinary.com/otakustation/image/upload/v1628712369/icon/favicon-16x16.png">
+	<link rel="manifest" href="https://res.cloudinary.com/otakustation/raw/upload/v1628712689/icon/site.webmanifest">
+	<meta name="description" content="Otakustation aqui você encontra o Melhor do Japão! Confira o melhor dos animes logo aqui. ©2022 Otakustation, Todos os copyrights reservados.">
+	<meta property="title" content="Otakustation">
+    </head>
+    <body onselectstart="return false" ondragstart="return false">
+        <script class="variables">
+            var description = `
+    Bleach é um Anime que conta a história de um garoto de quinze anos, Kurosaki Ichigo. Ele não é como os garotos comuns de sua idade, ele tem a habilidade de ver fantasmas e espiritos, além de se comunicar com eles. Ichigo tinha muita energia espiritual, coisa que ele não sabia, até conhecer Kuchiki Rukia (Uma Shinigami). Os Shinigamis tem três objetivos principais, mandar as almas para a sociedade espiritual ou para o inferno, derrotar e purificar Hollows, balancear e regular o numero de almas em cada mundo.
+            `
+        </script>
+        <style>
+    .infob{
+      color: white;
+      position: absolute;
+      z-index: 2;
+      left: 0;
+      margin-top: 0;
+      border-bottom-right-radius: 10px;
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+      outline: none;
+      border: none;
+    }
 
-.info18{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: rgb(8, 2, 45); 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
+    .b18{
+      background: #08022d;
+    }
 
-.selo18{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #08022d;
-  border-top-right-radius: 100px;
-  border: none;
-}
+    .b16{
+      background: #fe0000;
+    }
 
-.s18{
-  color: white;
-  padding-left: 10px;
-}
+    .b14{
+      background: #ff6600;
+    }
 
+    .b12{
+      background: #ffcc00;
+    }
 
-.infob16{
-  color: white;
-  position: absolute;
-  z-index: 2;
-  left: 0;
-  margin-top: 0;
-  background: #fe0000;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
+    .b10{
+      background: #00b150;
+    }
 
-.info16{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #fe0000; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
+    .bL{
+      background: #ffcc00;
+    }
 
-.selo16{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #fe0000;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
+    .s{
+      color: white;
+      padding-left: 10px;
+    }
 
-.s16{
-  color: white;
-  padding-left: 10px;
-}
+    .navbar-brand{
+      z-index:1;
+      margin: 0 auto;
+      text-decoration: none;
+      height: 50%;
+      margin-top: 2%;
+      padding-left: 0;
+    }
 
+    .navbar{
+      height: 75px;
+      width: 100%;
+      display: flex;
+      background-color: #212529;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
 
-.infob14{
-  color: white;
-  position: absolute;
-  z-index: 2;
-  left: 0;
-  margin-top: 0;
-  background: #ff6600;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
+    .searchp{
+      right:15px;
+      padding-top: 30px;
+      position: absolute;
+      margin: 0 auto;
+      display: block;
+      z-index: 2;
+    }
 
-.info14{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #ff6600; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
+    .details{
+      width:100%;
+      height:100%;
+      position:absolute;
+      left: 0;
+    }
 
-.selo14{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #ff6600;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
+    .divider{
+      bottom:0;
+      margin-top: .7vh;
+    }
 
-.s14{
-  color: white;
-  padding-left: 10px;
-}
+    body{
+      background-color:#212529;
+      font-family: cursive;
+    }
 
+    ::-webkit-scrollbar {
+      width:10px;
+      height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background:#343a40;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #fff;
+    }
 
-.infob12{
-  color: white;
-  position: absolute;
-  z-index: 2;
-  left: 0;
-  margin-top: 0;
-  background: #ffcc00;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
+    .epimage{
+      width:100%;
+      height:75%;
+      border-radius:20px;
+      position:relative;
+      display:none;
+    }
 
-.info12{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #ffcc00; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
+    .animeinf{
+        width: 100%;
+        position: relative;
+        display: block;
+        margin: auto;
+        margin-left: 0;
+    }
 
-.selo12{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #ffcc00;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
+    .Banner{
+      width: 100%;
+      max-height: ;
+      height: auto;
+      margin-left: 0;
+      position: relative;
+      overflow: hidden;
+    }
 
-.s12{
-  color: white;
-  padding-left: 10px;
-}
+    .Desc{
+      position:relative;
+      background: linear-gradient(to bottom, rgba(33, 37, 41,0),rgba(33, 37, 41,1));
+      padding-top: calc(12vh - 10vw);
+    }
+    
+    .logo{
+      color: white;
+      font-family: sans-serif;
+    }
+    
+    .text{
+      color: white;
+      font-family: system-ui;
+    }
+          
+    .pointer{
+      cursor: pointer;
+    }
+          
+    .xweight{
+      font-size: x-large;
+      font-weight: bold;
+    }
+    
+    .justify{
+      text-align: justify;
+    }
+    
+    .padding-right12P{
+      padding-right: 12%;
+    }
+    
+    .wflex{	
+      width: 100%;
+      display: flex;
+    }
+    
+    .unset{
+      display: unset;
+    }
+    
+    .temp{
+      font-size: calc(1vw + 1vh);
+      font-style:normal;
+      padding-left: 1vw;
+    }
+    
+    .grey{
+      color: grey;
+      font-family: system-ui;
+    }
+    
+    .detail{
+      font-size: calc(.8vw + .8vh);
+      padding-left: 1vw;
+    }
+    
+    .dspace{
+      margin-top: calc(5vw - 3vh);
+    }
+    
+    .imgbanner{
+      width: 100%;
+      height: auto;
+      opacity: 0.7;
+      /* W3C */-webkit-mask-image: -webkit-gradient(linear, center top, center bottom, from(rgba(0,0,0,1)), to(rgba(0,0,0,0)));
+    }
+    
+    .infos{
+      margin-top:12px;
+    }
+    
+    .L1{
+      margin-top: 5%;
+    }
+    
+    .L2{
+      margin-top: 2%;
+    }
+    
+    .topic{
+      font-size:15px;
+      font-style:normal;
+      text-decoration:none;
+      margin-top:-7px;
+      display: grid;
+    }
+    
+    .absolute{
+      position: absolute;
+    }
+    
+    .NameInfo{
+      position: absolute;
+      width: 100%;
+      margin-top: calc(60% - (10vw+10vh));
+    }
+    
+    .AnimeTitle{
+      font-size: calc(1.5vw + 1.5vh);
+      padding-left: 1vw;
+    }
+    
+    .JName{
+      font-size: calc(1vh + 1vw);
+      font-style:normal;
+    }
+    
+    .InitPlay{
+      width: auto;
+      height: calc(5vw + 5vh);
+      right: 1vh;
+      bottom: -20%;
+      position: absolute;
+      display: inline;
+    }
+    
+    .InitPlay button{
+      background: none;
+      cursor: pointer;
+      border: none;
+      width: calc(5vw + 5vh);
+      height: calc(5vw + 5vh);
+    }
+    
+    .InitPlay button img{
+      height: 100%;
+      right: .5vw;
+      position: relative;
+    }
+    
+    .margin-left1vw{
+      margin-left: 1vw;
+    }
+    
+    .margin-left35P{
+      margin-left: 35%;
+    }
+    
+    .margin-left70P{
+      margin-left: 70%;
+    }
+    
+    .topic-text{
+      color: #7c7c7c;
+    }
+    
+    .sinopse{
+      font-size:15px;
+      font-style:normal;
+      text-decoration:none;
+      margin-top: 2%;
+      margin-bottom: 2%;
+      width: calc(100% - 1vw);
+      display: grid;
+    }
+    
+    .mr-2{
+      color:white;
+      margin-top: 5px;
+    }
 
-
-.infob10{
-  color: white;
-  position: absolute;
-  z-index: 2;
-  left: 0;
-  margin-top: 0;
-  background: #00adff;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
-
-.info10{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #00adff; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.selo10{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #00adff;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
-
-.s10{
-  color: white;
-  padding-left: 10px;
-}
-
-
-.infobL{
-  color: white;
-  position: absolute;
-  z-index: 2;
-  left: 0;
-  margin-top: 0;
-  background: #00b150;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
-
-.infoL{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #00b150; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.seloL{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #00b150;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
-
-.sL{
-  color: white;
-  padding-left: 10px;
-}
-
-
-.navbar-brand{
-  z-index:1;
-  margin: 0 auto;
-}
-
-.imagelogo{
-  height:65px;
-  width:65px;
-  padding-top: 1.5vh;
-  top:0;
-  left:0;
-  z-index:1;
-}
-
-.navbar{
-  height: 75px;
-  width: 100%;
-  display: flex;
-  background-color: #212529;
-  position: absolute;
-  left: 0;
-  top: 0;
-}
-
-.homep{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 96px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.animesp{
-  color: white;
-  text-decoration: none;
-  margin-left: 146px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.discordp{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 206px;
-  padding-top: 34px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.searchp{
-  right:15px;
-  padding-top: 30px;
-  position: absolute;
-  margin: 0 auto;
-  display: block;
-  z-index: 2;
-}
-
-.details{
-  width:100%;
-  height:100%;
-  position:absolute;
-  left: 0;
-}
-
-.divider{
-  bottom:0
-}
-
-body{
-  background-color:#212529;
-  font-family: cursive;
-}
-
-::-webkit-scrollbar {
-  width:10px;
-  height: 10px;
-}
-::-webkit-scrollbar-track {
-  background:#343a40;
-}
-::-webkit-scrollbar-thumb {
-  background: #fff;
-}
-
-.ep{
-  background-color:#343a40;
-  width:100%;
-  position:relative;
-  height:auto;
-  display:block;
-  margin:auto;
-  margin-top:2px;
-  color:white;
-  text-align:left;
-  padding-left:35px;
-  border: none;
-  font-size: calc(1vh + 1vw);
-}
-
-.ep label {
-  cursor: pointer;
-  display: inline-block;
-  position: relative;
-  transition: 0.5s;
-}
-
-.ep label:after {
-  content: '\00bb';
-  position: absolute;
-  opacity: 0;
-  top: 0;
-  left: -20px;
-  transition: 0.5s;
-}
-
-.ep:hover label {
-  padding-right: 25px;
-}
-
-.ep:hover label:after {
-  opacity: 1;
-  right: 0;
-}
-
-.epimage{
-  width:100%;
-  height:75%;
-  border-radius:20px;
-  position:relative;
-  display:none;
-}
-
-.animeinf{
-    width: 100%;
-    position: relative;
-    display: block;
-    margin: auto;
-    margin-left: 0;
-}
-
-.comentarios{
-  color:white;
-  font-size:25px;
-  font-style:normal;
-  font-family:Copperplate;
-  color:white;
-  margin-top:-30px;
-  text-align:center;
-  position:absolute;
-}
-
-.episodios{
-  margin-top:0px;
-  max-height: 335px;
-  overflow-y: auto;
-  width: 90vw;
-  margin: 0 auto;
-  background: #32383e;
-}
-
-.pages{
-  float:left;
-  width:100%;
-  display:flex;
-  justify-content:center;
-  margin: 0 auto;
-}
-
-.current{
-  align-self: center;
-  width: 93vw;
-  display: block;
-  justify-content: center;
-  margin: 0 auto;
-  margin-top: -25px;
-}
-
-.scurrent{
-  align-self: center;
-  width: 93vw;
-  display: flex;
-  justify-content: center;
-  margin: 0 auto;
-  margin-top: -8px;
-}
-
-.backseason{
-  margin-top: 10px;
-  text-align: center;
-  width: 50%;
-  border-color: white;
-  color: gray;
-  background-color: #343a40;
-  border-radius: 0px 0px 0px 20px;
-  z-index: 1;
-}
-
-.nextseason{
-  margin-top: 10px;
-  text-align: center;
-  width: 50%;
-  border-color: white;
-  color: gray;
-  background-color: #343a40;
-  border-radius: 0px 0px 20px 0px;
-  z-index: 1;
-}
-
-.currentpage{
-  margin-top:10px;
-  text-align:center;
-  width:100%;
-  border-color:white;
-  color:white;
-  background-color:#343a40;
-  border-radius: 0px 0px 20px 20px;
-}
-
-#disqus_thread{
-  width: 90vw;
-  margin: 0 auto;
-}
-
-.Banner{
-  width: 100%;
-  max-height: ;
-  height: auto;
-  margin-left: 0;
-  position: relative;
-  overflow: hidden;
-}
-
-.Desc{
-}
-</style>
-<link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-<nav class="navbar">
-<a class="navbar-brand" href="https://otakustation.cf" style="
-    text-decoration: none;
-    height: 50%;
-    margin-top: 2%;
-    padding-left: 0;
-">
-<label style="font-size: x-large;color: white;cursor: pointer;font-family: sans-serif;font-weight: bold;">Otakustation</label>
-</a>
-<div class="details" id="details" style="display:">
-<a href="https://otakustation.cf/watch/search" class="searchp">
-<img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height:25px;width:25px">
-</a>
-<hr class="divider" style="
-    margin-top: .7vh;
-">
-</div>
-</nav>
-<div class="s12">
-<button class="infob12" id="infob12">12</button>
-</div>
-<div class="animeinf">
-<div class="InfoPrimary" style="
-    width: 100%;
-    display: flex;
-"><div class="Banner"><img src="https://sportshub.cbsistatic.com/i/2022/07/03/d4cf2f69-7e20-49e4-bcb6-5a6c858a332b/bleach-thousand-year-blood-war-anime-poster.jpg" align="left" style="width: 100%;height: auto;opacity: 0.7; /* W3C */-webkit-mask-image: -webkit-gradient(linear, center top, center bottom, from(rgba(0,0,0,1)), to(rgba(0,0,0,0)));"></div><div style="position: absolute;width: 100%;margin-top: calc(60% - (10vw+10vh));" class="NameInfo">
-<label style="color:white;font-size: calc(1.5vw + 1.5vh);font-family: system-ui;padding-left: 1vw;" classname="Title">
-<strong>BLEACH</strong>
-</label>
-<label classname="JName" style="color:white;font-size: calc(1vh + 1vw);font-style:normal;font-family: system-ui;">ブリーチ -</label>
-<div class="InitPlay" style="width: auto;height: calc(5vw + 5vh);right: 1vh;bottom: -20%;position: absolute;display: inline;"><button style="
-    background: none;
-    cursor: pointer;
-    border: none;
-    width: calc(5vw + 5vh);
-    height: calc(5vw + 5vh);
-"><img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png" style="height: 100%;right: .5vw;position: relative;"></button></div><div></div><div classname="Season" style="
-    display: unset;
-">
-<label style="color:white;font-size: calc(1vw + 1vh);font-style:normal;font-family: system-ui;padding-left: 1vw;">
-<strong>17 Temporadas</strong>
-</label>
-<label style="color: grey;font-size: calc(.8vw + .8vh);font-family: system-ui;padding-left: 1vw;">
-<strong>2004</strong>
-</label><label style="color: grey;font-size: calc(.8vw + .8vh);font-family: system-ui;padding-left: 1vw;">
-<strong>~24 MIN</strong>
-</label></div>
-</div></div>
-<div style="position:relative;background: linear-gradient(to bottom, rgba(33, 37, 41,0),rgba(33, 37, 41,1));padding-top: calc(12vh - 12vw);" class="Desc">
-<div style="
-    margin-top: calc(5vw - 3vh);
-">
-<div class="informações" style="margin-top:12px;">
-<div class="Line1" style="
-    width: 100%;
-    display: flex;
-    margin-top: 5%;
-"> <label class="estudio" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top:-7px;display: grid;position: absolute;margin-left: 1vw;"><strong>Estúdio:</strong> <label style="
-    color: #7c7c7c;
-">Studio Pierrot</label></label>
-<label class="áudio" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top:-7px;display: grid;position: absolute;margin-left: 35%;"><strong>Áudio:</strong> <label style="
-    color: #7c7c7c;
-">Legendado</label><label style="
-    color: #7c7c7c;
-">Dublado</label></label>
-<label class="episódios" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top:-7px;display: grid;margin-left: 70%;"><strong>Episódios:</strong><label style="
-    color: #7c7c7c;
-">367 Episódios</label><label style="
-    color: #7c7c7c;
-">~23 Episódios por Temporada</label></label></div>
-<div class="Line2" style="
-    width: 100%;
-    display: flex;
-    margin-top: 2%;
-"> <label class="status" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top:-7px;display: grid;position: absolute;margin-left: 1vw;"><strong>Status do Anime:</strong><label style="
-    color: #7c7c7c;
-">Em exibição</label></label>
-<label class="dia" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top:-7px;display: grid;position: absolute;margin-left: 35%;"><strong>Dia de Exibição:</strong><label style="
-    color: #7c7c7c;
-">Domingo</label></label>
-<label class="animedata" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top:-7px;display: grid;margin-left: 70%;"><strong>Ano:</strong><label style="
-    color: #7c7c7c;
-">2004-2011</label><label style="
-    color: #7c7c7c;
-">9 de outubro de 2022</label></label></div>
-<label class="sinopse" style="color:white;font-size:15px;font-style:normal;font-family: system-ui;color:white;text-decoration:none;margin-top: 2%;margin-bottom: 2%;width: calc(100% - 1vw);display: grid;margin-left: 1vw;"><strong>Sinopse:</strong>
-<label style="
-    color: #7c7c7c;
-    text-align: justify;
-    padding-right: 12%;
-">Bleach é um Anime que conta a história de um garoto de quinze anos, Kurosaki Ichigo. Ele não é como os garotos comuns de sua idade, ele tem a habilidade de ver fantasmas e espiritos, além de se comunicar com eles. Ichigo tinha muita energia espiritual, coisa que ele não sabia, até conhecer Kuchiki Rukia (Uma Shinigami). Os Shinigamis tem três objetivos principais, mandar as almas para a sociedade espiritual ou para o inferno, derrotar e purificar Hollows, balancear e regular o numero de almas em cada mundo.</label></label>
-<hr class="mr-2" style="color:white;margin-top: 5px;">
-</div>
-</div></div>
-</div>
-
-</body></html>
+    .searchp img{
+      height: 25px;
+      width: 25px;
+    }
+        </style>
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+        <nav class="navbar">
+            <a class="navbar-brand" href="https://otakustation.cf">
+                <label class="logo pointer xweight">
+                    Otakustation
+                </label>
+            </a>
+            <div class="details" id="details" style="display:">
+                <a href="https://otakustation.cf/watch/search" class="searchp">
+                    <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
+                </a>
+                <hr class="divider">
+            </div>
+        </nav>
+        <div class="s s12">
+            <button class="infob b12" id="infob b12">12</button>
+        </div>
+        <div class="animeinf">
+            <div class="wflex">
+                <div class="Banner">
+                    <img class="imgbanner" src="https://sportshub.cbsistatic.com/i/2022/07/03/d4cf2f69-7e20-49e4-bcb6-5a6c858a332b/bleach-thousand-year-blood-war-anime-poster.jpg">
+                </div>
+                <div class="NameInfo">
+                    <label class="text AnimeTitle">
+                        <strong>BLEACH</strong>
+                    </label>
+                    <label class="text JName">
+                        ブリーチ -
+                    </label>
+                    <div class="InitPlay">
+                        <button>
+                            <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
+                        </button>
+                    </div>
+                <div></div>
+                <div class="unset">
+                    <label class="text temp">
+                        <strong>17 Temporadas</strong>
+                    </label>
+                    <label class="grey detail">
+                        <strong>2004</strong>
+                    </label>
+                    <label class="grey detail">
+                        <strong>~24 MIN</strong>
+                    </label></div>
+                </div>
+            </div>
+            <div class="Desc">
+                <div class="dspace">
+                    <div class="infos">
+                        <div class="wflex L1">
+                            <label class="text topic absolute margin-left1vw">
+                                <strong>Estúdio:</strong>
+                                <label class="topic-text">
+                                    Studio Pierrot
+                                </label>
+                            </label>
+                            <label class="text topic absolute margin-left35P">
+                                <strong>Áudio:</strong>
+                                <label class="topic-text">
+                                    Legendado
+                                </label>
+                                <label class="topic-text">
+                                    Dublado
+                                </label>
+                            </label>
+                            <label class="text topic margin-left70P">
+                                <strong>Episódios:</strong>
+                                <label class="topic-text">
+                                    367 Episódios
+                                </label>
+                                <label class="topic-text">
+                                    ~23 Episódios por Temporada
+                                </label>
+                            </label>
+                        </div>
+                        <div class="wflex L2">
+                            <label class="text topic absolute margin-left1vw">
+                                <strong>Status do Anime:</strong>
+                                <label class="topic-text">
+                                    Em exibição
+                                </label>
+                            </label>
+                            <label class="text topic absolute margin-left35P">
+                                <strong>Dia de Exibição:</strong>
+                                <label class="topic-text">
+                                    Domingo
+                                </label>
+                            </label>
+                            <label class="text topic margin-left70P">
+                                <strong>Ano:</strong>
+                                <label class="topic-text">
+                                    2004-2011
+                                </label>
+                                <label class="topic-text">
+                                    9 de outubro de 2022
+                                </label>
+                            </label>
+                        </div>
+                        <label class="text margin-left1vw sinopse">
+                            <strong>Sinopse:</strong>
+                            <label class="topic-text justify padding-right12P" id="desc">
+                                <script>
+                                    document.getElementById('desc').innerHTML = description;
+                                </script>
+                            </label>
+                        </label>
+                        <hr class="mr-2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
