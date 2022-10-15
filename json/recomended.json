@@ -1,4 +1,4 @@
-{
+[
   {
     "id":1,
     "name":"One Piece",
@@ -88,4 +88,4 @@
     "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/100-man-icon_v0ojlc.jpg",
     "url":"https://otakustation.cf/watch/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru",
   },
-}
+]
