@@ -1,7 +1,7 @@
 var recent = includeHTML()
 
 function includeHTML() {
- var file = "https://otakustation.cf/json/recomended.json";
+ var file = "https://www.otakustation.cf/json/recomended.json";
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
       if (this.readyState == 4) {
