@@ -1,0 +1,93 @@
+{
+  "animes":[
+    {
+      "id":1,
+      "name":"One Piece",
+      "altname":"",
+      "data":"1999",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990877/animes/icon/one-piece-icon_rtfevn.jpg",
+      "url":"https://otakustation.cf/watch/one-piece",
+    },
+    
+    {
+      "id":2,
+      "name":"Boku no Hero Academia",
+      "altname":"My Hero Academia",
+      "data":"2016",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/my-hero-academia-icon_zquv79.jpg",=
+      "url":"https://otakustation.cf/watch/my-hero-academia",
+    },
+    
+    {
+      "id":3,
+      "name":"Mairimashita! Iruma-kun",
+      "altname":"",
+      "data":"2019",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/mairimashita-iruma-kun-icon_sauoka.jpg",
+      "url":"https://otakustation.cf/watch/mairimashita-iruma-kun",
+    },
+    
+    {
+      "id":4,
+      "name":"Tokyo Revengers",
+      "altname":"",
+      "data":"2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/tokyo-revengers-icon_wf68qy.webp",
+      "url":"https://otakustation.cf/watch/tokyo-revengers",
+    },
+    
+    {
+      "id":5,
+      "name":"Deatte 5-byou De Battle",
+      "altname":"Battle in 5 seconds after meeting.",
+      "data":"2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990874/animes/icon/deatte-5-byou-de-battle-icon_cvy5pj.webp",
+      "url":"https://otakustation.cf/watch/deatte-5-byou-de-battle",
+    },
+    
+    {
+      "id":6,
+      "name":"Tantei wa Mou, Shindeiru",
+      "altname":"The Detective Is Already Dead",
+      "data":"2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990877/animes/icon/tantei-wa-mou-icon_qxipbd.jpg",
+      "url":"https://otakustation.cf/watch/tantei-wa-mou-shindeiru/",
+    },
+    
+    {
+      "id":7,
+      "name":"Tsuki Ga Michibiku Isekai Douchuu",
+      "altname":"",
+      "data":"2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990874/animes/icon/tsuki-ga-michibiku-isekai-douchuu-icon_vn4m3j.webp",
+      "url":"https://otakustation.cf/watch/tsuki-ga-michibiku-isekai-douchuu",
+    },
+    
+    {
+      "id":8,
+      "name":"Scarlet Nexus",
+      "altname":"",
+      "data":"2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/scarlet-nexus-icon_ees2xq.jpg",
+      "url":"https://otakustation.cf/watch/scarlet-nexus",
+    },
+    
+    {
+      "id":9,
+      "name":"Bokutachi no Remake",
+      "altname":"Remake our Life!",
+      "data":"2021",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990875/animes/icon/bokutachi-no-remake-icon_oqk9ip.jpg",
+      "url":"https://otakustation.cf/watch/bokutachi-no-remake",
+    },
+    
+    {
+      "id":10,
+      "name":"100-man no Inochi no Ue ni Ore wa Tatteiru",
+      "altname":"I'm standing on 1,000,000 lives",
+      "data":"2020",
+      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990878/animes/icon/100-man-icon_v0ojlc.jpg",
+      "url":"https://otakustation.cf/watch/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru",
+    },
+  ]
+}
