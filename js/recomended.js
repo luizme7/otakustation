@@ -42,5 +42,5 @@ function animename(name)
 }
 
 function rec() {
-  document.getElementById("recents").innerHTML= inner;
+  document.getElementById("recomendedAnime").innerHTML= inner;
 }
