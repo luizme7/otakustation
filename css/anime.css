@@ -1,284 +1,53 @@
-.infob18{
+.infob{
   color: white;
-  margin-top: 25px;
-  position: fixed;
+  position: absolute;
   z-index: 2;
   left: 0;
+  margin-top: 0;
+  border-bottom-right-radius: 10px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+.b18{
   background: #08022d;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
 }
 
-.info18{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: rgb(8, 2, 45); 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.selo18{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #08022d;
-  border-top-right-radius: 100px;
-  border: none;
-}
-
-.s18{
-  color: white;
-  padding-left: 10px;
-}
-
-
-.infob16{
-  color: white;
-  margin-top: 25px;
-  position: fixed;
-  z-index: 2;
-  left: 0;
+.b16{
   background: #fe0000;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
 }
 
-.info16{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #fe0000; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.selo16{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #fe0000;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
-
-.s16{
-  color: white;
-  padding-left: 10px;
-}
-
-
-.infob14{
-  color: white;
-  margin-top: 25px;
-  position: fixed;
-  z-index: 2;
-  left: 0;
+.b14{
   background: #ff6600;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
 }
 
-.info14{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #ff6600; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.selo14{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #ff6600;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
-
-.s14{
-  color: white;
-  padding-left: 10px;
-}
-
-
-.infob12{
-  color: white;
-  margin-top: 25px;
-  position: fixed;
-  z-index: 2;
-  left: 0;
+.b12{
   background: #ffcc00;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
 }
 
-.info12{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #ffcc00; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
+.b10{
+  background: #00b150;
 }
 
-.selo12{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
+.bL{
   background: #ffcc00;
-  border-top-right-radius: 100px;
-  border: none;
-  
 }
 
-.s12{
+.s{
   color: white;
   padding-left: 10px;
 }
-
-
-.infob10{
-  color: white;
-  margin-top: 25px;
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  background: #00adff;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
-
-.info10{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #00adff; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.selo10{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #00adff;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
-
-.s10{
-  color: white;
-  padding-left: 10px;
-}
-
-
-.infobL{
-  color: white;
-  margin-top: 25px;
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  background: #00b150;
-  border-bottom-right-radius: 10px;
-  width: 30px;
-  height: 30px;
-  cursor: pointer;
-  outline: none;
-  border: none;
-}
-
-.infoL{
-  margin-top: 20px; 
-  position: fixed; 
-  z-index: 1; 
-  left: -1000px; 
-  padding-right: 45px; 
-  padding-left: 60px; 
-  background: #00b150; 
-  border-top-right-radius: 100px; 
-  transition: all 1s ease-in-out 0s;
-}
-
-.seloL{
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  padding-right: 15px;
-  padding-left: 8px;
-  background: #00b150;
-  border-top-right-radius: 100px;
-  border: none;
-  
-}
-
-.sL{
-  color: white;
-  padding-left: 10px;
-}
-
 
 .navbar-brand{
   z-index:1;
-  padding-left: 16px;
-}
-
-.imagelogo{
-  height:65px;
-  width:65px;
-  padding-top: 2%;
-  top:0;
-  left:0;
-  z-index:1;
+  margin: 0 auto;
+  text-decoration: none;
+  height: 50%;
+  margin-top: 2%;
+  padding-left: 0;
 }
 
 .navbar{
@@ -286,39 +55,9 @@
   width: 100%;
   display: flex;
   background-color: #212529;
-  position: relative;
+  position: absolute;
   left: 0;
   top: 0;
-}
-
-.homep{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 96px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.animesp{
-  color: white;
-  text-decoration: none;
-  margin-left: 146px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.discordp{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 206px;
-  padding-top: 34px;
-  position: absolute;
-  width: 10px;
-  display: block;
 }
 
 .searchp{
@@ -327,6 +66,7 @@
   position: absolute;
   margin: 0 auto;
   display: block;
+  z-index: 2;
 }
 
 .details{
@@ -337,7 +77,8 @@
 }
 
 .divider{
-  bottom:0
+  bottom:0;
+  margin-top: .7vh;
 }
 
 body{
@@ -346,54 +87,14 @@ body{
 }
 
 ::-webkit-scrollbar {
-  width:10px;
-  height: 10px;
+  width:2px;
+  height: 2px;
 }
 ::-webkit-scrollbar-track {
-  background:#343a40;
+  background:#212529;
 }
 ::-webkit-scrollbar-thumb {
   background: #fff;
-}
-
-.ep{
-  background-color:#343a40;
-  width:100%;
-  position:relative;
-  height:auto;
-  display:block;
-  margin:auto;
-  margin-top:2px;
-  color:white;
-  text-align:left;
-  padding-left:35px;
-  border: none;
-  font-size: calc(1vh + 1vw);
-}
-
-.ep label {
-  cursor: pointer;
-  display: inline-block;
-  position: relative;
-  transition: 0.5s;
-}
-
-.ep label:after {
-  content: '\00bb';
-  position: absolute;
-  opacity: 0;
-  top: 0;
-  left: -20px;
-  transition: 0.5s;
-}
-
-.ep:hover label {
-  padding-right: 25px;
-}
-
-.ep:hover label:after {
-  opacity: 1;
-  right: 0;
 }
 
 .epimage{
@@ -405,94 +106,187 @@ body{
 }
 
 .animeinf{
-  background-color:#343a40;
-  width:90vw;
-  border-radius:20px 20px 0px 0px;
+    width: 100%;
+    position: relative;
+    display: block;
+    margin: auto;
+    margin-left: 0;
+}
+
+.Banner{
+  width: 100%;
+  max-height: ;
+  height: auto;
+  margin-left: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.Desc{
   position:relative;
-  display:block;
-  margin:auto;
-  margin-top:60px;
+  background: linear-gradient(to bottom, rgba(33, 37, 41,0),rgba(33, 37, 41,1));
+  padding-top: calc(12vh - 10vw);
 }
 
-.comentarios{
-  color:white;
-  font-size:25px;
-  font-style:normal;
-  font-family:Copperplate;
-  color:white;
-  margin-top:-30px;
-  text-align:center;
-  position:absolute;
+.logo{
+  color: white;
+  font-family: sans-serif;
 }
 
-.episodios{
-  margin-top:0px;
-  max-height: 335px;
-  overflow-y: auto;
-  width: 90vw;
-  margin: 0 auto;
-  background: #32383e;
+.text{
+  color: white;
+  font-family: system-ui;
 }
 
-.pages{
-  float:left;
-  width:100%;
-  display:flex;
-  justify-content:center;
-  margin: 0 auto;
+.pointer{
+  cursor: pointer;
 }
 
-.current{
-  align-self: center;
-  width: 93vw;
-  display: block;
-  justify-content: center;
-  margin: 0 auto;
-  margin-top: -25px;
+.xweight{
+  font-size: x-large;
+  font-weight: bold;
 }
 
-.scurrent{
-  align-self: center;
-  width: 93vw;
+.justify{
+  text-align: justify;
+}
+
+.padding-right12P{
+  padding-right: 12%;
+}
+
+.wflex{	
+  width: 100%;
   display: flex;
-  justify-content: center;
-  margin: 0 auto;
-  margin-top: -8px;
 }
 
-.backseason{
-  margin-top: 10px;
-  text-align: center;
-  width: 50%;
-  border-color: white;
-  color: gray;
-  background-color: #343a40;
-  border-radius: 0px 0px 0px 20px;
-  z-index: 1;
+.unset{
+  display: unset;
 }
 
-.nextseason{
-  margin-top: 10px;
-  text-align: center;
-  width: 50%;
-  border-color: white;
-  color: gray;
-  background-color: #343a40;
-  border-radius: 0px 0px 20px 0px;
-  z-index: 1;
+.temp{
+  font-size: calc(1vw + 1vh);
+  font-style:normal;
+  padding-left: 1vw;
 }
 
-.currentpage{
-  margin-top:10px;
-  text-align:center;
-  width:100%;
-  border-color:white;
+.grey{
+  color: grey;
+  font-family: system-ui;
+}
+
+.detail{
+  font-size: calc(.8vw + .8vh);
+  padding-left: 1vw;
+}
+
+.dspace{
+  margin-top: calc(5vw - 3vh);
+}
+
+.imgbanner{
+  width: 100%;
+  height: auto;
+  opacity: 0.7;
+  /* W3C */-webkit-mask-image: -webkit-gradient(linear, center top, center bottom, from(rgba(0,0,0,1)), to(rgba(0,0,0,0)));
+}
+
+.infos{
+  margin-top:12px;
+}
+
+.L1{
+  margin-top: 5%;
+}
+
+.L2{
+  margin-top: 2%;
+}
+
+.topic{
+  font-size:15px;
+  font-style:normal;
+  text-decoration:none;
+  margin-top:-7px;
+  display: grid;
+}
+
+.absolute{
+  position: absolute;
+}
+
+.NameInfo{
+  position: absolute;
+  width: 100%;
+  margin-top: calc(60% - (10vw+10vh));
+}
+
+.AnimeTitle{
+  font-size: calc(1.5vw + 1.5vh);
+  padding-left: 1vw;
+}
+
+.JName{
+  font-size: calc(1vh + 1vw);
+  font-style:normal;
+}
+
+.InitPlay{
+  width: auto;
+  height: calc(5vw + 5vh);
+  right: 1vh;
+  bottom: -20%;
+  position: absolute;
+  display: inline;
+}
+
+.InitPlay button{
+  background: none;
+  cursor: pointer;
+  border: none;
+  width: calc(5vw + 5vh);
+  height: calc(5vw + 5vh);
+  outline: none;
+}
+
+.InitPlay button img{
+  height: 100%;
+  right: .5vw;
+  position: relative;
+}
+
+.margin-left1vw{
+  margin-left: 1vw;
+}
+
+.margin-left35P{
+  margin-left: 35%;
+}
+
+.margin-left70P{
+  margin-left: 70%;
+}
+
+.topic-text{
+  color: #7c7c7c;
+}
+
+.sinopse{
+  font-size:15px;
+  font-style:normal;
+  text-decoration:none;
+  margin-top: 2%;
+  margin-bottom: 2%;
+  width: calc(100% - 1vw);
+  display: grid;
+}
+
+.mr-2{
   color:white;
-  background-color:#343a40;
-  border-radius: 0px 0px 20px 20px;
+  margin-top: 5px;
 }
 
-#disqus_thread{
-  width: 90vw;
-  margin: 0 auto;
+.searchp img{
+  height: 25px;
+  width: 25px;
 }
