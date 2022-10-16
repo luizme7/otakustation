@@ -34,7 +34,7 @@ document.all[0].innerHTML = `
                 <div class="Banner">
                     <img class="imgbanner" src="https://sportshub.cbsistatic.com/i/2022/07/03/d4cf2f69-7e20-49e4-bcb6-5a6c858a332b/bleach-thousand-year-blood-war-anime-poster.jpg">
                 </div>
-                <div class="NameInfo">
+                <div class="NameInfo1">
                     <label class="text AnimeTitle" id="AnimeTitle">
                         <strong></strong>
                     </label>
