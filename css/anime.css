@@ -117,7 +117,7 @@ body{
 
 .Banner{
   width: 100%;
-  max-height: ;
+  max-height: 475px;
   height: auto;
   margin-left: 0;
   position: relative;
@@ -220,7 +220,8 @@ body{
 .NameInfo{
   position: absolute;
   width: 100%;
-  margin-top: calc(60% - (10vw+10vh));
+  bottom: 5%;
+  z-index: 1;
 }
 
 .AnimeTitle{
@@ -397,6 +398,7 @@ anime {
     height: 10%;
     bottom: 2%;
     text-align: -webkit-center;
+    z-index: 1;
 }
 
 .scrollerb{
