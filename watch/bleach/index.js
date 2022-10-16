@@ -1,6 +1,3 @@
-var description = `
-    Bleach é um Anime que conta a história de um garoto de quinze anos, Kurosaki Ichigo. Ele não é como os garotos comuns de sua idade, ele tem a habilidade de ver fantasmas e espiritos, além de se comunicar com eles. Ichigo tinha muita energia espiritual, coisa que ele não sabia, até conhecer Kuchiki Rukia (Uma Shinigami). Os Shinigamis tem três objetivos principais, mandar as almas para a sociedade espiritual ou para o inferno, derrotar e purificar Hollows, balancear e regular o numero de almas em cada mundo.
-                  `
 document.all[0].innerHTML = `
 <html>
     <head>
@@ -16,7 +13,9 @@ document.all[0].innerHTML = `
 	<meta property="title" content="Otakustation">
     </head>
     <body onselectstart="return false" ondragstart="return false">
-        <script src="https://www.otakustation.cf/js/recomended.js"></script>
+        <script>
+		var description = 'Bleach é um Anime que conta a história de um garoto de quinze anos, Kurosaki Ichigo. Ele não é como os garotos comuns de sua idade, ele tem a habilidade de ver fantasmas e espiritos, além de se comunicar com eles. Ichigo tinha muita energia espiritual, coisa que ele não sabia, até conhecer Kuchiki Rukia (Uma Shinigami). Os Shinigamis tem três objetivos principais, mandar as almas para a sociedade espiritual ou para o inferno, derrotar e purificar Hollows, balancear e regular o numero de almas em cada mundo.'
+	</script>
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
         <nav class="navbar">
             <a class="navbar-brand" href="https://otakustation.cf">
