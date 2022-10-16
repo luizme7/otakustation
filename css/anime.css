@@ -295,7 +295,7 @@ body{
 .recomended{
   text-align: -webkit-center;
   float: left;
-  overflow-y: auto;
+  overflow-y: hidden;
   display: flex;
   justify-content: left;
   height: calc(21vh + 16vw);
