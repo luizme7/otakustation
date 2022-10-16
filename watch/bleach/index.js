@@ -5,7 +5,7 @@ document.all[0].innerHTML =
 `<html>
     <head>
 	<meta id="Viewport" name="viewport" content="initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"><script type="text/javascript">$(function(){if( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {var ww = ( $(window).width() < window.screen.width ) ? $(window).width() : window.screen.width; var mw = 480; var ratio =  ww / mw; if( ww < mw){ $('#Viewport').attr('content', 'initial-scale=' + ratio + ', maximum-scale=' + ratio + ', minimum-scale=' + ratio + ', user-scalable=yes, width=' + ww);}else{ $('#Viewport').attr('content', 'initial-scale=1.0, maximum-scale=2, minimum-scale=1.0, user-scalable=yes, width=' + ww);}}});</script>
-	<title>Otakustation - Bleach</title>
+	<title></title>
 	<link rel="stylesheet" type="text/css" href="https://www.otakustation.cf/css/anime.css">
 	<link rel="canonical" href="https://otakustation.cf/">
 	<link rel="apple-touch-icon" sizes="180x180" href="https://res.cloudinary.com/otakustation/image/upload/v1628712370/icon/apple-touch-icon.png">
@@ -130,10 +130,11 @@ document.all[0].innerHTML =
     </body>
 </html>`
 
-if (document.getElementsByTagName('body')[1]){
-	document.getElementsByTagName('body')[1].remove()
-}
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
 document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
 document.getElementById('JName').innerText = alttitle;
+
+if (document.getElementsByTagName('body')[1]){
+	document.getElementsByTagName('body')[1].remove()
+}
