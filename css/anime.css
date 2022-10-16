@@ -293,24 +293,27 @@ body{
 
 .recomended{
   text-align: -webkit-center;
-  float:left;
+  float: left;
   overflow-y: auto;
-  display:flex;
-  justify-content:left;
-  height:50vh;
-  width:100%;
+  display: flex;
+  justify-content: left;
+  height: calc(21vh + 16vw);
+  width: 100%;
 }
 .anime{
-  margin-left:15px;
-  margin-top:15px;
-  height:45vh;
-  width:auto;
-  border:none;
-  background:none;
+  margin-left: 15px;
+  height: calc(20vh + 15vw);
+  width: calc(8vh + 8vw);
+  min-width: calc(8vh + 8vw);
+  overflow: hidden;
+  border: none;
+  background: 0 0;
 }
 .image{
-  height:100%;
-  width:213px;
+  height: calc(25vh + 10vw);
+  margin-left: -25%;
+  width: auto;
+  min-width: calc(8vh + 8vw);
   filter: blur(8px);
   filter: brightness(90%);
   -webkit-filter: blur(8px);
