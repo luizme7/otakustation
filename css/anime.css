@@ -298,12 +298,14 @@ body{
   display: flex;
   justify-content: left;
   height: calc(21vh + 16vw);
+  max-height: 275px;
   width: 100%;
   position: absolute;
 }
 .anime{
   margin-left: 15px;
   height: calc(20vh + 15vw);
+  max-height: 265px;
   width: calc(10vh + 10vw);
   min-width: calc(10vh + 10vw);
   overflow: hidden;
