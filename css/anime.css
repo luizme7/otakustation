@@ -299,7 +299,7 @@ body{
   display: flex;
   justify-content: left;
   height: calc(21vh + 16vw);
-  width: 100%;
+  width: 99%;
   position: absolute;
 }
 .anime{
