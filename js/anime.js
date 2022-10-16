@@ -23,7 +23,6 @@ document.all[0].innerHTML = `
                 <a href="https://otakustation.cf/watch/search" class="searchp">
                     <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
                 </a>
-                <hr class="divider">
             </div>
         </nav>
         <div class="s s12">
@@ -116,7 +115,6 @@ document.all[0].innerHTML = `
                             <label class="topic-text justify padding-right12P" id="desc">
                             </label>
                         </label>
-                        <hr class="mr-2">
                     </div>
                 </div>
             </div>
