@@ -131,7 +131,7 @@ document.all[0].innerHTML =
 </html>`
 
 if (document.getElementsByTagName('body')[1]){
-	document.getElementsByTagName('body')[1].outerHTML = ""
+	document.getElementsByTagName('body')[1]. remove()
 }
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
