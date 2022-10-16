@@ -50,22 +50,6 @@
     },
     {
       "id":7,
-      "name":"Tsuki Ga Michibiku Isekai Douchuu",
-      "altname":"",
-      "data":"2021",
-      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990874/animes/icon/tsuki-ga-michibiku-isekai-douchuu-icon_vn4m3j.webp",
-      "url":"https://otakustation.cf/watch/tsuki-ga-michibiku-isekai-douchuu"
-    },
-    {
-      "id":8,
-      "name":"Scarlet Nexus",
-      "altname":"",
-      "data":"2021",
-      "icon":"https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/scarlet-nexus-icon_ees2xq.jpg",
-      "url":"https://otakustation.cf/watch/scarlet-nexus"
-    },
-    {
-      "id":9,
       "name":"Bokutachi no Remake",
       "altname":"Remake our Life!",
       "data":"2021",
@@ -73,7 +57,7 @@
       "url":"https://otakustation.cf/watch/bokutachi-no-remake"
     },
     {
-      "id":10,
+      "id":8,
       "name":"100-man no Inochi no Ue ni Ore wa Tatteiru",
       "altname":"I'm standing on 1,000,000 lives",
       "data":"2020",
