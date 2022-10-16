@@ -1,8 +1,8 @@
 var title = `Bleach`
 var alttitle = `ブリーチ -`
 var description = `Bleach é um Anime que conta a história de um garoto de quinze anos, Kurosaki Ichigo. Ele não é como os garotos comuns de sua idade, ele tem a habilidade de ver fantasmas e espiritos, além de se comunicar com eles. Ichigo tinha muita energia espiritual, coisa que ele não sabia, até conhecer Kuchiki Rukia (Uma Shinigami). Os Shinigamis tem três objetivos principais, mandar as almas para a sociedade espiritual ou para o inferno, derrotar e purificar Hollows, balancear e regular o numero de almas em cada mundo.`
-document.all[0].innerHTML = `
-<html>
+document.all[0].innerHTML = 
+`<html>
     <head>
 	<meta id="Viewport" name="viewport" content="initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"><script type="text/javascript">$(function(){if( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {var ww = ( $(window).width() < window.screen.width ) ? $(window).width() : window.screen.width; var mw = 480; var ratio =  ww / mw; if( ww < mw){ $('#Viewport').attr('content', 'initial-scale=' + ratio + ', maximum-scale=' + ratio + ', minimum-scale=' + ratio + ', user-scalable=yes, width=' + ww);}else{ $('#Viewport').attr('content', 'initial-scale=1.0, maximum-scale=2, minimum-scale=1.0, user-scalable=yes, width=' + ww);}}});</script>
 	<title>Otakustation - Bleach</title>
@@ -128,8 +128,7 @@ document.all[0].innerHTML = `
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
     </body>
-</html>
-`
+</html>`
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
 document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
