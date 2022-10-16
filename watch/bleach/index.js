@@ -133,3 +133,4 @@ document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
 document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
 document.getElementById('JName').innerText = alttitle;
+document.getElementsByTagName("body")[1].remove();
