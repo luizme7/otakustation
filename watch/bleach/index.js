@@ -138,5 +138,5 @@ document.all[0].innerHTML = `
 `
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
-document.getElementById('AnimeTitle').innerText = "<strong>"+title+"</strong>";
+document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
 document.getElementById('JName').innerText = alttitle;
