@@ -14,7 +14,6 @@ document.all[0].innerHTML = `
 	<meta name="description" content="Otakustation, os melhores animes aqui! Aqui você encontra o melhor do Japão! ©2022 Otakustation, Todos os copyrights reservados.">
 	<meta property="title" content="Otakustation">
     </head>
-    <body onselectstart="return false" ondragstart="return false">
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
         <nav class="navbar">
             <a class="navbar-brand" href="https://otakustation.cf">
@@ -126,11 +125,9 @@ document.all[0].innerHTML = `
         </div>
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
-    </body>
     `
 
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
 document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
 document.getElementById('JName').innerText = alttitle;
-document.getElementsByTagName("body")[1].remove();
