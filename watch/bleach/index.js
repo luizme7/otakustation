@@ -129,6 +129,10 @@ document.all[0].innerHTML =
 	<div class="recomended" id="recomendedAnime"></div>
     </body>
 </html>`
+
+if (document.getElementsByTagName('body')[1]){
+	document.getElementsByTagName('body')[1].outerHTML = ""
+}
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
 document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
