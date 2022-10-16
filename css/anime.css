@@ -204,7 +204,7 @@ body{
 }
 
 .topic{
-  font-size:15px;
+  font-size:calc(.9vw + .9vh);
   font-style:normal;
   text-decoration:none;
   margin-top:-7px;
@@ -268,11 +268,12 @@ body{
 }
 
 .topic-text{
+  font-size:calc(.85vw + .85vh);
   color: #7c7c7c;
 }
 
 .sinopse{
-  font-size:15px;
+  font-size:calc(.9vw + .9vh);
   font-style:normal;
   text-decoration:none;
   margin-top: 2%;
@@ -298,14 +299,12 @@ body{
   display: flex;
   justify-content: left;
   height: calc(21vh + 16vw);
-  max-height: 275px;
   width: 100%;
   position: absolute;
 }
 .anime{
   margin-left: 15px;
   height: calc(20vh + 15vw);
-  max-height: 265px;
   width: calc(10vh + 10vw);
   min-width: calc(10vh + 10vw);
   overflow: hidden;
@@ -339,6 +338,7 @@ body{
   font-family: system-ui;
   text-align: left;
   padding-left: 1vw;
+  font-size:calc(.8vw + .8vh);
 }
 .textr {
   width:100%;
