@@ -1,7 +1,7 @@
 var title = `Bleach`
 var alttitle = `ブリーチ -`
 var description = `Bleach é um Anime que conta a história de um garoto de quinze anos, Kurosaki Ichigo. Ele não é como os garotos comuns de sua idade, ele tem a habilidade de ver fantasmas e espiritos, além de se comunicar com eles. Ichigo tinha muita energia espiritual, coisa que ele não sabia, até conhecer Kuchiki Rukia (Uma Shinigami). Os Shinigamis tem três objetivos principais, mandar as almas para a sociedade espiritual ou para o inferno, derrotar e purificar Hollows, balancear e regular o numero de almas em cada mundo.`
-document.getElementsByTagName("head")[0].outerHTML = `
+document.all[0].innerHTML = `
     <head>
 	<meta id="Viewport" name="viewport" content="initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"><script type="text/javascript">$(function(){if( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {var ww = ( $(window).width() < window.screen.width ) ? $(window).width() : window.screen.width; var mw = 480; var ratio =  ww / mw; if( ww < mw){ $('#Viewport').attr('content', 'initial-scale=' + ratio + ', maximum-scale=' + ratio + ', minimum-scale=' + ratio + ', user-scalable=yes, width=' + ww);}else{ $('#Viewport').attr('content', 'initial-scale=1.0, maximum-scale=2, minimum-scale=1.0, user-scalable=yes, width=' + ww);}}});</script>
 	<title></title>
@@ -14,8 +14,6 @@ document.getElementsByTagName("head")[0].outerHTML = `
 	<meta name="description" content="Otakustation, os melhores animes aqui! Aqui você encontra o melhor do Japão! ©2022 Otakustation, Todos os copyrights reservados.">
 	<meta property="title" content="Otakustation">
     </head>
-    `
-document.getElementsByTagName("body")[0].outerHTML = `
     <body onselectstart="return false" ondragstart="return false">
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
         <nav class="navbar">
