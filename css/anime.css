@@ -299,6 +299,7 @@ body{
   justify-content: left;
   height: calc(21vh + 16vw);
   width: 100%;
+  position: absolute;
 }
 .anime{
   margin-left: 15px;
