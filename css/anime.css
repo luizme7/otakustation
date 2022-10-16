@@ -303,15 +303,15 @@ body{
 .anime{
   margin-left: 15px;
   height: calc(20vh + 15vw);
-  width: calc(8vh + 8vw);
-  min-width: calc(8vh + 8vw);
+  width: calc(10vh + 10vw);
+  min-width: calc(10vh + 10vw);
   overflow: hidden;
   border: none;
   background: 0 0;
 }
 .image{
-  height: calc(25vh + 10vw);
-  margin-left: -25%;
+  height: calc(22vh + 12vw);
+  margin-left: calc(-4vh + 1.5vw);
   width: auto;
   min-width: calc(8vh + 8vw);
   filter: blur(8px);
