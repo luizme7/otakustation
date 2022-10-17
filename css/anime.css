@@ -413,7 +413,7 @@ anime {
     padding-left: calc(2vw + 2vh);
     top: 0;
     z-index: 1;
-    background: black;
+    background: #212529;
 }
 
 .scrollerb{
