@@ -319,6 +319,42 @@ body{
   width: 99%;
   position: absolute;
 }
+
+.hyped{
+  text-align: -webkit-center;
+  float: left;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: left;
+  height: calc(21vh + 16vw);
+  width: 99%;
+  position: absolute;
+}
+
+.new{
+  text-align: -webkit-center;
+  float: left;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: left;
+  height: calc(21vh + 16vw);
+  width: 99%;
+  position: absolute;
+  margin-top: calc(23vh + 18vw);
+}
+
+.old{
+  text-align: -webkit-center;
+  float: left;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: left;
+  height: calc(21vh + 16vw);
+  width: 99%;
+  position: absolute;
+  margin-top: calc(46vh + 36vw);
+}
+
 .anime{
   margin-left: 15px;
   height: calc(20vh + 15vw);
