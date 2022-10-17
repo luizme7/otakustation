@@ -1,5 +1,5 @@
 var Selected = document.getElementById("b1").getElementsByClassName("imageb")[0]
-var Mobile == false
+var Mobile = false
   var selected = "b1"
 
   function banner(n, m) {
