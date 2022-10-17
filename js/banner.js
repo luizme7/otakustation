@@ -134,7 +134,6 @@ var Selected = document.getElementById("b1").getElementsByClassName("imageb")[0]
     const x = e.pageX - slider.offsetLeft;
     const walk = (x - startX) * 1.5; //scroll-fast
     slider.scrollLeft = scrollLeft - walk;
-    slid();
   });
 
   window.mobileAndTabletCheck = function() {
