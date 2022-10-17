@@ -7,7 +7,7 @@ function includeHTMLN() {
       if (this.readyState == 4) {
         if (this.status == 200) {
           var response = this.responseText;
-          recent = JSON.parse(response).animes;
+          recentN = JSON.parse(response).animes;
           loadN();
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
