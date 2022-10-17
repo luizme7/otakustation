@@ -1,6 +1,6 @@
-var recent = includeHTML()
+var recentN = includeHTMLN()
 
-function includeHTML() {
+function includeHTMLN() {
  var file = "https://www.otakustation.cf/json/new.json";
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
@@ -8,7 +8,7 @@ function includeHTML() {
         if (this.status == 200) {
           var response = this.responseText;
           recent = JSON.parse(response).animes;
-          load();
+          loadN();
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
       }
@@ -18,17 +18,17 @@ function includeHTML() {
     return;
 }
 
-var loaded = 1
-var inner = ""
-function load() {
-  var r = Object.keys(recent).length-loaded;
-  if(loaded<9){
-    var anime = recent[r]
-    inner=inner+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="textr"><strong>${anime.data}</strong></div></a></div></a></button>`;
-    loaded=loaded+1;
-    load();
+var loadedN = 1
+var innerN = ""
+function loadN() {
+  var r = Object.keys(recentN).length-loadedN;
+  if(loadedN<9){
+    var anime = recentN[r]
+    innerN=innerN+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="textr"><strong>${anime.data}</strong></div></a></div></a></button>`;
+    loadedN=loadedN+1;
+    loadN();
   }else{
-    rec();
+    recN();
   }
 }
 
@@ -41,7 +41,7 @@ function animename(name)
   return checked
 }
 
-function rec() {
+function recN() {
   var checkExist = setInterval(function() {
      if (document.getElementById("newAnime")) {
         document.getElementById("newAnime").innerHTML= inner;
