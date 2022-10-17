@@ -44,36 +44,35 @@ function animename(name)
 function rec() {
   var checkExist = setInterval(function() {
      if (document.getElementById("hypedAnime")) {
-        document.getElementById("hypedAnime").innerHTML= inner;
+        document.getElementById("hypedAnime").innerHTML= inner;    
+        const slider1 = document.getElementById("hypedAnime");
+
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        slider1.addEventListener('mousedown', (e) => {
+          isDown = true;
+          slider1.classList.add('active');
+          startX = e.pageX - slider1.offsetLeft;
+          scrollLeft = slider1.scrollLeft;
+        });
+        slider1.addEventListener('mouseleave', () => {
+          isDown = false;
+          slider1.classList.remove('active');
+        });
+        slider1.addEventListener('mouseup', () => {
+          isDown = false;
+          slider1.classList.remove('active');
+        });
+        slider1.addEventListener('mousemove', (e) => {
+          if(!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - slider1.offsetLeft;
+          const walk = (x - startX) * 1.5; //scroll-fast
+          slider1.scrollLeft = scrollLeft - walk;
+        });
         clearInterval(checkExist);
      }
   }, 100);
 }
-
-const slider1 = document.getElementById("hypedAnime");
-
-let isDown = false;
-let startX;
-let scrollLeft;
-
-slider1.addEventListener('mousedown', (e) => {
-  isDown = true;
-  slider.classList.add('active');
-  startX = e.pageX - slider.offsetLeft;
-  scrollLeft = slider.scrollLeft;
-});
-slider1.addEventListener('mouseleave', () => {
-  isDown = false;
-  slider.classList.remove('active');
-});
-slider1.addEventListener('mouseup', () => {
-  isDown = false;
-  slider.classList.remove('active');
-});
-slider1.addEventListener('mousemove', (e) => {
-  if(!isDown) return;
-  e.preventDefault();
-  const x = e.pageX - slider.offsetLeft;
-  const walk = (x - startX) * 1.5; //scroll-fast
-  slider.scrollLeft = scrollLeft - walk;
-});
