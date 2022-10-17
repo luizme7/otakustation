@@ -5,13 +5,14 @@
     <script>
       var href = location.host.split(".");
       var pathname = location.pathname;
-      if(href[0]=="www"&&href[1]=="otakustation"&&href[2]=="cf"){
+      if(href[0]=="ver"&&href[1]=="otakustation"&&href[2]=="cf"){
+      } else {
         loadcontent(1);
       }
       function loadcontent(type){
         var content = document.getElementById("content");
         if(type==1){
-          document.location.href="https://view."+href[1]+"."+href[2]+pathname;
+          document.location.href="https://ver.otakustation.cf"+pathname;
           content.innerHTML = ""
         }
       }
