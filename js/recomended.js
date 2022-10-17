@@ -42,5 +42,10 @@ function animename(name)
 }
 
 function rec() {
-  document.getElementById("recomendedAnime").innerHTML= inner;
+  var checkExist = setInterval(function() {
+     if (document.getElementById("recomendedAnime")) {
+        document.getElementById("recomendedAnime").innerHTML= inner;
+        clearInterval(checkExist);
+     }
+  }, 100);
 }
