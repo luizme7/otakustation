@@ -1,15 +1,15 @@
 {
   "animes":[
     {
-      "name":"Boku no Hero Academia",
-      "data":"2022",
-      "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnXVXvW_uL5bwz7dxfyTD2k2_YdDJUK1_gJV6i9IUcwJkGG0sIIfcYlHTrU4co0u8aeU&usqp=CAU",
+      "name":"Os Cavaleiros do Zodíaco",
+      "data":"1986",
+      "icon":"https://i.pinimg.com/736x/b6/c4/52/b6c45229dce0eee11fb662a504ffe28f.jpg",
       "url":""
     },
     {
-      "name":"Mairimashita! Iruma-kun",
-      "data":"2022",
-      "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUqwLmkoR9-G4HRRKe_aVGqQA7bEYhw-EkD1I6eMsNTB5XyHKnBvqcDO3MTglVPVDZpoo&usqp=CAU",
+      "name":"Yu Yu Hakusho",
+      "data":"1992",
+      "icon":"https://m.media-amazon.com/images/I/718r-zXwYlL._AC_SL1500_.jpg",
       "url":""
     },
     {
