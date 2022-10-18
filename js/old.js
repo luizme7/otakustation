@@ -44,7 +44,7 @@ function animename(name)
 function recO() {
   var checkExist = setInterval(function() {
      if (document.getElementById("oldAnime")) {
-        document.getElementById("oldAnime").innerHTML= inner;
+        document.getElementById("oldAnime").innerHTML= innerO;
         const slider1 = document.getElementById("oldAnime");
 
         let isDown = false;
