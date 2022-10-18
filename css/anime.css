@@ -330,6 +330,7 @@ body{
   height: calc(21vh + 16vw);
   width: 99%;
   position: absolute;
+  margin-top: calc(1vh + 1vw);
 }
 
 .new{
