@@ -44,7 +44,7 @@ function animename(name)
 function recN() {
   var checkExist = setInterval(function() {
      if (document.getElementById("newAnime")) {
-        document.getElementById("newAnime").innerHTML= inner;
+        document.getElementById("newAnime").innerHTML= innerN;
         const slider1 = document.getElementById("newAnime");
 
         let isDown = false;
