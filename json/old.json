@@ -31,22 +31,22 @@
       "url":""
     },
     {
-      "name":"Blue Lock",
-      "data":"2022",
-      "icon":"https://pbs.twimg.com/media/FSn0GtSXwAA0Uy8.jpg:large",
-      "url":""
-    },
-    {
-      "name":"Mob Psycho",
-      "data":"2022",
-      "icon":"https://jovemnerd.com.br/wp-content/uploads/2021/10/Mob-Psycho-100-poster-760x1074.jpg",
-      "url":""
-    },
-    {
       "name":"Bleach",
-      "data":"2022",
-      "icon":"https://sportshub.cbsistatic.com/i/2021/12/18/4a3fdbcc-7ea5-4ca8-b2ac-946e1e893dba/bleach-anime.png?auto=webp&width=822&height=1152&crop=0.714:1,smart",
+      "data":"2004",
+      "icon":"https://i.pinimg.com/736x/70/63/f2/7063f2d102de55037d34733085bb8ebc.jpg",
       "url":"https://ver.otakustation.cf/watch/bleach"
+    },
+    {
+      "name":"Neon Genesis Evangelion",
+      "data":"1995",
+      "icon":"http://vortexcultural.com.br/images/2016/07/neon-genesis-evangelion.jpg",
+      "url":""
+    },
+    {
+      "name":"Cowboy Bebop",
+      "data":"1998",
+      "icon":"https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-548837932-large.jpg",
+      "url":""
     }
   ]
 }
