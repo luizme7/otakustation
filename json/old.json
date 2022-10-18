@@ -19,27 +19,15 @@
       "url":""
     },
     {
-      "name":"Chainsaw Man",
-      "data":"2022",
-      "icon":"https://pop.proddigital.com.br/wp-content/uploads/sites/8/2022/07/chainsaw-man-poster-683x1024.png",
-      "url":""
-    },
-    {
-      "name":"Spy x Family",
-      "data":"2022",
-      "icon":"https://johto.legiaodosherois.com.br/wp-content/uploads/2022/08/legiao_yhxLbFgIOuN8.jpg",
-      "url":""
-    },
-    {
-      "name":"Bleach",
-      "data":"2004",
-      "icon":"https://i.pinimg.com/736x/70/63/f2/7063f2d102de55037d34733085bb8ebc.jpg",
-      "url":"https://ver.otakustation.cf/watch/bleach"
-    },
-    {
       "name":"Neon Genesis Evangelion",
       "data":"1995",
       "icon":"http://vortexcultural.com.br/images/2016/07/neon-genesis-evangelion.jpg",
+      "url":""
+    },
+    {
+      "name":"Berserk",
+      "data":"1997",
+      "icon":"https://jutsume.com/images/2021/05/25/berserk-guts-and-griffith.jpg",
       "url":""
     },
     {
@@ -47,6 +35,18 @@
       "data":"1998",
       "icon":"https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-548837932-large.jpg",
       "url":""
+    },
+    {
+      "name":"Naruto",
+      "data":"2002",
+      "icon":"https://i.pinimg.com/736x/b2/da/c0/b2dac098b17d31645158b8323939d9f5.jpg",
+      "url":""
+    },
+    {
+      "name":"Bleach",
+      "data":"2004",
+      "icon":"https://i.pinimg.com/736x/70/63/f2/7063f2d102de55037d34733085bb8ebc.jpg",
+      "url":"https://ver.otakustation.cf/watch/bleach"
     }
   ]
 }
