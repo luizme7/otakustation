@@ -122,7 +122,7 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
-	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);">Mais conteúdo para você:</label>
+	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);position: relative;top: 5vh;">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
     </body>
     `

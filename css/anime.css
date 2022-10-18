@@ -136,6 +136,7 @@ body{
   position:relative;
   background: linear-gradient(to bottom, rgba(33, 37, 41,0),rgba(33, 37, 41,1));
   padding-top: calc(12vh - 10vw);
+  top: 5vh;
 }
 
 .logo{
@@ -318,7 +319,7 @@ body{
   height: calc(21vh + 16vw);
   width: 99%;
   position: absolute;
-  margin-top: calc(1vh + 1vw);
+  margin-top: calc(6vh + 1vw);
 }
 
 .hyped{

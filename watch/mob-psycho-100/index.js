@@ -1,7 +1,7 @@
 var title = `Mob Psycho 100`
 var alttitle = `モブサイコ100`
 var description = `Kageyama Shigeo, conhecido como Mob, é um aluno da 8ª série com poderes psíquicos. Ele podia dobrar colheres e levitar objetos com sua mente desde pequeno, mas lentamente passou a se abster de usar suas habilidades em público devido à atenção negativa que recebia. Agora, a única coisa que ele quer é ser amigo de uma garota de sua classe, Tsubomi. Com seu mentor psíquico, que não tem poderes, ele continua sua vida cotidiana, tentando realizar seu propósito de vida.`
-var banner = "https://sm.ign.com/ign_br/screenshot/default/mob-psycho-100-3-season_jebe.jpg"
+var banner = "https://www.gamelivestory.com/images/article/mob-psycho-100-iii-release-date-revealed-main.webp"
 var temp = "3 Temporadas"
 var release = "2022"
 var time = "~24 Min"
