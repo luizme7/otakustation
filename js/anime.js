@@ -31,7 +31,7 @@ document.all[0].innerHTML = `
         <div class="animeinf">
             <div class="wflex">
                 <div class="Banner1">
-                    <img class="imgbanner" src="https://sportshub.cbsistatic.com/i/2022/07/03/d4cf2f69-7e20-49e4-bcb6-5a6c858a332b/bleach-thousand-year-blood-war-anime-poster.jpg">
+                    <img class="imgbanner" src="">
                 </div>
                 <div class="NameInfo1">
                     <label class="text AnimeTitle" id="AnimeTitle">
@@ -48,13 +48,13 @@ document.all[0].innerHTML = `
                 <div></div>
                 <div class="unset">
                     <label class="text temp">
-                        <strong>17 Temporadas</strong>
+                        <strong></strong>
                     </label>
-                    <label class="grey detail">
-                        <strong>2004</strong>
+                    <label class="grey detail" id="release">
+                        <strong></strong>
                     </label>
-                    <label class="grey detail">
-                        <strong>~24 MIN</strong>
+                    <label class="grey detail" id="time">
+                        <strong></strong>
                     </label></div>
                 </div>
             </div>
@@ -64,8 +64,11 @@ document.all[0].innerHTML = `
                         <div class="wflex L1">
                             <label class="text topic absolute margin-left1vw">
                                 <strong>Estúdio:</strong>
-                                <label class="topic-text">
-                                    Studio Pierrot
+                                <label class="topic-text" id="studio1">
+                                    
+                                </label>
+                                <label class="topic-text" id="studio2">
+                                    
                                 </label>
                             </label>
                             <label class="text topic absolute margin-left35P">
@@ -79,34 +82,34 @@ document.all[0].innerHTML = `
                             </label>
                             <label class="text topic margin-left70P">
                                 <strong>Episódios:</strong>
-                                <label class="topic-text">
-                                    367 Episódios
+                                <label class="topic-text" id="episode">
+                                    
                                 </label>
-                                <label class="topic-text">
-                                    ~23 Episódios por Temporada
+                                <label class="topic-text" id="episodem">
+                                    
                                 </label>
                             </label>
                         </div>
                         <div class="wflex L2">
                             <label class="text topic absolute margin-left1vw">
                                 <strong>Status do Anime:</strong>
-                                <label class="topic-text">
-                                    Em exibição
+                                <label class="topic-text" id="animestatus">
+                                    
                                 </label>
                             </label>
                             <label class="text topic absolute margin-left35P">
                                 <strong>Dia de Exibição:</strong>
-                                <label class="topic-text">
-                                    Domingo
+                                <label class="topic-text" id="day">
+                                    
                                 </label>
                             </label>
                             <label class="text topic margin-left70P">
                                 <strong>Ano:</strong>
-                                <label class="topic-text">
-                                    2004-2011
+                                <label class="topic-text" id="daterelease1">
+                                    
                                 </label>
-                                <label class="topic-text">
-                                    9 de outubro de 2022
+                                <label class="topic-text" id="daterelease2">
+                                    
                                 </label>
                             </label>
                         </div>
@@ -128,3 +131,15 @@ document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
 document.getElementById('desc').innerHTML = description;
 document.getElementById('AnimeTitle').innerHTML = "<strong>"+title+"</strong>";
 document.getElementById('JName').innerText = alttitle;
+document.getElementsByClassName('imgbanner')[0].src = banner;
+document.getElementsByClassName('text temp')[0].innerHTML = "<strong>"+temp+"</strong>";
+document.getElementById('release')[0].innerHTML = "<strong>"+release+"</strong>";
+document.getElementById('time')[0].innerHTML = "<strong>"+time+"</strong>";
+document.getElementById('episode')[0].innerHTML = episode;
+document.getElementById('episodem')[0].innerHTML = episodem;
+document.getElementById('animestatus')[0].innerHTML = animestatus;
+document.getElementById('day')[0].innerHTML = day;
+document.getElementById('daterelease1')[0].innerHTML = daterelease1;
+document.getElementById('daterelease2')[0].innerHTML = daterelease2;
+document.getElementById('studio1')[0].innerHTML = studio1;
+document.getElementById('studio2')[0].innerHTML = studio2;
