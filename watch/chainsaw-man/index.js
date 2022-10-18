@@ -1,0 +1,16 @@
+var title = `Chainsaw Man`
+var alttitle = `チ ェ ン ソ ー マ ン`
+var description = `Denji tem um sonho simples - viver uma vida feliz e pacífica, passando um tempo com uma garota de quem gosta. Isso está muito longe da realidade, no entanto, já que Denji é forçado pela yakuza a matar demônios para pagar suas dívidas esmagadoras. Usando seu demônio de estimação Pochita como arma, ele está pronto para fazer qualquer coisa por um pouco de dinheiro.`
+var banner = "https://www.sird.eu/wp-content/uploads/2022/09/Chainsaw-Man-vient-de-refuter-la-plus-grande-critique-des.jpg"
+var temp = "1 Temporada"
+var release = "2022"
+var time = "~24 Min"
+var episode = "2 Episódios"
+var episodem = "~2 Episódios por Temporada"
+var animestatus = "Em exibição"
+var day = "Terça-feira"
+var daterelease1 = "11 de outubro de 2022"
+var daterelease2 = ""
+var studio1 = "MAPPA"
+var studio2 = ""
+var age = "18"
