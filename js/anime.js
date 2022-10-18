@@ -25,7 +25,7 @@ document.all[0].innerHTML = `
                 </a>
             </div>
         </nav>
-        <div class="s s12">
+        <div class="s s12" id="sage">
             <button class="infob b12" id="infob b12">12</button>
         </div>
         <div class="animeinf">
@@ -143,3 +143,7 @@ document.getElementById('daterelease1').innerHTML = daterelease1;
 document.getElementById('daterelease2').innerHTML = daterelease2;
 document.getElementById('studio1').innerHTML = studio1;
 document.getElementById('studio2').innerHTML = studio2;
+document.getElementById('sage').className = "s s"+age;
+document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
+document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
+document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
