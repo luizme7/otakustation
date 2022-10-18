@@ -1,12 +1,6 @@
 {
   "animes":[
     {
-      "name":"One Piece",
-      "data":"2022",
-      "icon":"https://cdn.europosters.eu/image/1300/posters/one-piece-big-mom-saga-i94377.jpg",
-      "url":""
-    },
-    {
       "name":"Boku no Hero Academia",
       "data":"2022",
       "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnXVXvW_uL5bwz7dxfyTD2k2_YdDJUK1_gJV6i9IUcwJkGG0sIIfcYlHTrU4co0u8aeU&usqp=CAU",
@@ -34,6 +28,12 @@
       "name":"Cowboy Bebop",
       "data":"1998",
       "icon":"https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-548837932-large.jpg",
+      "url":""
+    },
+    {
+      "name":"One Piece",
+      "data":"1999",
+      "icon":"https://i.pinimg.com/736x/76/85/0f/76850f47a382247bc0d8381f1b3128da.jpg",
       "url":""
     },
     {
