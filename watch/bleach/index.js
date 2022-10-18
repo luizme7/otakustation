@@ -4,6 +4,7 @@ var description = `Bleach é um Anime que conta a história de um garoto de quin
 var banner = "https://sportshub.cbsistatic.com/i/2022/07/03/d4cf2f69-7e20-49e4-bcb6-5a6c858a332b/bleach-thousand-year-blood-war-anime-poster.jpg"
 var temp = "17 Temporadas"
 var time = "~24 Min"
+var release = "2004"
 var episode = "367 Episódios"
 var episodem = "~23 Episódios por Temporada"
 var animestatus = "Em exibição"
