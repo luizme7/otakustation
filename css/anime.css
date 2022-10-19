@@ -379,7 +379,7 @@ body{
   -webkit-mask-image: linear-gradient(to top, rgba(33, 37, 41,0),rgba(33, 37, 41,1));
   filter: blur(1.5px);
 }
-.image:hover{
+.anime:hover + .image{
   filter: blur(0px);
 }
 .areaa{
