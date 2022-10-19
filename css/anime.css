@@ -470,3 +470,11 @@ anime {
     margin-left: -50%;
     filter: invert(1);
 }
+
+.imgcontainer{
+    overflow: hidden;
+    min-height: 75px;
+    min-width: 150px;
+    width: 100vw;
+    height: 50vw;
+}
