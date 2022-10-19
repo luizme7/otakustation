@@ -24,7 +24,7 @@ function loadN() {
   var r = Object.keys(recentN).length-loadedN;
   if(loadedN<9){
     var anime = recentN[r]
-    innerN=innerN+`<button class="anime" href=${anime.url}><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="textr"><strong>${anime.data}</strong></div></a></div></a></button>`;
+    innerN=innerN+`<button class="anime" href=${anime.url} onmouseover="this.getElementsByTagName('img')[0].style='filter: none'" onmouseleave="this.getElementsByTagName('img')[0].style=''"><a href=${anime.url}><img class="image" src=${anime.icon} align="left"><div class="areaa"><a class="textarea" style="color:white" href=${anime.url}><strong>${animename(anime.name)}</strong><div class="textr"><strong>${anime.data}</strong></div></a></div></a></button>`;
     loadedN=loadedN+1;
     loadN();
   }else{
