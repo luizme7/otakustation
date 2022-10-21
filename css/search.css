@@ -1,130 +1,3 @@
-.dropareaf{
-  display: flex;
-  background: #212529;
-  z-index: 1;
-  width: 40%;
-  height: 34px;
-  top: 75px;
-  right: 0;
-}
-
-.genderarea{
-  display: flex;
-  background: #212529;
-  z-index:1;
-  width:40%;
-  height:34px;
-  position:fixed;
-  top: 75px;
-  right: 0;
-}
-
-.droparea{
-  transform: rotate(0deg);
-  transition: all 0.1s ease-in-out 0s;
-}
-
-.droplist{
-  background: #212529;
-  width: 100%;
-  height: 200px;
-  margin-top: 34px;
-  position: absolute;
-  z-index: -10;
-  top: -235px;
-  transition: all 0.01s ease-in-out 0s;
-}
-
-.dropbutton{
-  height: 100%;
-  width: auto;
-  background: none;
-}
-
-.gendertext{
-  width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  margin-top: -2px;
-  background: none;
-  color: white;
-}
-
-
-.navbar-brand{
-  z-index:1;
-  padding-left: 16px;
-}
-
-.imagelogo{
-  height:65px;
-  width:65px;
-  padding-top: 2%;
-  top:0;
-  left:0;
-  z-index:1;
-}
-
-.navbar{
-  height: 75px;
-  width: 100%;
-  display: flex;
-  background-color: #212529;
-  position: fixed;
-  z-index: 2;
-  left: 0;
-  top: 0;
-}
-
-.homep{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 96px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.animesp{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 146px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.discordp{
-  color: rgb(179, 173, 173);
-  text-decoration: none;
-  margin-left: 206px;
-  padding-top: 30px;
-  position: absolute;
-  width: 10px;
-  display: block;
-}
-
-.searchp{
-  right:15px;
-  padding-top: 30px;
-  position: absolute;
-  margin: 0 auto;
-  display: block;
-}
-
-.details{
-  width:100%;
-  height:100%;
-  position:absolute;
-  left: 0;
-}
-
-.divider{
-  bottom:0
-}
-
 ::-webkit-scrollbar {
   width:10px;
   height: 10px;
@@ -188,6 +61,14 @@ input{
     border: solid 1px #ccc;
     border-radius: 4px;
     padding: 10px;
+    border: none;
+    outline: none;
+    flex: 1;
+    padding-left: calc(2.5vh + 2.5vw);
+    background: black;
+    font-family: system-ui;
+    color: white;
+    font-size: calc(1.2vh + 1.2vw);
 }
 
 .label>div{
@@ -198,24 +79,22 @@ input{
 }
 
 .search{
-  float:center;
   width:100%;
-  display:flex;
   justify-content:center;
 }
 
 .tsearch{
-  margin-top:105px;
+  margin-top:calc(3.5vh + 3.5vw);
   text-align: center;
 }
 
 .searcharea{
-  width:60%;
-  height:34px;
-  position:fixed;
+  width:90%;
+  height:calc(3.5vh + 3.5vw);
+  position:relative;
   z-index: 2;
-  top: 75px;
-  left: 0;
+  margin: 0 auto;
+  display: flex;
 }
 
 .anime{

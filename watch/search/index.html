@@ -16,8 +16,7 @@
 </head>
 
 <body onselectstart="return false" ondragstart="return false" style="background-color:#212529;font-family: cursive;">
-  <script src="https://www.otakustation.cf/test.js/"></script>
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
 <nav class="navbar" style="position: fixed;">
   <a class="navbar-brand" href="https://otakustation.cf">
     <img class="imagelogo" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Foslogo.png?v=1627848219800">
@@ -39,80 +38,8 @@
     <div id='Animes' class="search">
 
         <div class="searcharea" style='display: flex;'>
+          <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height: auto;width: calc(1.25vh + 1.25vw);position: absolute;left: calc(.6vh + .6vw);top: calc(.85vh + .85vw);" class="searchButton">
             <input style='border: none;outline: none;flex:1' placeholder="Busque por títulos" autofocus id='inputPesquisa' />
-        </div>
-        
-        <div class="genderarea">
-          <div class="droparea" id="droparea">
-          <button class="dropbutton" onclick="drop()">
-            <script>
-              var dropped1=false;
-              function dropf()
-              {
-                if(dropped1){
-                  dropped1=false;
-                  var dropareaf=document.getElementById("dropbuttonf");
-                  var droplistf=document.getElementById("droplistf");
-                  dropareaf.style.transform = "rotate(0deg)"
-                  droplistf.style.display = "none";
-                }else{
-                  dropped1=true;
-                  var dropareaf=document.getElementById("dropbuttonf");
-                  var droplistf=document.getElementById("droplistf");
-                  dropareaf.style.transform = "rotate(180deg)"
-                  droplistf.style.display = "";
-                }
-              }
-              var dropped=false;
-              function drop()
-              {
-                if(dropped){
-                  dropped=false;
-                  var droparea=document.getElementById("droparea");
-                  var droplist=document.getElementById("droplist");
-                  droparea.style.transform = "rotate(0deg)"
-                  droplist.style.top = "-235px";
-                }else{
-                  dropped=true;
-                  var droparea=document.getElementById("droparea");
-                  var droplist=document.getElementById("droplist");
-                  droparea.style.transform = "rotate(180deg)"
-                  droplist.style.top = "0px";
-                }
-              }
-            </script>
-            <i class="fas fa-caret-down" style="color: white;font-size: 30px;margin-top: -10px;"></i>
-          </button>
-          </div>
-          <button class="gendertext" onclick="drop()">
-            <strong>Filtro</strong>
-          </button>
-          
-          <div id="droplist" class="droplist" style="top:-235px;overflow-x: auto;">
-
-            <div class="dropareaf" id="dropareaf">
-              <button class="dropbutton" id="dropbuttonf" onclick="dropf()">
-              <i class="fas fa-caret-down" style="color: white;font-size: 30px;margin-top: -10px;"></i>
-              </button>
-
-              <button class="gendertext" onclick="dropf()">
-              <strong>Ano</strong>
-              </button>
-              <div id="droplistf" class="droplist" style="top: 0px;display: none;">
-                <div style="display: inline-flex;padding-top: 10px;">
-                <label style="position: absolute;color: white;padding-left: 15px;padding-top: 10px;">
-                  De:
-                </label>
-                <input maxlength="4" style="border: none;outline: none;flex:1;margin-left: 50px;width: 65px;" placeholder="0000" autofocus=""></div>
-                <div style="display: inline-flex;padding-top: 10px;">
-                <label style="position: absolute;color: white;padding-left: 10px;padding-top: 10px;">
-                    Até:
-                </label>
-                <input maxlength="4" style="border: none;outline: none;flex:1;margin-left: 50px;width: 65px;" placeholder="0000" autofocus=""></div>
-              </div>
-            </div>
-
-          </div>
         </div>
 
         <table class="tsearch">

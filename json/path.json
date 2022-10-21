@@ -1,7 +1,18 @@
 {
     "animes":[
-        {
-            "url":""
+        {"url":"bleach"
+        },
+        {"url":"chainsaw-man"
+        },
+        {"url":"mob-psycho-100"
+        },
+        {"url":"naruto"
+        },
+        {"url":"naruto-shippuden"
+        },
+        {"url":"one-piece"
+        },
+        {"url":"spy-x-family"
         }
     ]
 }
