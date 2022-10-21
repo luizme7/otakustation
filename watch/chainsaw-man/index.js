@@ -14,3 +14,4 @@ var daterelease2 = ""
 var studio1 = "MAPPA"
 var studio2 = ""
 var age = "18"
+var nodubled = true
