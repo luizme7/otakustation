@@ -150,8 +150,8 @@ document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
-if (nodubled == true) {
-    document.getElementById('dubled').innerHTML = "";
-} else {
+if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "Dublado";
+} else {
+    document.getElementById('dubled').innerHTML = "";
 }
