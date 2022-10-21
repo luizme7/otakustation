@@ -79,8 +79,8 @@ document.all[0].innerHTML = `
                                 <label class="topic-text">
                                     Legendado
                                 </label>
-                                <label class="topic-text">
-                                    Dublado
+                                <label class="topic-text" id="dubled">
+                                    
                                 </label>
                             </label>
                             <label class="text topic margin-left70P">
@@ -150,3 +150,8 @@ document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
+if (!nodubled) {
+    document.getElementById('dubled').innerHTML = "Dublado";
+} else {
+    document.getElementById('dubled').innerHTML = "";
+}
