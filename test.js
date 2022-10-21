@@ -1,4 +1,4 @@
-const folderToReadPath = process.argv.slice(2)[0]; 
+const folderToReadPath = "./"; 
 const fs = require('fs'); 
  
 fs.readdirSync(folderToRead).forEach(file => { 
