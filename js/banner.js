@@ -28,7 +28,7 @@ var Mobile = false
   const slider = document.getElementsByClassName('mounth')[0];
 
   function slid() {
-    if (Mobile==false || Mobile==true) {
+    if (Mobile==false) {
       slider.style = "overflow-x: hidden;"
       var banner1 = document.getElementById("banner b1").getBoundingClientRect();
       var banner2 = document.getElementById("banner b2").getBoundingClientRect();
@@ -69,6 +69,43 @@ var Mobile = false
       }
     } else{
       slider.style = "overflow-x: auto;"
+      var banner1 = document.getElementById("banner b1").getBoundingClientRect();
+      var banner2 = document.getElementById("banner b2").getBoundingClientRect();
+      var banner3 = document.getElementById("banner b3").getBoundingClientRect();
+      var banner4 = document.getElementById("banner b4").getBoundingClientRect();
+      var b = slider.getBoundingClientRect();
+      if (b.x >= banner1.x - banner1.width/1.01 & b.x < banner1.x + banner1.width & selected != "b1"){
+          b = 0
+          Selected.src = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"
+          document.getElementById("b1").getElementsByClassName("imageb")[0].src = "https://www.pngall.com/wp-content/uploads/13/Circle.png"
+          Selected = document.getElementById("b1").getElementsByClassName("imageb")[0]
+          selected = "b1"
+          slider.scrollTo(b, 0)
+      }
+      if (b.x >= banner2.x - banner2.width/1.01 & b.x < banner2.x + banner2.width & selected != "b2"){
+          b = banner2.width
+          Selected.src = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"
+          document.getElementById("b2").getElementsByClassName("imageb")[0].src = "https://www.pngall.com/wp-content/uploads/13/Circle.png"
+          Selected = document.getElementById("b2").getElementsByClassName("imageb")[0]
+          selected = "b2"
+          slider.scrollTo(b, 0)
+      }
+      if (b.x >= banner3.x - banner3.width/1.01 & b.x < banner3.x + banner3.width & selected != "b3"){
+          b = banner3.width*2
+          Selected.src = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"
+          document.getElementById("b3").getElementsByClassName("imageb")[0].src = "https://www.pngall.com/wp-content/uploads/13/Circle.png"
+          Selected = document.getElementById("b3").getElementsByClassName("imageb")[0]
+          selected = "b3"
+          slider.scrollTo(b, 0)
+      }
+      if (b.x >= banner4.x - banner4.width/1.01 & b.x < banner4.x + banner4.width & selected != "b4"){
+          b = banner4.width*3
+          Selected.src = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"
+          document.getElementById("b4").getElementsByClassName("imageb")[0].src = "https://www.pngall.com/wp-content/uploads/13/Circle.png"
+          Selected = document.getElementById("b4").getElementsByClassName("imageb")[0]
+          selected = "b4"
+          slider.scrollTo(b, 0)
+      }
     }
   }
 
