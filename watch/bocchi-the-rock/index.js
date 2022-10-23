@@ -1,0 +1,16 @@
+var title = `BOCCHI THE ROCK!`
+var alttitle = `ぼっち・ざ・ろっく！`
+var description = `Hitori Gotou é uma colegial que está começando a aprender a tocar guitarra porque sonha em estar em uma banda, mas é tão tímida que não fez um único amigo. No entanto, seu sonho pode se tornar realidade depois que ela conhecer Nijika Ijichi, uma garota que toca bateria e está procurando um novo guitarrista para sua banda.`
+var banner = "https://ninoasia.com/wp-content/uploads/2022/09/Bocchi-the-Rock-anime-visual-min.webp"
+var temp = "1 Temporada"
+var time = "~24 Min"
+var release = "2022"
+var episode = "3 Episódios"
+var episodem = "~3 Episódios por Temporada"
+var animestatus = "Em exibição"
+var day = "Domingo"
+var daterelease1 = "9 de outubro de 2022"
+var daterelease2 = ""
+var studio1 = "CloverWorks"
+var studio2 = ""
+var age = "12"
