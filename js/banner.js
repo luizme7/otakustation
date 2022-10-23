@@ -137,8 +137,17 @@ var Mobile = false
     slider.scrollLeft = scrollLeft - walk;
   });
 
+  var touching = false;
   var scrollTimer = -1;
 
+  window.ontouchstart = function() { 
+    touching = true;
+  }
+  
+  window.ontouchend = function() { 
+    touching = false;
+  }
+  
   slider.onscroll = function (e) {
     if (scrollTimer != -1) {
       clearTimeout(scrollTimer);
@@ -147,7 +156,7 @@ var Mobile = false
   }
 
   function scrollFinished() {
-    if (Mobile == true) {
+    if (Mobile == true & touching == false) {
       slid()
     }
   }
