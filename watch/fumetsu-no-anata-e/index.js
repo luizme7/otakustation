@@ -1,0 +1,16 @@
+var title = `FUMETSU NO ANATA E`
+var alttitle = `不滅のあなたへ`
+var description = `Ele, um misterioso ser imortal, é enviado à Terra sem emoções nem identidade. No entanto, pode assumir a forma de quem está à sua volta e tem um forte impulso. No início, é uma esfera. Então, ele imita a forma de uma rocha. Conforme a temperatura cai e a neve cai sobre o musgo, ela herda o musgo. Quando um lobo ferido e solitário chega mancando e se deita para morrer, Ele assume a forma de um animal. Finalmente, ele ganha consciência e começa a atravessar a tundra vazia até encontrar um menino. O menino mora sozinho em uma cidade fantasma, que os adultos abandonaram há muito tempo em busca do paraíso que dizem existir muito além do mar infinito de tundra branca. No entanto, seus esforços foram em vão e agora o menino está em um estado crítico. Adquirindo a forma de menino, parte em uma jornada sem fim, em busca de novas experiências, lugares e pessoas.`
+var banner = "https://ytlandia.es/wp-content/uploads/2022/09/cats-26.jpg"
+var temp = "2 Temporadas"
+var time = "~24 Min"
+var release = "2021"
+var episode = "21 Episódios"
+var episodem = "~20 Episódios por Temporada"
+var animestatus = "Em exibição"
+var day = "Domingo"
+var daterelease1 = "12 de abril de 2021"
+var daterelease2 = "23 de outubro de 2022"
+var studio1 = "Brains Base"
+var studio2 = "Drive"
+var age = "14"
