@@ -161,8 +161,10 @@ var Mobile = false
       if (!executed) {
         if (Mobile == true) {
           if (touching == false) {
+            executed = false;
             slid()
           } else {
+            executed = false;
             scrollFinished()
           }
         }
