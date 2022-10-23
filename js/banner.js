@@ -156,16 +156,11 @@ var Mobile = false
   }
 
   function scrollFinished() {
-    var executed = false;
-    return function() {
-      if (!executed) {
-        if (Mobile == true) {
-          if (touching == false) {
-            slid()
-          } else {
-            scrollFinished()
-          }
-        }
+    if (Mobile == true) {
+      if (touching == false) {
+        slid()
+      } else {
+        scrollFinished()
       }
     }
   }
