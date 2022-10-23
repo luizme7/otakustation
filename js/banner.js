@@ -28,7 +28,7 @@ var Mobile = false
   const slider = document.getElementsByClassName('mounth')[0];
 
   function slid() {
-    if (Mobile==false) {
+    if (Mobile==false || Mobile==true) {
       slider.style = "overflow-x: hidden;"
       var banner1 = document.getElementById("banner b1").getBoundingClientRect();
       var banner2 = document.getElementById("banner b2").getBoundingClientRect();
