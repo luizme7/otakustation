@@ -1,12 +1,6 @@
 {
   "animes":[
     {
-      "name":"One Piece",
-      "data":"2022",
-      "icon":"https://cdn.europosters.eu/image/1300/posters/one-piece-big-mom-saga-i94377.jpg",
-      "url":"https://ver.otakustation.cf/watch/one-piece"
-    },
-    {
       "name":"Boku no Hero Academia",
       "data":"2022",
       "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnXVXvW_uL5bwz7dxfyTD2k2_YdDJUK1_gJV6i9IUcwJkGG0sIIfcYlHTrU4co0u8aeU&usqp=CAU",
@@ -37,16 +31,22 @@
       "url":"https://ver.otakustation.cf/watch/blue-lock"
     },
     {
-      "name":"Mob Psycho",
+      "name":"One Piece",
       "data":"2022",
-      "icon":"https://jovemnerd.com.br/wp-content/uploads/2021/10/Mob-Psycho-100-poster-760x1074.jpg",
-      "url":"https://ver.otakustation.cf/watch/mob-psycho-100"
+      "icon":"https://cdn.europosters.eu/image/1300/posters/one-piece-big-mom-saga-i94377.jpg",
+      "url":"https://ver.otakustation.cf/watch/one-piece"
     },
     {
-      "name":"Bleach",
+      "name":"Fumetsu no Anata e",
       "data":"2022",
-      "icon":"https://sportshub.cbsistatic.com/i/2021/12/18/4a3fdbcc-7ea5-4ca8-b2ac-946e1e893dba/bleach-anime.png?auto=webp&width=822&height=1152&crop=0.714:1,smart",
-      "url":"https://ver.otakustation.cf/watch/bleach"
+      "icon":"https://img1.ak.crunchyroll.com/i/spire3/4552c565f6d0958a04b94a4557ad8d981656580382_main.png",
+      "url":"https://ver.otakustation.cf/watch/fumetsu-no-anata-e"
+    },
+    {
+      "name":"Uzaki-chan wa Asobitai!",
+      "data":"2022",
+      "icon":"https://www.intoxianime.com/wp-content/uploads/2022/06/Sin-titulo-2-min-scaled-1.jpg",
+      "url":"https://ver.otakustation.cf/watch/uzaki-chan-wa-asobitai"
     }
   ]
 }

@@ -137,6 +137,21 @@ var Mobile = false
     slider.scrollLeft = scrollLeft - walk;
   });
 
+  var scrollTimer = -1;
+
+  slider.onscroll = function (e) {
+    if (scrollTimer != -1) {
+      clearTimeout(scrollTimer);
+    }
+    scrollTimer = setTimeout("scrollFinished()", 20);
+  }
+
+  function scrollFinished() {
+    if (Mobile == true) {
+      slid()
+    }
+  }
+
   if (!matchMedia('(pointer:fine)').matches) {
     slider.style = "overflow-x: auto;"
     Mobile = true;
