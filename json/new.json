@@ -1,12 +1,6 @@
 {
   "animes":[
     {
-      "name":"Boku no Hero Academia",
-      "data":"2022",
-      "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnXVXvW_uL5bwz7dxfyTD2k2_YdDJUK1_gJV6i9IUcwJkGG0sIIfcYlHTrU4co0u8aeU&usqp=CAU",
-      "url":"https://ver.otakustation.cf/watch/boku-no-hero-academia"
-    },
-    {
       "name":"Mairimashita! Iruma-kun",
       "data":"2022",
       "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUqwLmkoR9-G4HRRKe_aVGqQA7bEYhw-EkD1I6eMsNTB5XyHKnBvqcDO3MTglVPVDZpoo&usqp=CAU",
@@ -29,6 +23,12 @@
       "data":"2022",
       "icon":"https://pbs.twimg.com/media/FSn0GtSXwAA0Uy8.jpg:large",
       "url":"https://ver.otakustation.cf/watch/blue-lock"
+    },
+    {
+      "name":"Shinobi no Ittoki",
+      "data":"2022",
+      "icon":"https://m.media-amazon.com/images/M/MV5BZjNmM2Q3NjItNmM2OC00ZmFkLTlhMGItZDJhOWQ3ZmY2ZTM5XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "url":"https://ver.otakustation.cf/watch/shinobi-no-ittoki"
     },
     {
       "name":"Bocchi the Rock!",

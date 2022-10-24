@@ -1,0 +1,17 @@
+var title = `SHINOBI NO ITTOKI`
+var alttitle = `忍の一時`
+var description = `Ittoki Sakuraba era um estudante normal até descobrir que é o 19º herdeiro do famoso clã ninja dos Iga, e que sua vida e suas posses estão sendo ameaçadas pelos Koga, um clã ninja rival. Ittoki agora precisa se tornar um ninja forte o bastante para proteger a si mesmo e sua vila. Para isso, ele se matricula na Academia Ninja Kokuten, um colégio especializado em técnicas ninja modernas, incluindo apetrechos e vestes de alta tecnologia. Junto com estudantes de outras vilas, Ittoki confronta os Koga numa tentativa de acabar de vez com a rivalidade.`
+var banner = "https://www.animeunited.com.br/oomtumtu/2022/07/portada_shinobi-no-ittoki-3.jpg"
+var temp = "1 Temporada"
+var time = "~24 Min"
+var release = "2022"
+var episode = "3 Episódios"
+var episodem = "~3 Episódios por Temporada"
+var animestatus = "Em exibição"
+var day = "Terça-feira"
+var daterelease1 = "4 de outubro de 2022"
+var daterelease2 = ""
+var studio1 = "TROYCA"
+var studio2 = ""
+var age = "14"
+var nodubled = true
