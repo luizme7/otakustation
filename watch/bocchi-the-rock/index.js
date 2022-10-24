@@ -14,3 +14,4 @@ var daterelease2 = ""
 var studio1 = "CloverWorks"
 var studio2 = ""
 var age = "12"
+var nodubled = true
