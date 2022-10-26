@@ -502,3 +502,15 @@ anime {
   height: calc(1vh + 1vw);
   width: calc(10vh + 10vw);
 }
+
+#hideAll
+ {
+   position: fixed;
+   left: 0px; 
+   right: 0px; 
+   top: 0px; 
+   bottom: 0px; 
+   background-color: #212529;
+   z-index: 999;
+
+ }
