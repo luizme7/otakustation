@@ -493,3 +493,12 @@ anime {
     width: 100vw;
     height: 50vw;
 }
+
+.effectbutton{
+  bottom: calc(-21vh - 11vw);
+  left: -6px;
+  position: relative;
+  background: linear-gradient(to bottom,rgba(33,37,41,0),rgba(33,37,41,1));
+  height: calc(1vh + 1vw);
+  width: calc(10vh + 10vw);
+}
