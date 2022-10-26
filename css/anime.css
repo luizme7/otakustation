@@ -358,6 +358,18 @@ body{
   margin-top: calc(47vh + 37vw);
 }
 
+.future{
+  text-align: -webkit-center;
+  float: left;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: left;
+  height: calc(21vh + 16vw);
+  width: 99%;
+  position: absolute;
+  margin-top: calc(70vh + 55vw);
+}
+
 .anime{
   margin-left: 15px;
   height: calc(20vh + 15vw);
