@@ -1,40 +1,40 @@
 {
   "animes":[
     {
-      "name":"Saint Seiya",
-      "data":"1986",
-      "icon":"https://images.static-bluray.com/products/20/31336_2_large.jpg",
-      "url":"https://ver.otakustation.cf/watch/saint-seiya"
+      "name":"Otonari no Tenshi-sama",
+      "data":"2023",
+      "icon":"https://img1.ak.crunchyroll.com/i/spire3/228d06c542859efe42553c04ca64663a1641302177_main.jpg",
+      "url":"https://ver.otakustation.cf/watch/otonari-no-tenshi-sama"
     },
     {
-      "name":"Yu Yu Hakusho",
-      "data":"1992",
-      "icon":"https://m.media-amazon.com/images/I/718r-zXwYlL._AC_SL1500_.jpg",
-      "url":"https://ver.otakustation.cf/watch/yu-yu-hakusho"
+      "name":"Kubo-san wa Mob wo Yurusanai",
+      "data":"2023",
+      "icon":"https://pbs.twimg.com/media/FSo0ifqXoAIWugY?format=jpg&name=900x900",
+      "url":"https://ver.otakustation.cf/watch/kubo-san-wa-mob-wo-yurusanai"
     },
     {
-      "name":"Neon Genesis Evangelion",
-      "data":"1995",
-      "icon":"http://vortexcultural.com.br/images/2016/07/neon-genesis-evangelion.jpg",
-      "url":"https://ver.otakustation.cf/watch/neon-genesis-evangelion"
+      "name":"Mato Seihei no Slave",
+      "data":"2023",
+      "icon":"https://www.animesxis.com.br/wp-content/uploads/2021/11/Mato-Seihei-no-Slave-1.jpg",
+      "url":"https://ver.otakustation.cf/watch/mato-seihei-no-slave"
     },
     {
-      "name":"Berserk",
-      "data":"1997",
-      "icon":"https://jutsume.com/images/2021/05/25/berserk-guts-and-griffith.jpg",
-      "url":"https://ver.otakustation.cf/watch/berserk"
+      "name":"Spy Classroom",
+      "data":"2023",
+      "icon":"https://img1.ak.crunchyroll.com/i/spire4/cbce8c68569630aba0aa7542e75f45691665748639_main.jpg",
+      "url":"https://ver.otakustation.cf/watch/spy-classroom"
+    },
+    {
+      "name":"Mashle",
+      "data":"2023",
+      "icon":"https://i.pinimg.com/736x/19/02/10/190210dc8a7c77dc4ff54f644bc9e721.jpg",
+      "url":"https://ver.otakustation.cf/watch/mashle"
     },
     {
       "name":"Ooyukiumi no Kaina",
       "data":"2023",
       "icon":"https://www.intoxianime.com/wp-content/uploads/2022/07/onk_teasevisual.webp",
       "url":"https://ver.otakustation.cf/watch/ooyukiumi-no-kaina"
-    },
-    {
-      "name":"Mashle",
-      "data":"2023",
-      "icon":"https://www.intoxianime.com/wp-content/uploads/2022/07/mashle-scaled-1.jpg",
-      "url":"https://ver.otakustation.cf/watch/mashle"
     },
     {
       "name":"Oshi no Ko",
@@ -45,7 +45,7 @@
     {
       "name":"Solo Leveling",
       "data":"2023",
-      "icon":"https://i0.wp.com/www.otakupt.com/wp-content/uploads/2022/01/leak-anime-de-Solo-Leveling-1.jpg",
+      "icon":"https://jovemnerd.com.br/wp-content/uploads/2022/07/solo_leveling_anime_poster__0a42mfp6-760x1069.jpg",
       "url":"https://ver.otakustation.cf/watch/solo-leveling"
     }
   ]
