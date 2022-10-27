@@ -112,7 +112,7 @@ function desenhar(){
                 return a.name < b.name ? -1 : 1
             })
             .map( anime => {
-              return requestHTML(anime.url)
+              return console.log(requestHTML(anime.url))
                 //return `
                 //<a class="anime" href=${anime.url}>
                 // <img class="image" src=${anime.icon} align="left">
