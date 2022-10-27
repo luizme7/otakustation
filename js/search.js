@@ -18,6 +18,7 @@ function includeHTML() {
     return;
 }
 
+var fired = false;
 function requestHTML(f) {
   var file = "https://www.otakustation.cf/watch/"+f+"/index.js";
      xhttp = new XMLHttpRequest();
@@ -27,7 +28,12 @@ function requestHTML(f) {
            var response = this.responseText;
            response = response.split("\n")
            cutreturn(response)
-           console.log(response)
+           while (true) {
+              // ...
+              if (fired == true) {            
+                  break;
+              } 
+           }
            return `
             <div class="wflex">
                 <div class="Banner1">
@@ -79,6 +85,7 @@ function requestHTML(f) {
          len = len + 1
          cutreturn(string);
      } else {
+         fired = true;
          return string
      }
  }
