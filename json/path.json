@@ -1,12 +1,24 @@
 {
     "animes":[
+        {"url":"berserk"
+        },
         {"url":"bleach"
+        },
+        {"url":"blue-lock"
+        },
+        {"url":"bocchi-the-rock"
         },
         {"url":"boku-no-hero-academia"
         },
         {"url":"chainsaw-man"
         },
+        {"url":"cowboy-bebop"
+        },
+        {"url":"fumetsu-no-anata-e"
+        },
         {"url":"mairimashita-iruma-kun"
+        },
+        {"url":"mashle"
         },
         {"url":"mob-psycho-100"
         },
@@ -14,9 +26,25 @@
         },
         {"url":"naruto-shippuden"
         },
+        {"url":"neon-genesis-evangelion"
+        },
         {"url":"one-piece"
         },
+        {"url":"ooyukiumi-no-kaina"
+        },
+        {"url":"oshi-no-ko"
+        },
+        {"url":"saint-seiya"
+        },
+        {"url":"shinobi-no-ittoki"
+        },
+        {"url":"solo-leveling"
+        },
         {"url":"spy-x-family"
+        },
+        {"url":"uzaki-chan-wa-asobitai"
+        },
+        {"url":"yu-yu-hakusho"
         }
     ]
 }

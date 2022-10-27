@@ -93,6 +93,7 @@ input{
   position:relative;
   z-index: 2;
   margin: 0 auto;
+  margin-top: calc(1vw + 1vh);
   display: flex;
 }
 
