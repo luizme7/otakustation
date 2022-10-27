@@ -32,7 +32,7 @@ function geturl() {
       waito = true
       geturl();
     } else {
-      lerBD();
+      loadS();
     }
   }
 }
@@ -79,17 +79,23 @@ function requestHTML(f) {
 
 var FILTRO = ''
 
-
 function lerBD(){
     desenhar()
 }
 
+function loadS(){
+  var interval = setInterval(function() {
+    if (document.getElementsByClassName("wflex")[0]) {
+      desenhar();
+      clearInterval(interval);
+    }
+  }, 100);
+}
 
 function pesquisar(value){
     FILTRO = value;
     desenhar()
 }
-
 
 function desenhar(){
     const tbody = document.getElementById('SearchBody')
@@ -98,7 +104,7 @@ function desenhar(){
         if(FILTRO.trim()){
             const expReg = eval(`/${FILTRO.trim().replace(/[^\d\w]+/g,'.*')}/i`)
             data = data.filter( anime => {
-                return expReg.test( anime.name ) || expReg.test( anime.altname )
+                return expReg.test( anime.name ) || expReg.test( anime.jname )
             } )
         }
         data = data
