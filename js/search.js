@@ -19,6 +19,7 @@ function includeHTML() {
 }
 
 var urled = 0
+var waito = false
 function geturl() {
   var r = urled;
   if(urled<Object.keys(listaRegistros.animes).length){
@@ -27,7 +28,12 @@ function geturl() {
     urled=urled+1;
     geturl();
   }else{
-    lerBD();
+    if(waito == false){
+      waito = true
+      geturl();
+    } else {
+      lerBD();
+    }
   }
 }
 
@@ -58,7 +64,7 @@ function requestHTML(f) {
                     temp:string[4][2],
                     release:string[6][2],
                     time:string[5][2],
-                    url:file
+                    url:"https://www.otakustation.cf/watch/"+f
                 }
             });
            len = len + 1
