@@ -19,7 +19,7 @@ function includeHTML() {
 }
 
 function requestHTML(f) {
- var file = "https://www.otakustation.cf/watch/"+f;
+ var file = "https://www.otakustation.cf/watch/"+f+"/index.js";
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
       if (this.readyState == 4) {
