@@ -19,6 +19,7 @@ function includeHTML() {
 }
 
 var fired = false;
+var fire = ``
 function requestHTML(f) {
   var file = "https://www.otakustation.cf/watch/"+f+"/index.js";
      xhttp = new XMLHttpRequest();
@@ -28,13 +29,7 @@ function requestHTML(f) {
            var response = this.responseText;
            response = response.split("\n")
            cutreturn(response)
-           while (true) {
-              // ...
-              if (fired == true) {            
-                  break;
-              } 
-           }
-           return `
+           fire = `
             <div class="wflex">
                 <div class="Banner1">
 		            <div class="imgcontainer">
@@ -119,7 +114,7 @@ function desenhar(){
                 return a.name < b.name ? -1 : 1
             })
             .map( anime => {
-              return console.log(requestHTML(anime.url))
+              return requestHTML(anime.url); console.log(fire)
                 //return `
                 //<a class="anime" href=${anime.url}>
                 // <img class="image" src=${anime.icon} align="left">
