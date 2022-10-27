@@ -27,8 +27,6 @@ function geturl() {
     requestHTML(anime.url)
     urled=urled+1;
     geturl();
-  }else{
-    loadS()
   }
 }
 
@@ -76,17 +74,6 @@ var FILTRO = ''
 
 function lerBD(){
     desenhar()
-}
-
-function loadS(){
-  var interval = setInterval(function() {
-    if (document.getElementsByClassName("wflex")[0]) {
-      desenhar();
-      if (document.getElementsByClassName("wflex")[0]) {
-        clearInterval(interval);
-      }
-    }
-  }, 100);
 }
 
 function pesquisar(value){
