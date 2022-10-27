@@ -21,9 +21,9 @@ function includeHTML() {
 var urled = 0
 function geturl() {
   var r = urled;
-  if(urled<Object.keys(listaRegistros.animes).length+1){
+  if(urled<Object.keys(listaRegistros.animes).length){
     var anime = listaRegistros.animes[r]
-    requestHTML(anime["url"])
+    requestHTML(anime.url)
     urled=urled+1;
     geturl();
   }else{
