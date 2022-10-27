@@ -19,21 +19,69 @@ function includeHTML() {
 }
 
 function requestHTML(f) {
- var file = "https://www.otakustation.cf/watch/"+f+"/index.js";
-    xhttp = new XMLHttpRequest();
-    xhttp.onreadystatechange = function() {
-      if (this.readyState == 4) {
-        if (this.status == 200) {
-          var response = this.responseText;
-          console.log(response)
-        }
-        if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
-      }
-    }
-    xhttp.open("GET", file, true);
-    xhttp.send();
-    return;
-}
+  var file = "https://www.otakustation.cf/watch/"+f+"/index.js";
+     xhttp = new XMLHttpRequest();
+     xhttp.onreadystatechange = function() {
+       if (this.readyState == 4) {
+         if (this.status == 200) {
+           var response = this.responseText;
+           response = response.split("\n")
+           cutreturn(response)
+           console.log(response)
+           return `
+            <div class="wflex">
+                <div class="Banner1">
+		            <div class="imgcontainer">
+                    	<img class="imgbanner" src="${response[3][1]}">
+		    	        <div class="effectbanner"></div>
+		            </div>
+                </div>
+                <div class="NameInfo1">
+                    <label class="text AnimeTitle" id="AnimeTitle">
+                        <strong>${response[0][1]}</strong>
+                    </label>
+                    <label class="text JName" id="JName">
+                        ${response[1][1]}
+                    </label>
+                    <div class="InitPlay">
+                        <button>
+                            <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
+                        </button>
+                    </div>
+                <div></div>
+                <div class="unset">
+                    <label class="text temp">
+                        <strong>${response[4][1]}</strong>
+                    </label>
+                    <label class="grey detail" id="release">
+                        <strong>${response[6][1]}</strong>
+                    </label>
+                    <label class="grey detail" id="time">
+                        <strong>${response[5][1]}</strong>
+                    </label></div>
+                </div>
+            </div>
+           `
+         }
+         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
+       }
+     }
+     xhttp.open("GET", file, true);
+     xhttp.send();
+     return;
+ }
+ 
+ var len = 0
+ function cutreturn(string) {
+     var max = string.length
+     if (len < max) {
+         string[len] = string[len].split("= ")
+         len = len + 1
+         cutreturn(string);
+     } else {
+         return string
+     }
+ }
 
 var FILTRO = ''
 

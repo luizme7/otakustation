@@ -32,10 +32,10 @@ document.all[0].innerHTML = `
         <div class="animeinf">
             <div class="wflex">
                 <div class="Banner1">
-		    <div class="imgcontainer">
+		            <div class="imgcontainer">
                     	<img class="imgbanner" src="">
-		    	<div class="effectbanner"></div>
-		    </div>
+		    	        <div class="effectbanner"></div>
+		            </div>
                 </div>
                 <div class="NameInfo1">
                     <label class="text AnimeTitle" id="AnimeTitle">
