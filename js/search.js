@@ -28,12 +28,7 @@ function geturl() {
     urled=urled+1;
     geturl();
   }else{
-    if(waito == false){
-      waito = true
-      geturl();
-    } else {
-      loadS();
-    }
+    loadS()
   }
 }
 
@@ -87,7 +82,9 @@ function loadS(){
   var interval = setInterval(function() {
     if (document.getElementsByClassName("wflex")[0]) {
       desenhar();
-      clearInterval(interval);
+      if (document.getElementsByClassName("wflex")[0]) {
+        clearInterval(interval);
+      }
     }
   }, 100);
 }
