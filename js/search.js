@@ -117,11 +117,12 @@ function desenhar(){
             .map( anime => {
               fire = ``
               requestHTML(anime.url)
-              (async() => {
-                while(fire == ``)
-                    await new Promise(resolve => setTimeout(resolve, 500));
-              })();
-              return fire;
+              function checkVariable() {
+                if (!fire == ``) {
+                  return fire;
+                }
+              }
+              setTimeout(checkVariable, 500);
                 //return `
                 //<a class="anime" href=${anime.url}>
                 // <img class="image" src=${anime.icon} align="left">
