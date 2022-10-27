@@ -21,7 +21,7 @@ document.all[0].innerHTML = `
                 </label>
             </a>
             <div class="details" id="details" style="display:">
-                <a href="https://otakustation.cf/watch/search" class="searchp">
+                <a href="https://www.otakustation.cf/search" class="searchp">
                     <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
                 </a>
             </div>

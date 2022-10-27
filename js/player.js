@@ -13,7 +13,7 @@ setTimeout(function(){
           </a>
           <a class="homep" href="https://otakustation.cf">Home</a>
           <a class="animesp" href="https://otakustation.cf/home/animes">Animes</a>
-            <a href="https://otakustation.cf/watch/search" class="searchp">
+            <a href="https://www.otakustation.cf/search" class="searchp">
               <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height:25px;width:25px">
             </a>
            <hr class="divider">
@@ -392,7 +392,7 @@ function listaep(anime)
           </a>
           <a class="homep" href="https://otakustation.cf">Home</a>
           <a class="animesp" href="https://otakustation.cf/home/animes">Animes</a>
-            <a href="https://otakustation.cf/watch/search" class="searchp">
+            <a href="https://www.otakustation.cf/search" class="searchp">
               <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height:25px;width:25px">
             </a>
            <hr class="divider">
