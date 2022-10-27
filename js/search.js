@@ -1,7 +1,7 @@
 var listaRegistros = includeHTML()
 document.getElementById("searchscript").remove()
 function includeHTML() {
- var file = "https://otakustation.cf/json/anime.json";
+ var file = "https://otakustation.cf/json/path.json";
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
       if (this.readyState == 4) {
@@ -9,6 +9,23 @@ function includeHTML() {
           var response = this.responseText;
           listaRegistros = JSON.parse(response);
           lerBD()
+        }
+        if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
+      }
+    }
+    xhttp.open("GET", file, true);
+    xhttp.send();
+    return;
+}
+
+function requestHTML(f) {
+ var file = "https://otakustation.cf/watch/"+f;
+    xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function() {
+      if (this.readyState == 4) {
+        if (this.status == 200) {
+          var response = this.responseText;
+          console.log(response)
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
       }
@@ -47,23 +64,24 @@ function desenhar(){
                 return a.name < b.name ? -1 : 1
             })
             .map( anime => {
-                return `
-                <a class="anime" href=${anime.url}>
-                 <img class="image" src=${anime.icon} align="left">
-                  <div class="area">
-                   <label class="textarea" style="color:white"><strong>${animename(anime.name)}</strong></label>
-                     <hr class="mr-2" style="color:white;margin-top:-5px">
-                       <div class="text">
-                           <label class="label"><strong>Lançado: ${anime.data}</strong></label>
-                       </div>
-                     <hr class="mr-2" style="color:white;margin-top:-5px">
-                       <div class="text">
-                           <label class="label"><strong>Formato: ${anime.format}</strong></label>
-                       </div>
-                     <hr class="mr-2" style="color:white;margin-top:-5px">
-                   </div>
-                </a>
-                `
+              return requestHTML(anime.url)
+                //return `
+                //<a class="anime" href=${anime.url}>
+                // <img class="image" src=${anime.icon} align="left">
+                //  <div class="area">
+                //   <label class="textarea" style="color:white"><strong>${animename(anime.name)}</strong></label>
+                //     <hr class="mr-2" style="color:white;margin-top:-5px">
+                //       <div class="text">
+                //           <label class="label"><strong>Lançado: ${anime.data}</strong></label>
+                //       </div>
+                //     <hr class="mr-2" style="color:white;margin-top:-5px">
+                //       <div class="text">
+                //           <label class="label"><strong>Formato: ${anime.format}</strong></label>
+                //       </div>
+                //     <hr class="mr-2" style="color:white;margin-top:-5px">
+                //   </div>
+                //</a>
+                //`
             } )
         tbody.innerHTML = data.join('')
     }
