@@ -132,6 +132,14 @@ body{
   overflow: hidden;
 }
 
+.Banner2{
+  width: 100%;
+  height: calc(10vh + 10vw);
+  margin-left: 0;
+  position: relative;
+  overflow: hidden;
+}
+
 .Desc{
   position:relative;
   background: linear-gradient(to bottom, rgba(33, 37, 41,0),rgba(33, 37, 41,1));
@@ -202,6 +210,13 @@ body{
   /* W3C */-webkit-mask-image: -webkit-gradient(linear, center top, center bottom, from(rgba(0,0,0,1)), to(rgba(0,0,0,0)));
 }
 
+.imgbanner{
+  width: 100%;
+  height: auto;
+  opacity: 0.7;
+  /* W3C */-webkit-mask-image: linear-gradient(to bottom,rgba(33,37,41,0),rgba(33,37,41,1));
+}
+
 .infos{
   margin-top:12px;
 }
@@ -224,6 +239,12 @@ body{
 
 .absolute{
   position: absolute;
+}
+
+.NameInfo3{
+  position: absolute;
+  width: 100%;
+  margin-top: calc((10vw+10vh));
 }
 
 .NameInfo2{
