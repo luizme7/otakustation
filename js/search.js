@@ -1,7 +1,7 @@
 var listaRegistros = includeHTML()
 document.getElementById("searchscript").remove()
 function includeHTML() {
- var file = "https://otakustation.cf/json/path.json";
+ var file = "https://www.otakustation.cf/json/path.json";
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
       if (this.readyState == 4) {
@@ -19,7 +19,7 @@ function includeHTML() {
 }
 
 function requestHTML(f) {
- var file = "https://otakustation.cf/watch/"+f;
+ var file = "https://www.otakustation.cf/watch/"+f;
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
       if (this.readyState == 4) {
