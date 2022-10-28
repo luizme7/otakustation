@@ -28,18 +28,6 @@ document.all[0].innerHTML = `
                     <form class="searchinputdiv" method="get" action="/search" id="header-search">
                         <input type="text" name="name" id="searchfor" class="searchby" placeholder="Buscar..." autocomplete="off">
                     </form>
-                    <script>
-                        var sb = false;
-                        function searchbutton(){
-                            if(sb == false){
-                                sb = true
-                                document.getElementsByClassName("searchinputdiv")[0].style = "width: 100%;"
-                            } else {
-                                sb = false
-                                document.getElementsByClassName("searchinputdiv")[0].style = "width: 0%;"
-                            }
-                        }
-                    </script>
                 </div>
             </div>
         </nav>
@@ -148,6 +136,16 @@ document.all[0].innerHTML = `
     </body>
     `
 
+var sb = false;
+function searchbutton(){
+    if(sb == false){
+        sb = true
+        document.getElementsByClassName("searchinputdiv")[0].style = "width: 100%;"
+    } else {
+        sb = false
+        document.getElementsByClassName("searchinputdiv")[0].style = "width: 0%;"
+    }
+}
 document.getElementById("hideAll").style.display = "block"; 
 window.onload = function(){ document.getElementById("hideAll").style.display = "none"; }
 document.getElementsByTagName('title')[0].innerText = "Otakustation - "+title;
