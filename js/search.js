@@ -19,10 +19,14 @@ function includeHTML() {
 }
 
 var urled = 0
+var size = 0;
 var loaded = false;
 
 function geturl() {
   var r = urled;
+  if(size == 0){
+    size = listaRegistros.count
+  }
   if(urled<Object.keys(listaRegistros.animes).length){
     var anime = listaRegistros.animes[r]
     requestHTML(anime.url)
@@ -162,8 +166,9 @@ window.addEventListener('load', () => {
     })
     var value = ""
     setInterval(function() {
-      if (loaded == true) {
+      if (loaded == true & count != 0) {
         if (value != document.getElementById("inputPesquisa").value) {
+            loaded = false
             value = document.getElementById("inputPesquisa").value
             pesquisar(value)
         }
