@@ -25,15 +25,25 @@ Otakustation
 </label>
 </a>
 <div class="details" id="details">
-    <div class="searchtext">
-        <form method="GET" id="header-search" action="https://otakustation.cf/search/?">
-            <button class="searchp">
-                <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png" style="height: calc(1.5vh + 1.5vw); width: calc(1.5vh + 1.5vw);">
-            </button>  
-            <input type="text" class="searchby" placeholder="Buscar..." autocomplete="off" onchange="searchupdate()">
+    <div class="searchtext" style="background: none;">
+        <div class="searchp" onclick="searchbutton()">
+            <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
+        </div>
+        <form class="searchinputdiv" method="GET" id="header-search" action="https://otakustation.cf/search/?">
+            <input type="text" class="searchby" placeholder="Buscar..." autocomplete="off" onchange="searchupdate()" onkeypress="this.onchange()" onpaste="this.onchange()" oninput="this.onchange()"">
             <script>
+                var sb = false;
                 function searchupdate(){
                     document.getElementById("header-search").setAttribute("action", "https://otakustation.cf/search/?"+document.getElementsByClassName("searchby")[0].value.replace(/\s+/g, '-'))
+                }
+                function searchbutton(){
+                    if(sb == false){
+                        sb = true
+                        document.getElementsByClassName("searchinputdiv")[0].style = "width: 100%;"
+                    } else {
+                        sb = false
+                        document.getElementsByClassName("searchinputdiv")[0].style = "width: 0%;"
+                    }
                 }
             </script>
         </form>

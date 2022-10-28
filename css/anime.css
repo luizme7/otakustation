@@ -65,7 +65,7 @@
 .searchp{
   margin-top: calc(1vh + .5vw);
   right: calc(1vh + 1vw);
-  background: black;
+  background: none;
   border: none;
   outline: none;
   cursor: pointer;
@@ -331,8 +331,8 @@ body{
 }
 
 .searchp img{
-  height: 25px;
-  width: 25px;
+  height: calc(1.5vh + 1.5vw);
+  width: calc(1.5vh + 1.5vw);
 }
 
 .recomended{
@@ -581,4 +581,13 @@ anime {
   z-index: 3;
   border-color: white;
   border-radius: calc(20vw + 20vh);
+ }
+
+ .searchinputdiv{
+  background: black;
+  position: absolute;
+  right: 0;
+  width: 0%;
+  height: 100%;
+  transition: all .5s linear;
  }
