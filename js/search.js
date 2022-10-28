@@ -33,8 +33,9 @@ function geturl() {
 }
 
 function checkifhaveansearch() {
-  var search = document.location.search.slice(1)
-  search = search.replace('+', ' ')
+  var search = document.location.search.split("=")
+  search[1] = search[1].replace('+', ' ')
+  search = search[1]
   document.getElementById("inputPesquisa").value = search
   pesquisar(search)
 }
@@ -157,5 +158,11 @@ window.addEventListener('load', () => {
     document.getElementById('inputPesquisa').addEventListener('keyup', e => {
         pesquisar(e.target.value)
     })
-
+    var value = ""
+    setInterval(function() {
+      if (!value == document.getElementById("inputPesquisa").value) {
+          value = document.getElementById("inputPesquisa").value
+          pesquisar(value)
+      }
+    }, 1)
 })
