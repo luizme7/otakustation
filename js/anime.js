@@ -20,10 +20,27 @@ document.all[0].innerHTML = `
                     Otakustation
                 </label>
             </a>
-            <div class="details" id="details" style="display:">
-                <a href="https://www.otakustation.cf/search" class="searchp">
-                    <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
-                </a>
+            <div class="details" id="details">
+                <div class="searchtext" style="background: none;">
+                    <div class="searchp" onclick="searchbutton()">
+                        <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
+                    </div>
+                    <form class="searchinputdiv" method="get" action="/search" id="header-search">
+                        <input type="text" name="name" id="searchfor" class="searchby" placeholder="Buscar..." autocomplete="off">
+                    </form>
+                    <script>
+                        var sb = false;
+                        function searchbutton(){
+                            if(sb == false){
+                                sb = true
+                                document.getElementsByClassName("searchinputdiv")[0].style = "width: 100%;"
+                            } else {
+                                sb = false
+                                document.getElementsByClassName("searchinputdiv")[0].style = "width: 0%;"
+                            }
+                        }
+                    </script>
+                </div>
             </div>
         </nav>
         <div class="s s12" id="sage">
@@ -38,7 +55,7 @@ document.all[0].innerHTML = `
 		            </div>
                 </div>
                 <div class="NameInfo1">
-                    <label class="text AnimeTitle" id="AnimeTitle">
+                    <label class="text AnimeTitle" id="AnimeTitle" style="text-transform: uppercase;">
                         <strong></strong>
                     </label>
                     <label class="text JName" id="JName">

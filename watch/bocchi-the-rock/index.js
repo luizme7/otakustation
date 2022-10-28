@@ -1,4 +1,4 @@
-var title = `BOCCHI THE ROCK!`
+var title = `Boochi the Rock!`
 var alttitle = `ぼっち・ざ・ろっく！`
 var description = `Hitori Gotou é uma colegial que está começando a aprender a tocar guitarra porque sonha em estar em uma banda, mas é tão tímida que não fez um único amigo. No entanto, seu sonho pode se tornar realidade depois que ela conhecer Nijika Ijichi, uma garota que toca bateria e está procurando um novo guitarrista para sua banda.`
 var banner = "https://ninoasia.com/wp-content/uploads/2022/09/Bocchi-the-Rock-anime-visual-min.webp"

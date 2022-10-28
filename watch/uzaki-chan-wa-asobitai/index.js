@@ -1,4 +1,4 @@
-var title = `UZAKI-CHAN WA ASOBITAI!`
+var title = `Uzaki-chan wa Asobitai!`
 var alttitle = `宇崎ちゃんは遊びたい！`
 var description = `O único desejo de Sakurai Shinichi é um pouco de paz e sossego. Mas Uzaki Hana - seu subalterno turbulento e bem dotado - tem outros planos. Tudo o que ela quer é sair e zombar dele. Com a ajuda de seu charme picador e persistência animada, isso pode ser apenas o começo de um belo relacionamento!`
 var banner = "https://www.otakupt.com/wp-content/uploads/2020/02/Anime-de-Uzaki-chan-wa-Asobitai-em-Julho-3.jpg"

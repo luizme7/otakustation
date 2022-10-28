@@ -34,9 +34,6 @@ Otakustation
         </form>
         <script>
             var sb = false;
-            function searchupdate(){
-                document.getElementById("header-search").setAttribute("action", "https://otakustation.cf/search/?"+document.getElementsByClassName("searchby")[0].value.replace(/\s+/g, '-'))
-            }
             function searchbutton(){
                 if(sb == false){
                     sb = true

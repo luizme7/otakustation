@@ -1,4 +1,4 @@
-var title = `SPY X FAMILY`
+var title = `Spy x Family`
 var alttitle = `スパイファミリ`
 var description = `A história acompanha um dos maiores espiões do mundo tendo que se infiltrar no país inimigo para eliminar uma figura importante do governo. Como forma de aproximação do seu alvo, ele precisa encontrar uma família, e por conta disso acaba adotando uma garota, e formando um acordo para se casar com uma mulher local. Entretanto, o que ele não imagina, é que a garota na verdade é uma esper (Um indivíduo capaz de realizar telepatia e outras habilidades paranormais.), e sua nova esposa é uma assassina de aluguel. Assim, os três começam a morar juntos, tendo que esconder suas verdadeiras identidades uns dos outros.`
 var banner = "https://criticalhits.com.br/wp-content/uploads/2022/04/1648496646_Spy-X-Family-Anime-910x455.jpg"

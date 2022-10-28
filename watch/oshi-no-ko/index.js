@@ -1,4 +1,4 @@
-var title = `OSHI NO KO`
+var title = `Oshi no Ko`
 var alttitle = `推しの子`
 var description = `A história acompanha um médico fã de uma Idol que, após morrer assassinado, acaba reencarnado como filho dela, mas essa não é a única surpresa que ele tem. Sua nova irmão gêmea também é uma fã reencarnada, o que faz com que aquela inusitada situação seja apenas o inicio de uma vida cheia de surpresas.`
 var banner = "https://www.intoxianime.com/wp-content/uploads/2022/06/oshinoko_teaser.jpg"

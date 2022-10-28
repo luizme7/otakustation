@@ -1,0 +1,17 @@
+var title = `Spy Classroom`
+var alttitle = `スパイ教室`
+var description = `Em um mundo onde as guerras se resolvem com o uso de espiões, Klaus é um agente com uma taxa de 100% de sucesso em missões… e dono de uma personalidade difícil de lidar. Entretanto, sua notável reputação é colocada em risco quando recebe uma missão com 90% de chance de fracasso, sendo que tudo o que ele tem que fazer é lidar com 7 novas espiãs inexperientes.`
+var banner = "https://img1.ak.crunchyroll.com/i/spire3/3f57b31e3d1260a52ce9fed3c54f757d1658119282_main.png"
+var temp = "1 Temporada"
+var time = "~24 Min"
+var release = "2023"
+var episode = "0 Episódios"
+var episodem = "~0 Episódios por Temporada"
+var animestatus = "Em breve"
+var day = ""
+var daterelease1 = "2023"
+var daterelease2 = ""
+var studio1 = "Feel"
+var studio2 = ""
+var age = "14"
+var nodubled = true

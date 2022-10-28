@@ -1,0 +1,17 @@
+var title = `Kubo-san wa Mob wo Yurusanai`
+var alttitle = `久保さんは僕を許さない`
+var description = `O estudante do ensino médio Junta Shiraishi tem um objetivo simples: viver uma juventude plena. No entanto, atingir esse objetivo parece ser mais difícil do que o esperado, pois todos ao seu redor muitas vezes não o notam devido à sua falta de presença.`
+var banner = "https://www.theanimedaily.com/wp-content/uploads/2022/05/Kubo-Wont-Let-Me-Be-Anime.jpg"
+var temp = "1 Temporada"
+var time = "~24 Min"
+var release = "2023"
+var episode = "0 Episódios"
+var episodem = "~0 Episódios por Temporada"
+var animestatus = "Em breve"
+var day = ""
+var daterelease1 = "2023"
+var daterelease2 = ""
+var studio1 = "Pine Jam"
+var studio2 = ""
+var age = "14"
+var nodubled = true

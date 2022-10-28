@@ -1,4 +1,4 @@
-var title = `OOYUKIUMI NO KAINA`
+var title = `Ooyukiumi no Kaina`
 var alttitle = `大雪海のカイナ`
 var description = `A história se passa em um mundo onde invasores conhecidos como “Humanos do Grande Oceano de Neve” estão controlando quase completamente a Terra, forçando as pessoas a viverem em uma superfície  chamada de Tenmaku (um jogo de palavras na palavra japonesa para tenda). Kaina  é um garoto que vive em Tenmaku e acaba conhecendo Liliha, a princesa de um pequeno país do Grande Oceano de Neve. Os dois criam um laço, que precisará superar as diversidades e conflitos entre as duas raças.`
 var banner = "https://animecorner.me/wp-content/uploads/2022/01/Ooyukiumi-no-Kaina-project-1024x576.png"

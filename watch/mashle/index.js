@@ -1,4 +1,4 @@
-var title = `MASHLE`
+var title = `Mashle`
 var alttitle = `マッシュル`
 var description = `A história se passa em um mundo onde a magia existe e é usada para qualquer ocorrência da vida diária. Mash é um jovem que vive nas profundezas da floresta e passa os dias fazendo exercícios para fortalecer o corpo. Ele não pode usar magia, mas ainda vive uma vida pacífica com seu pai.`
 var banner = "https://criticalhits.com.br/wp-content/uploads/2022/07/Mashle-Magic-and-Muscles.jpg"

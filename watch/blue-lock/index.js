@@ -1,4 +1,4 @@
-var title = `BLUE LOCK`
+var title = `Blue Lock`
 var alttitle = `ブルーロック`
 var description = `Após sofrer um vexame na Copa do Mundo de 2018, a seleção japonesa sofre para se recompor. Falta ao time um artilheiro, uma estrela capaz de guiá-los à vitória. Com o intuito de criar um atacante com fome de bola e sede de vitória, capaz de virar jogos tidos como impossíveis, a Confederação Japonesa de Futebol reune 300 dos melhores jogadores de base do país em um só lugar. Centenas de jovens vão se enfrentar numa batalha de músculos e de egos para provar que são os melhores.`
 var banner = "https://img.olhardigital.com.br/wp-content/uploads/2021/08/ac62694135d588f15256fe22e2fd451b1628762705_main.jpg"

@@ -1,4 +1,4 @@
-var title = `ONE PIECE`
+var title = `One Piece`
 var alttitle = `ワンピース`
 var description = `Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. "Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!`
 var banner = "https://metagalaxia.com.br/wp-content/uploads/2021/11/62845795-0-q80.jpg"

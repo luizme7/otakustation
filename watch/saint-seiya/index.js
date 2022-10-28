@@ -1,4 +1,4 @@
-var title = `SAINT SEIYA`
+var title = `Saint Seiya`
 var alttitle = `聖闘士星矢`
 var description = `Os Cavaleiros do Zodíaco ou Saint Seya, conta a histórias de um grupo de cinco jovens guerreiros, que tinham de lutar para proteger Saori Kido, que era a reencarnação da deusa da sabedoria grega Atena, das forças do mal. Para lutar os guerreiros, não somente utilizavam sua energia interior, denominados de cosmos, assim como seus punhos e armaduras que serviam para sua proteção e que eram inspiradas nas constelações do zodíaco e seres da mitologia grega.`
 var banner = "https://images.mubicdn.net/images/film/185685/cache-274009-1632699957/image-w1280.jpg?size=800x"
