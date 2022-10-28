@@ -29,24 +29,24 @@ Otakustation
         <div class="searchp" onclick="searchbutton()">
             <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
         </div>
-        <form class="searchinputdiv" method="GET" id="header-search">
-            <input type="text" class="searchby" placeholder="Buscar..." autocomplete="off" onchange="searchupdate()" onkeypress="this.onchange()" onpaste="this.onchange()" oninput="this.onchange()"">
-            <script>
-                var sb = false;
-                function searchupdate(){
-                    document.getElementById("header-search").setAttribute("action", "https://otakustation.cf/search/?"+document.getElementsByClassName("searchby")[0].value.replace(/\s+/g, '-'))
-                }
-                function searchbutton(){
-                    if(sb == false){
-                        sb = true
-                        document.getElementsByClassName("searchinputdiv")[0].style = "width: 100%;"
-                    } else {
-                        sb = false
-                        document.getElementsByClassName("searchinputdiv")[0].style = "width: 0%;"
-                    }
-                }
-            </script>
+        <form class="searchinputdiv" method="get" action="/search" id="header-search">
+            <input type="text" name="name" id="searchfor" class="searchby" placeholder="Buscar..." autocomplete="off">
         </form>
+        <script>
+            var sb = false;
+            function searchupdate(){
+                document.getElementById("header-search").setAttribute("action", "https://otakustation.cf/search/?"+document.getElementsByClassName("searchby")[0].value.replace(/\s+/g, '-'))
+            }
+            function searchbutton(){
+                if(sb == false){
+                    sb = true
+                    document.getElementsByClassName("searchinputdiv")[0].style = "width: 100%;"
+                } else {
+                    sb = false
+                    document.getElementsByClassName("searchinputdiv")[0].style = "width: 0%;"
+                }
+            }
+        </script>
       </div>
     </div>
 </nav>
