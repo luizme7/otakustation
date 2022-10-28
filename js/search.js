@@ -20,17 +20,20 @@ function includeHTML() {
 
 var urled = 0
 var size = 0;
+
+var count = 0;
 var loaded = false;
 
 function geturl() {
   var r = urled;
-  if(size == 0){
-    size = listaRegistros.count
+  if(count == 0){
+    count = listaRegistros.count
   }
   if(urled<Object.keys(listaRegistros.animes).length){
     var anime = listaRegistros.animes[r]
     requestHTML(anime.url)
     urled=urled+1;
+    size=size+1;
     geturl();
   } else {
     loaded = true;
@@ -166,12 +169,12 @@ window.addEventListener('load', () => {
     })
     var value = ""
     setInterval(function() {
-      if (loaded == true & size != 0) {
+      if (loaded == true & (size >= count)) {
         if (value != document.getElementById("inputPesquisa").value) {
             loaded = false
             value = document.getElementById("inputPesquisa").value
             pesquisar(value)
-            console.log("fre")
+            console.log("[Entry]")
         }
       }
     }, 100)
