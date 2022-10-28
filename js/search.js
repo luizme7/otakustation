@@ -177,5 +177,5 @@ window.addEventListener('load', () => {
             console.log("[Entry]")
         }
       }
-    }, 100)
+    }, 500)
 })
