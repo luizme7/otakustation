@@ -160,9 +160,9 @@ window.addEventListener('load', () => {
     })
     var value = ""
     setInterval(function() {
-      if (!value == document.getElementById("inputPesquisa").value) {
+      if (value != document.getElementById("inputPesquisa").value) {
           value = document.getElementById("inputPesquisa").value
           pesquisar(value)
       }
-    }, 1)
+    }, 100)
 })
