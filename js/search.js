@@ -19,7 +19,7 @@ function includeHTML() {
 }
 
 var urled = 0
-var waito = false
+
 function geturl() {
   var r = urled;
   if(urled<Object.keys(listaRegistros.animes).length){
@@ -27,7 +27,16 @@ function geturl() {
     requestHTML(anime.url)
     urled=urled+1;
     geturl();
+  } else {
+    checkifhaveansearch();
   }
+}
+
+function checkifhaveansearch() {
+  var search = document.location.search.slice(1)
+  search = search.replace('+', ' ')
+  document.getElementById("inputPesquisa").value = search
+  pesquisar(search)
 }
 
 var animes = {"animes":[]}
