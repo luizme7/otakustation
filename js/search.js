@@ -19,6 +19,7 @@ function includeHTML() {
 }
 
 var urled = 0
+var loaded = false;
 
 function geturl() {
   var r = urled;
@@ -28,6 +29,7 @@ function geturl() {
     urled=urled+1;
     geturl();
   } else {
+    loaded = true;
     checkifhaveansearch();
   }
 }
@@ -160,9 +162,11 @@ window.addEventListener('load', () => {
     })
     var value = ""
     setInterval(function() {
-      if (value != document.getElementById("inputPesquisa").value) {
-          value = document.getElementById("inputPesquisa").value
-          pesquisar(value)
+      if (loaded == true) {
+        if (value != document.getElementById("inputPesquisa").value) {
+            value = document.getElementById("inputPesquisa").value
+            pesquisar(value)
+        }
       }
     }, 100)
 })

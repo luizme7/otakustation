@@ -88,7 +88,7 @@ input{
 }
 
 .searcharea{
-  width:90%;
+  width:calc(100% - (2vw + 2vh));
   height:calc(3.5vh + 3.5vw);
   position:relative;
   z-index: 2;
