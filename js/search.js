@@ -166,11 +166,12 @@ window.addEventListener('load', () => {
     })
     var value = ""
     setInterval(function() {
-      if (loaded == true & count != 0) {
+      if (loaded == true & size != 0) {
         if (value != document.getElementById("inputPesquisa").value) {
             loaded = false
             value = document.getElementById("inputPesquisa").value
             pesquisar(value)
+            console.log("fre")
         }
       }
     }, 100)
