@@ -57,21 +57,21 @@ function geturl() {
 
 function checkifhaveansearch() {
   if(document.location.search.length > 1) {
-    if(document.location.search.substr(1, 4) == "name") {
-      if(document.location.search.substr(5, 5) == "=") {
+    if(document.location.search.substring(1, 5) == "name") {
+      if(document.location.search.substring(5,6) == "=") {
         var search = document.location.search.split("=")
         search[1] = search[1].replaceAll('+', ' ')
         search = search[1]
         document.getElementById("inputPesquisa").value = search
         pesquisar(search)
       } else {
-        document.getElementById("inputPesquisa").value = " "
+        document.getElementById("inputPesquisa").value = ""
       }
     } else {
-      document.getElementById("inputPesquisa").value = " "
+      document.getElementById("inputPesquisa").value = ""
     }
   } else {
-    document.getElementById("inputPesquisa").value = " "
+    document.getElementById("inputPesquisa").value = ""
   }
 }
 
