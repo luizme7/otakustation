@@ -59,7 +59,7 @@
   text-align: -webkit-center;
   width: calc(100% - 200px);
   overflow-y: auto;
-  height: auto;
+  height: calc(17vh + 17vw);
   display: flex;
   justify-content: left;
   margin-top: calc(1vh + 2vw);
@@ -160,33 +160,65 @@
   text-align: center;
 }
 
-.textd{
+.area {
+  border: double;
+}
+
+.textd {
   width: 100%;
-  color: #fff;
+  color: grey;
   display: block;
   background: black;
-  position: absolute;
-  bottom: calc(.2vh + .2vw);
+  position: relative;
   left: 0;
+  font-size: calc(.9vh + .9vw);
 }
 
-.dayanimes .anime {
-  height: calc(16vh + 16vw);
+.textn {
+  width: 100%;
+  color: white;
+  display: block;
+  background: black;
+  position: relative;
+  left: 0;
+  text-transform: uppercase;
 }
 
-.dayanimes .textarea{
-  height: calc(16vh + 16vw);
+.areatext {
+  color: white;
+  text-decoration: none;
 }
 
-.dayanimes ::-webkit-scrollbar {
-  height: 5px;
+.animedate {
+  outline: none;
+  border: none;
+  background: none;
+  text-decoration: none;
+  text-align: left;
+  width: 100%;
+  height: auto;
+  font-size: calc(1vh + 1vw);
+  cursor: pointer;
 }
 
-.divanim{
-  display: flex;
-  overflow-x: auto;
-  overflow-y: hidden;
+.imgarea {
+  height: calc(10vh + 10vw);
+  overflow: hidden;
+  width: calc(100% - 1vw);
+  margin: 0 auto;
+}
+
+.texts {
+  width: calc(100% - 1.5vw);
+  height: calc(10vh + 10vw);
+  color: white;
+  display: block;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 1;
   position: absolute;
-  right: 0;
-  width: calc(100% - (16vh + 14vw));
+  z-index: 1;
+  right: .75vw;
+  text-align: justify;
+  display: grid;
+  overflow:auto;
 }
