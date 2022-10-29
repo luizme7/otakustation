@@ -60,7 +60,7 @@
   width: calc(100% - 200px);
   overflow-y: auto;
   height: calc(17vh + 17vw);
-  display: flex;
+  display: block;
   justify-content: left;
   margin-top: calc(1vh + 2vw);
   margin-left: auto;
@@ -206,19 +206,17 @@
   overflow: hidden;
   width: calc(100% - 1vw);
   margin: 0 auto;
+  background-size: cover;
 }
 
 .texts {
-  width: calc(100% - 1.5vw);
+  width: 100%;
   height: calc(10vh + 10vw);
   color: white;
-  display: block;
   background-color: rgba(0, 0, 0, 0.5);
   opacity: 1;
-  position: absolute;
   z-index: 1;
-  right: .75vw;
   text-align: justify;
   display: grid;
-  overflow:auto;
+  overflow: auto;
 }
