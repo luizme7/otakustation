@@ -29,6 +29,7 @@
   margin-top:calc(-.4vh - .4vw);
   left:0;
   text-decoration: none;
+  font-family: system-ui;
 }
 
 .subday{
@@ -58,7 +59,7 @@
   text-align: -webkit-center;
   width: calc(100% - 200px);
   overflow-y: auto;
-  height: calc(17.246vh + 17.246vw);
+  height: auto;
   display: flex;
   justify-content: left;
   margin-top: calc(1vh + 2vw);
@@ -66,7 +67,9 @@
 }
 
 .daytext{
-  text-decoration: none;color: #000;
+  text-decoration: none;
+  color: #000;
+  font-family: system-ui;
 }
 
 .imageanime{
@@ -165,4 +168,8 @@
   position: absolute;
   bottom: calc(.2vh + .2vw);
   left: 0;
+}
+
+.dayanimes .anime {
+  height: calc(16vh + 16vw);
 }
