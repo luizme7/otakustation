@@ -156,3 +156,12 @@
   transform: translate(-50%, -50%);
   text-align: center;
 }
+
+.textd{
+  width: 100%;
+  color: #fff;
+  display: block;
+  position: absolute;
+  bottom: calc(.2vh + .2vw);
+  left: 0;
+}
