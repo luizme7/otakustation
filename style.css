@@ -173,3 +173,7 @@
 .dayanimes .anime {
   height: calc(16vh + 16vw);
 }
+
+.dayanimes .textarea{
+  height: calc(16vh + 16vw);
+}
