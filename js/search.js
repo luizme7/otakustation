@@ -56,11 +56,17 @@ function geturl() {
 }
 
 function checkifhaveansearch() {
-  var search = document.location.search.split("=")
-  search[1] = search[1].replaceAll('+', ' ')
-  search = search[1]
-  document.getElementById("inputPesquisa").value = search
-  pesquisar(search)
+  if(document.location.search.length > 1) {
+    if(document.location.search.substr(1, 4) == "name") {
+      if(document.location.search.substr(5, 5) == "=") {
+        var search = document.location.search.split("=")
+        search[1] = search[1].replaceAll('+', ' ')
+        search = search[1]
+        document.getElementById("inputPesquisa").value = search
+        pesquisar(search)
+      }
+    }
+  }
 }
 
 var animes = {"animes":[]}
@@ -181,7 +187,7 @@ window.addEventListener('load', () => {
     document.getElementById('inputPesquisa').addEventListener('keyup', e => {
         pesquisar(e.target.value)
     })
-    var value = ""
+    var value = "2022/@iSonork"
     setInterval(function() {
       if (loaded == true & (size >= count)) {
         if (value != document.getElementById("inputPesquisa").value) {

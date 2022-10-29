@@ -396,7 +396,7 @@ body{
 }
 
 .anime{
-  margin-left: 15px;
+  margin-left: 1vw;
   height: calc(20vh + 15vw);
   width: calc(10vh + 10vw);
   min-width: calc(10vh + 10vw);
