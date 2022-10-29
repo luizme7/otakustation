@@ -171,7 +171,234 @@ Otakustation
 <div class="effectbanner"></div></div></div><div class="scroller">
 <button class="scrollerb" onclick="banner('banner b1', 'b1')" id="b1"><img class="imageb" src="https://www.pngall.com/wp-content/uploads/13/Circle.png"></button><button class="scrollerb" onclick="banner('banner b2', 'b2')" id="b2"><img class="imageb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"></button><button class="scrollerb" onclick="banner('banner b3', 'b3')" id="b3"><img class="imageb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"></button><button class="scrollerb" onclick="banner('banner b4', 'b4')" id="b4"><img class="imageb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Circle_file.487.png/1200px-Circle_file.487.png"></button></div>
 <script src="https://www.otakustation.cf/js/banner.js"></script>
-</div><label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);">Animes em alta</label>
+</div>
+<link rel="stylesheet" type="text/css" href="style.css">
+<div class="daylist" id="daylist">
+  <div class="days">
+    <li onclick="openanotherday('Domingo')" class="subday" id="Domingo">
+      <a class="daytext">Domingo</a>
+    </li>
+    <li onclick="openanotherday('Segunda-feira')" class="subday" id="Segunda-feira">
+      <a class="daytext">Segunda-feira</a>
+    </li>
+    <li onclick="openanotherday('Terça-feira')" class="subday" id="Terça-feira">
+      <a class="daytext">Terça-feira</a>
+    </li>
+    <li onclick="openanotherday('Quarta-feira')" class="subday" id="Quarta-feira">
+      <a class="daytext">Quarta-feira</a>
+    </li>
+    <li onclick="openanotherday('Quinta-feira')" class="subday" id="Quinta-feira">
+      <a class="daytext">Quinta-feira</a>
+    </li>
+    <li onclick="openanotherday('Sexta-feira')" class="subday" id="Sexta-feira">
+      <a class="daytext">Sexta-feira</a>
+    </li>
+    <li onclick="openanotherday('Sábado')" class="subday" id="Sábado">
+      <a class="daytext">Sábado</a>
+    </li>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <a style="text-decoration: none;color: white" class="morel" href="https://otakustation.cf/home/animes"><i class="fas fa-plus text-white"></i>Ver mais</a>
+  </div>
+  <div class="dayanimes">
+    <div id="aSegunda-feira" style="display:none;overflow:auto">
+        <button class="animel">
+          <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628803108/animes/icon/uramichi-oniisan-thumb_fmymnv.jpg">
+            <div class="animearea" style="position:relative;display:flex;justify-content:center">
+                <label class="animename"><strong>Uramichi Oniisan</strong></label>
+                <label class="animeday">12-24h</label>
+            </div>
+          <div class="overlay">
+            <div class="oback"></div>
+            <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+          </div>
+        </button>
+          <button class="animel">
+            <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628697479/animes/icon/love-live-superstar-icon_hvmd5z.jpg">
+              <div class="animearea" style="position:relative;display:flex;justify-content:center">
+                  <label class="animename"><strong>Love Live! Superstar!!</strong></label>
+                  <label class="animeday">12-24h</label>
+              </div>
+            <div class="overlay">
+              <div class="oback"></div>
+              <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+            </div>
+          </button>
+      </div>
+
+   <div id="aTerça-feira" style="display:none;overflow:auto">
+    <button class="animel">
+      <img class="imageanime" src="">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>???</strong></label>
+            <label class="animeday">??-??h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+   </div>
+
+   <div id="aQuarta-feira" style="display:none;overflow:auto">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628691975/animes/icon/cheat-kusushi-no-slow-life-isekai-ni-tsukurou-drugstore-thumb_ydmf92.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Cheat Kusushi no Slow..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1629321118/animes/icon/night-head-2041-icon_idq9d3.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Night Head 2041</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aQuinta-feira" style="display:none;overflow:auto">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/scarlet-nexus-icon_ees2xq.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Scarlet Nexus</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aSexta-feira" style="display:none;overflow:auto">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1629458707/animes/icon/obey-me-icon_doorxs.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Obey Me!</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aSábado" style="display:none;overflow:auto">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/my-hero-academia-icon_zquv79.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Boku no Hero Academia</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628966469/animes/icon/d-cide-traumerei-the-animation-icon_itwkg5.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>D_Cide Traumerei the An..</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1628972740/animes/icon/kageki-shoujo-icon_ids090.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Kageki Shoujo!!</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1629146952/animes/icon/edens-zero-icon_lytibo.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Edens Zero</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1627990876/animes/icon/jahy-sama-icon_z04lxs.jpg">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Jahy-sama wa Kujikenai!</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+   <div id="aDomingo" style="display:none;overflow:auto">
+    <button class="animel">
+      <img class="imageanime" src="https://res.cloudinary.com/otakustation/image/upload/v1629053034/animes/icon/kaizoku-oujo-icon_kjj5pz.webp">
+        <div class="animearea" style="position:relative;display:flex;justify-content:center">
+            <label class="animename"><strong>Kaizoku Oujo</strong></label>
+            <label class="animeday">12-24h</label>
+        </div>
+      <div class="overlay">
+        <div class="oback"></div>
+        <img class="icon" src="https://cdn.glitch.com/529589e3-3f08-41f3-8e65-591b93869532%2Fplay-icon.png?v=1628099240385">
+      </div>
+    </button>
+  </div>
+
+  </div>
+
+  <script>
+    var semana = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
+    var d = new Date();
+    var day = document.getElementById(semana[d.getDay()]);
+    var radius = day.style.borderRadius;
+    day.style.borderRadius = "0 0 10px";
+    day.style.backgroundColor = "white";
+    day.style.width = "200px";
+    var daytype = "a"+semana[d.getDay()];
+    var dayanimes = document.getElementById(daytype);
+    dayanimes.style.display = "inherit";
+    function openanotherday(newday) {
+      const nd = newday;
+      day.style.width = "195px";
+      day.style.backgroundColor = "#212529";
+      day.style.borderRadius = radius;
+      dayanimes.style.display = "none";
+
+      day = document.getElementById(nd);
+      if(newday!="Domingo"){
+        radius = "0";
+      }else{
+        radius = day.style.radius;
+      }
+      dayanimes = document.getElementById("a"+nd);
+      dayanimes.style.display = "inherit";
+      day.style.borderRadius = "0 0 10px";
+      day.style.backgroundColor = "white";
+      day.style.width = "200px";
+    }
+  </script>
+</div>
+<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);">Animes em alta</label>
 <div class="hyped" id="hypedAnime"></div>
 </div><label class="text" style="padding-left: 1.5vw;font-size: calc(1.05vw + 1.05vh);margin-top: calc(23vh + 18vw);position: absolute;left: 0;">Direto do forno para você</label>
 <div class="new" id="newAnime"></div>
