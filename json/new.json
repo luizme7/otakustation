@@ -1,12 +1,6 @@
 {
   "animes":[
     {
-      "name":"Mairimashita! Iruma-kun",
-      "data":"2022",
-      "icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUqwLmkoR9-G4HRRKe_aVGqQA7bEYhw-EkD1I6eMsNTB5XyHKnBvqcDO3MTglVPVDZpoo&usqp=CAU",
-      "url":"https://ver.otakustation.cf/watch/mairimashita-iruma-kun"
-    },
-    {
       "name":"Chainsaw Man",
       "data":"2022",
       "icon":"https://pop.proddigital.com.br/wp-content/uploads/sites/8/2022/07/chainsaw-man-poster-683x1024.png",
@@ -47,6 +41,12 @@
       "data":"2022",
       "icon":"https://www.intoxianime.com/wp-content/uploads/2022/06/Sin-titulo-2-min-scaled-1.jpg",
       "url":"https://ver.otakustation.cf/watch/uzaki-chan-wa-asobitai"
+    },
+    {
+      "name":"Hoshi no Samidare",
+      "data":"2022",
+      "icon":"https://cdn.myanimelist.net/images/anime/1186/125305l.jpg",
+      "url":"https://ver.otakustation.cf/watch/hoshi-no-samidare"
     }
   ]
 }
