@@ -177,3 +177,16 @@
 .dayanimes .textarea{
   height: calc(16vh + 16vw);
 }
+
+.dayanimes ::-webkit-scrollbar {
+  height: 5px;
+}
+
+.divanim{
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: absolute;
+  right: 0;
+  width: calc(100% - (16vh + 14vw));
+}
