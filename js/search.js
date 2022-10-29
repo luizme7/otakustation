@@ -64,8 +64,14 @@ function checkifhaveansearch() {
         search = search[1]
         document.getElementById("inputPesquisa").value = search
         pesquisar(search)
+      } else {
+        document.getElementById("inputPesquisa").value = " "
       }
+    } else {
+      document.getElementById("inputPesquisa").value = " "
     }
+  } else {
+    document.getElementById("inputPesquisa").value = " "
   }
 }
 
