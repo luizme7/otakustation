@@ -502,6 +502,11 @@ Otakustation
             detail.style.display = "none"
         }
     }
+    setInterval(function () {
+        var left=document.getElementsByClassName('days')[0];
+        var right=document.getElementsByClassName('dayanimes')[0];
+        right.setAttribute("style","height:"+left.clientHeight);
+    }, 1);
   </script>
 </div>
 <label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);">Animes em alta</label>

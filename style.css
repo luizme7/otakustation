@@ -11,6 +11,11 @@
 .days{
   margin-top: calc(2vh + 2vw);
   position: relative;
+  font-size: calc(1.05vh + 1.05vw);
+  background: gray;
+  border-bottom: solid;
+  border-top: solid;
+  align-self: center;
 }
 
 .morel{
@@ -21,12 +26,11 @@
   border: 1px solid #000;
   color: white;
   padding: 5px 10px 10px 30px;
-  border-radius: 0 0 10px;
+  border-radius: 0 0 0 0;
   width: calc(11vh + 11vw);
   display: block;
   height:calc(1.2vh + 1.2vw);
   position:relative;
-  margin-top:calc(-.4vh - .4vw);
   left:0;
   text-decoration: none;
   font-family: system-ui;
@@ -44,9 +48,8 @@
   border-radius: 0 0 0 0;
   width: calc(11vh + 11vw);
   display: block;
-  height:calc(1.5vh + 1.5vw);
+  height:calc(1.1vh + 1.1vw);
   position:relative;
-  margin-top:calc(-.4vh - .4vw);
   left:0;
 }
 
@@ -57,13 +60,19 @@
 
 .dayanimes{
   text-align: -webkit-center;
-  width: calc(100% - 200px);
+  width: 100%;
   overflow-y: auto;
-  height: calc(17vh + 17vw);
+  height: calc(16.45vw + 16.45vh);
   display: block;
   justify-content: left;
-  margin-top: calc(1vh + 2vw);
-  margin-left: auto;
+  margin-top: calc(2vh + 2vw);
+  margin-left: 0;
+  background: gray;
+  border-bottom: solid;
+  border-right: solid;
+  border-top: solid;
+  border-radius: 0 10px 10px 0;
+  align-self: center;
 }
 
 .daytext{
