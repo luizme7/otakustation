@@ -499,15 +499,17 @@ Otakustation
     var antdetail = null
     function opendetail(detail) {
         detail = detail[0]
+        if(antdetail == null){} else {
+            if(antdetail == detail){} else {
+                antdetail.style.display = "none"
+            }
+        }
         if(detail.style.display == "none"){
             detail.style.display = "block"
             antdetail = detail
         } else {
             detail.style.display = "none"
             antdetail = null
-        }
-        if(antdetail == null){} else {
-            antdetail.style.display = "none"
         }
     }
     setInterval(function () {
