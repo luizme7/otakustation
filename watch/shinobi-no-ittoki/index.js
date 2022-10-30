@@ -15,3 +15,4 @@ var studio1 = "TROYCA"
 var studio2 = ""
 var age = "14"
 var nodubled = true
+var lastupdate = "25/10|"+"4E"

@@ -15,3 +15,4 @@ var studio1 = "8bit"
 var studio2 = ""
 var age = "12"
 var nodubled = true
+var lastupdate = "29/10|"+"4E"
