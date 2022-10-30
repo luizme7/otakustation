@@ -495,8 +495,13 @@ Otakustation
       day.style.backgroundColor = "gray";
       day.style.width = "calc(12vh + 12vw)";
     }
+    var antdetail = null
     function opendetail(detail) {
         detail = detail[0]
+        if(antdetail == null){} else {
+            antdetail.style.display = "none"
+        }
+        antdetail = detail
         if(detail.style.display == "none"){
             detail.style.display = "block"
         } else {
