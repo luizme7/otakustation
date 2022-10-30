@@ -472,6 +472,7 @@ Otakustation
     day.style.borderRadius = "0 0 0 0";
     day.style.backgroundColor = "gray";
     day.style.width = "calc(12vh + 12vw)";
+    day.getElementsByTagName("a")[0].text = "Hoje"
     var daytype = "a"+semana[d.getDay()];
     var dayanimes = document.getElementById(daytype);
     dayanimes.style.display = "inherit";
