@@ -54,6 +54,8 @@
 }
 
 .daylist{
+  margin-bottom: calc(1.5vh + 1.5vw);
+  padding: 1vw;
   position: relative;
   display: flex;
 }
