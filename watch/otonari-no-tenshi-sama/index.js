@@ -1,5 +1,5 @@
 var title = `Otonari no Tenshi-sama`
-var alttitle = `お隣の天使様`
+var alttitle = `お隣の天使様にいつの間にか駄目人間にされていた件`
 var description = `A história acompanha Amane Fujimiya, um garoto comum que vive ao lado Mahiru Shiina, uma garota de sua escola conhecida por sua beleza angelical. Até que em um dia de chuva, os dois dividem um mesmo guarda-chuva e se falam pela primeira vez. Entretanto, o que Amane não imaginava, era que Mahiru tinha uma língua bem afiada, onde os dois acabam começando uma complicada relação em que acabam sempre juntos, seja por conta dos deveres de limpeza da sala, ou por um resfriado inesperado que precisa de cuidados sérios.`
 var banner = "https://www.animeunited.com.br/oomtumtu/2022/01/portada_otonari-no-tenshi-san-3.jpg"
 var temp = "1 Temporada"
