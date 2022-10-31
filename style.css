@@ -57,6 +57,7 @@
 
 .daylist{
   margin-bottom: calc(1.5vh + 1.5vw);
+  margin-top: calc(91vh + 71vw);
   padding: 1vw;
   position: relative;
   display: flex;
