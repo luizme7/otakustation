@@ -177,28 +177,27 @@ Otakustation
 <div class="daylist" id="daylist">
   <div class="days">
     <li onclick="openanotherday('Domingo')" class="subday" id="Domingo">
-      <a class="daytext">Domingo</a>
+      <a class="daytext">Dom.</a>
     </li>
     <li onclick="openanotherday('Segunda-feira')" class="subday" id="Segunda-feira">
-      <a class="daytext">Segunda-feira</a>
+      <a class="daytext">Seg.</a>
     </li>
     <li onclick="openanotherday('Terça-feira')" class="subday" id="Terça-feira">
-      <a class="daytext">Terça-feira</a>
+      <a class="daytext">Ter.</a>
     </li>
     <li onclick="openanotherday('Quarta-feira')" class="subday" id="Quarta-feira">
-      <a class="daytext">Quarta-feira</a>
+      <a class="daytext">Qua.</a>
     </li>
     <li onclick="openanotherday('Quinta-feira')" class="subday" id="Quinta-feira">
-      <a class="daytext">Quinta-feira</a>
+      <a class="daytext">Qui.</a>
     </li>
     <li onclick="openanotherday('Sexta-feira')" class="subday" id="Sexta-feira">
-      <a class="daytext">Sexta-feira</a>
+      <a class="daytext">Sex.</a>
     </li>
     <li onclick="openanotherday('Sábado')" class="subday" id="Sábado">
-      <a class="daytext">Sábado</a>
+      <a class="daytext">Sáb.</a>
     </li>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-    <a style="text-decoration: none;color: white" class="morel" href="https://otakustation.cf/home/animes"><i class="fas fa-plus text-white"></i>Ver mais</a>
+    <a class="morel" href="https://otakustation.cf/animes">Mais</a>
   </div>
   <div class="dayanimes">
 
@@ -472,14 +471,14 @@ Otakustation
     var radius = day.style.borderRadius;
     day.style.borderRadius = "0 0 0 0";
     day.style.backgroundColor = "gray";
-    day.style.width = "calc(11vh + 11vw)";
+    day.style.width = "calc(3vh + 3vw)";
     day.getElementsByTagName("a")[0].text = "Hoje"
     var daytype = "a"+semana[d.getDay()];
     var dayanimes = document.getElementById(daytype);
     dayanimes.style.display = "inherit";
     function openanotherday(newday) {
       const nd = newday;
-      day.style.width = "calc(11vh + 11vw)";
+      day.style.width = "calc(3vh + 3vw)";
       day.style.backgroundColor = "white";
       day.style.borderRadius = radius;
       dayanimes.style.display = "none";
@@ -494,7 +493,7 @@ Otakustation
       dayanimes.style.display = "inherit";
       day.style.borderRadius = "0 0 0 0";
       day.style.backgroundColor = "gray";
-      day.style.width = "calc(11vh + 11vw)";
+      day.style.width = "calc(3vh + 3vw)";
     }
     var antdetail = null
     function opendetail(detail) {
