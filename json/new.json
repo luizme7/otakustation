@@ -13,12 +13,6 @@
       "url":"https://ver.otakustation.cf/watch/blue-lock"
     },
     {
-      "name":"Shinobi no Ittoki",
-      "data":"2022",
-      "icon":"https://m.media-amazon.com/images/M/MV5BZjNmM2Q3NjItNmM2OC00ZmFkLTlhMGItZDJhOWQ3ZmY2ZTM5XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
-      "url":"https://ver.otakustation.cf/watch/shinobi-no-ittoki"
-    },
-    {
       "name":"Bocchi the Rock!",
       "data":"2022",
       "icon":"https://media.fstatic.com/Jjc6InorztNtjJfmNRRqzdl2i7Q=/210x312/smart/media/movies/covers/2022/07/FXUH0DGXEAE9cBj.jpg",
@@ -47,6 +41,12 @@
       "data":"2022",
       "icon":"https://cdn.myanimelist.net/images/anime/1186/125305l.jpg",
       "url":"https://ver.otakustation.cf/watch/hoshi-no-samidare"
+    },
+    {
+      "name":"Shinmai Renkinjutsushi no Tenpo Keiei",
+      "data":"2022",
+      "icon":"https://cdn.myanimelist.net/images/anime/1993/125560.jpg",
+      "url":"https://ver.otakustation.cf/watch/shinmai-renkinjutsushi-no-tenpo-keiei"
     }
   ]
 }
