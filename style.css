@@ -193,8 +193,11 @@
   display: block;
   background: black;
   position: relative;
-  left: 0;
   text-transform: uppercase;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  left: 0;
 }
 
 .areatext {

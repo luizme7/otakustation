@@ -269,6 +269,13 @@ body{
   margin-top: calc(60% - (10vw+10vh));
 }
 
+.Nameflow{
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: calc(100vw - (5vw + 5vh));
+  overflow: hidden;
+}
+
 .AnimeTitle{
   font-size: calc(1.5vw + 1.5vh);
   padding-left: 1vw;
@@ -431,7 +438,7 @@ body{
   position: absolute;
   z-index: 100;
   margin-top: -75vh;
-  min-width: calc(10vh + 10vw);
+  width: calc(10vh + 10vw);
   margin-left: -6px;
 }
 .textarea {
@@ -444,6 +451,9 @@ body{
   text-align: left;
   padding-left: 1vw;
   font-size:calc(.8vw + .8vh);
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
 }
 .textr {
   width:100%;

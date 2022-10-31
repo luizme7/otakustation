@@ -43,12 +43,14 @@ document.all[0].innerHTML = `
 		            </div>
                 </div>
                 <div class="NameInfo1">
-                    <label class="text AnimeTitle" id="AnimeTitle" style="text-transform: uppercase;">
-                        <strong></strong>
-                    </label>
-                    <label class="text JName" id="JName">
-                        
-                    </label>
+                    <div class="Nameflow">
+                        <label class="text AnimeTitle" id="AnimeTitle" style="text-transform: uppercase;">
+                            <strong></strong>
+                        </label>
+                        <label class="text JName" id="JName">
+                            
+                        </label>
+                    </div>
                     <div class="InitPlay">
                         <button>
                             <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
