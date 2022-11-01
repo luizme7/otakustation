@@ -175,3 +175,8 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
 } else {
     document.getElementById('dubled').innerHTML = "";
 }
+if (typeof mainepm === 'undefined' || mainepm === null) {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button").src = "#";
+} else {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button").src = mainepm;
+}
