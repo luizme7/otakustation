@@ -1,4 +1,4 @@
-var src = "https://pitou.goyabu.com/bleach/01.mp4"
+var src = "https://pitou.goyabu.com/"
 var href = location.host.split(".");
 var pathname = location.pathname+location.hash;
 
