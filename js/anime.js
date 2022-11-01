@@ -176,7 +176,7 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button").onclick = "#";
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].onclick = "#";
 } else {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button").onclick = "location.href='"+mainepm+"'";
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].onclick = "location.href='"+mainepm+"'";
 }
