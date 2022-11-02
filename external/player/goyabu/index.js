@@ -17,19 +17,19 @@ function loadcontent(type){
 function getvideo() {
     if(document.location.hash.length > 1) {
         if(document.location.hash.substring(1, 5) == "name") {
-        if(document.location.hash.substring(5,6) == "=") {
-            var hash = document.location.hash.split("=")
-            hash[1] = hash[1].replaceAll('+', ' ')
-            hash = hash[1]
-            document.getElementById("episode").setAttribute("src", src+hash+".mp4")
-            pesquisar(hash)
+          if(document.location.hash.substring(5,6) == "=") {
+              var hash = document.location.hash.split("=")
+              hash[1] = hash[1].replaceAll('+', ' ')
+              hash = hash[1]
+              document.getElementById("episode").setAttribute("src", src+hash+".mp4")
+              pesquisar(hash)
+          } else {
+              document.getElementById("episode").setAttribute("src", "")
+          }
         } else {
-            document.getElementById("episode").setAttribute("src", src+hash+".mp4")
-        }
-        } else {
-            document.getElementById("episode").setAttribute("src", src+hash+".mp4")
+            document.getElementById("episode").setAttribute("src", "")
         }
     } else {
-        document.getElementById("episode").setAttribute("src", src+hash+".mp4")
+        document.getElementById("episode").setAttribute("src", "")
     }
 }
