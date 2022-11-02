@@ -232,11 +232,11 @@ if (typeof crunchyroll === 'undefined' || crunchyroll === null) {
     document.getElementById('crunchyroll').style.display = "block";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "#");
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     document.getElementById('goyabu').setAttribute("onclick", "#");
     document.getElementById('goyabu').style.display = "none";
 } else {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "oframe("+mainepm+")");
-    document.getElementById('goyabu').setAttribute("onclick", "oframe()");
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
+    document.getElementById('goyabu').setAttribute("onclick", "oframe("+mainepm+")");
     document.getElementById('goyabu').style.display = "block";
 }
