@@ -184,9 +184,9 @@ function openframe(){
     }
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
-    document.getElementById('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "#");
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "#");
     document.getElementById('frameplayer').setAttribute("src", "#");
 } else {
-    document.getElementById('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     document.getElementById('frameplayer').setAttribute("src", "mainepm");
 }
