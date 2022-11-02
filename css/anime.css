@@ -302,12 +302,18 @@ body{
   width: calc(5vw + 5vh);
   height: calc(5vw + 5vh);
   outline: none;
+  z-index: 1;
+  position: absolute;
 }
 
-.InitPlay button img{
-  height: 100%;
-  right: .5vw;
-  position: relative;
+.InitPlay img {
+  background: none;
+  cursor: pointer;
+  border: none;
+  width: calc(5vw + 5vh);
+  height: calc(5vw + 5vh);
+  outline: none;
+  z-index: 0;
 }
 
 .margin-left1vw{
@@ -623,4 +629,12 @@ anime {
   border: none;
   outline: none;
   top: 0;
+}
+
+button {
+  -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+
+a {
+  -webkit-tap-highlight-color: rgba(0,0,0,0);
 }

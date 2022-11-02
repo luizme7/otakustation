@@ -52,9 +52,8 @@ document.all[0].innerHTML = `
                         </label>
                     </div>
                     <div class="InitPlay">
-                        <button>
-                            <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
-                        </button>
+                        <button></button>
+                        <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
                     </div>
                 <div></div>
                 <div class="unset">
