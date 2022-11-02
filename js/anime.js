@@ -208,10 +208,10 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "";
 }
 function openframe(){
-    if(document.getElementById('playerselect').style.display=="none"){
-        document.getElementById('playerselect').style.display="inline-flex"
-    } else {
+    if(document.getElementById('playerselect').style.display=="inline-flex"){
         document.getElementById('playerselect').style.display="none"
+    } else {
+        document.getElementById('playerselect').style.display="inline-flex"
     }
 }
 function oframe(fsrc){
