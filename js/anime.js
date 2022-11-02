@@ -132,7 +132,7 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
-    <div class="playerselect" id="playerselect">
+    <div class="playerselect" id="playerselect" style="display: none;">
         <div class="playerdiv">
             <div class="playertype">
                 <label class="playertitle">
@@ -208,10 +208,10 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "";
 }
 function openframe(){
-    if(document.getElementById('playerselect').style.display=="inline-flex"){
+    if(document.getElementById('playerselect').style.display==""){
         document.getElementById('playerselect').style.display="none"
     } else {
-        document.getElementById('playerselect').style.display="inline-flex"
+        document.getElementById('playerselect').style.display=""
     }
 }
 function oframe(fsrc){
