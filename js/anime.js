@@ -132,7 +132,7 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
-    <iframe class="player" id="frameplayer" src="https://www.otakustation.cf/external/player/goyabu/" style="display: none;"></iframe>
+    <iframe class="player" id="frameplayer" src="/external/player/goyabu/" style="display: none;"></iframe>
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);position: relative;top: 5vh;">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
     </body>

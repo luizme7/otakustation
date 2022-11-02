@@ -1,19 +1,4 @@
 var src = "https://pitou.goyabu.com/"
-var href = location.host.split(".");
-var pathname = location.pathname+location.hash;
-
-if(href[0]=="www"&&href[1]=="otakustation"&&href[2]=="cf"){
-} else {
-  loadcontent(1);
-}
-
-function loadcontent(type){
-  var content = document.getElementById("content");
-  if(type==1){
-    document.location.href="https://www.otakustation.cf"+pathname;
-    content.innerHTML = ""
-  }
-}
 
 getvideo()
 function getvideo() {
