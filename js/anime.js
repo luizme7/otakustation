@@ -188,5 +188,5 @@ if (typeof mainepm === 'undefined' || mainepm === null) {
     document.getElementById('frameplayer').setAttribute("src", "#");
 } else {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    document.getElementById('frameplayer').setAttribute("src", "mainepm");
+    document.getElementById('frameplayer').setAttribute("src", mainepm);
 }
