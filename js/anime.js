@@ -229,7 +229,7 @@ if (typeof crunchyroll === 'undefined' || crunchyroll === null) {
     document.getElementById('crunchyroll').style.display = "none";
 } else {
     document.getElementById('crunchyroll').setAttribute("onclick", "document.location.href=crunchyroll");
-    document.getElementById('crunchyroll').style.display = "block";
+    document.getElementById('crunchyroll').style.display = "";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
@@ -238,5 +238,5 @@ if (typeof mainepm === 'undefined' || mainepm === null) {
 } else {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     document.getElementById('goyabu').setAttribute("onclick", "oframe('"+mainepm+"')");
-    document.getElementById('goyabu').style.display = "block";
+    document.getElementById('goyabu').style.display = "";
 }

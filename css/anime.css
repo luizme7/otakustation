@@ -703,5 +703,8 @@ a {
 @media only screen and (max-width: 600px) {
   .playerselect {
     display: inline-grid;
-  }    
+  }
+  .playerview {
+    display: block;
+  }
 }
