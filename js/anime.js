@@ -132,6 +132,38 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
+    <div class="playerselect" id="playerselect">
+        <div class="playerdiv">
+            <div class="playertype">
+                <label class="playertitle">
+                    <strong>Players Inoficiais:</strong>
+                </label>
+            </div>
+            <button class="playerview" id="goyabu">
+                <label class="playervtitle">
+                    <strong>Goyabu</strong>
+                </label>
+                <label class="playervtext">
+                    <strong>999 Episódios</strong>
+                </label>
+            </button>
+        </div>
+        <div class="playerdiv">
+            <div class="playertype">
+                <label class="playertitle">
+                    <strong>Players Oficiais:</strong>
+                </label>
+            </div>
+            <button class="playerview" id="crunchyroll">
+                <label class="playervtitle">
+                    <strong>Crunchyroll</strong>
+                </label>
+                <label class="playervtext">
+                    <strong>999 Episódios</strong>
+                </label>
+            </button>
+        </div>
+    </div>
     <iframe class="player" id="frameplayer" src="/external/player/goyabu/" style="display: none;"></iframe>
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);position: relative;top: 5vh;">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
@@ -176,16 +208,35 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "";
 }
 function openframe(){
+    if(document.getElementById('playerselect').style.display=="none"){
+        document.getElementById('playerselect').style.display="block"
+    } else {
+        document.getElementById('playerselect').style.display="none"
+    }
+}
+function oframe(fsrc){
+    if(document.getElementById('frameplayer').getAttribute("src")==fsrc){}else{
+        document.getElementById('frameplayer').setAttribute("src", fsrc);
+    }
     if(document.getElementById('frameplayer').style.display=="none"){
         document.getElementById('frameplayer').style.display="block"
     } else {
         document.getElementById('frameplayer').style.display="none"
     }
 }
+if (typeof crunchyroll === 'undefined' || crunchyroll === null) {
+    document.getElementById('crunchyroll').setAttribute("onclick", "#");
+    document.getElementById('crunchyroll').style.display = "none";
+} else {
+    document.getElementById('crunchyroll').setAttribute("onclick", crunchyroll);
+    document.getElementById('crunchyroll').style.display = "block";
+}
 if (typeof mainepm === 'undefined' || mainepm === null) {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "#");
-    document.getElementById('frameplayer').setAttribute("src", "#");
+    document.getElementById('goyabu').setAttribute("onclick", "#");
+    document.getElementById('goyabu').style.display = "none";
 } else {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    document.getElementById('frameplayer').setAttribute("src", mainepm);
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "oframe("+mainepm+")");
+    document.getElementById('goyabu').setAttribute("onclick", "oframe()");
+    document.getElementById('goyabu').style.display = "block";
 }
