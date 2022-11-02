@@ -133,6 +133,7 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
+    <iframe class="player" id="frameplayer" src="https://www.otakustation.cf/external/player/goyabu/" style="display: none;"></iframe>
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);position: relative;top: 5vh;">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
     </body>
@@ -175,8 +176,17 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
 } else {
     document.getElementById('dubled').innerHTML = "";
 }
+function openframe(){
+    if(document.getElementById('frameplayer').style.display=="none"){
+        document.getElementById('frameplayer').style.display="block"
+    } else {
+        document.getElementById('frameplayer').style.display="none"
+    }
+}
 if (typeof mainepm === 'undefined' || mainepm === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "#");
+    document.getElementById('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "#");
+    document.getElementById('frameplayer').setAttribute("src", "#");
 } else {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "location.href='"+mainepm+"'");
+    document.getElementById('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
+    document.getElementById('frameplayer').setAttribute("src", "mainepm");
 }
