@@ -23,7 +23,12 @@ function getvideo() {
               var hash = document.location.hash.split("=")
               hash[1] = hash[1].replaceAll('+', ' ')
               hash = hash[1]
-              document.getElementById("episode").setAttribute("src", src+hash+".mp4")
+              const find = setInterval(function (){
+                if(document.getElementById("episode")){
+                  document.getElementById("episode").setAttribute("src", src+hash+".mp4")
+                  clearInterval(find)
+                }
+              }, 1);
           } else {
               document.getElementById("episode").setAttribute("src", "")
           }
