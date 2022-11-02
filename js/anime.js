@@ -228,7 +228,7 @@ if (typeof crunchyroll === 'undefined' || crunchyroll === null) {
     document.getElementById('crunchyroll').setAttribute("onclick", "#");
     document.getElementById('crunchyroll').style.display = "none";
 } else {
-    document.getElementById('crunchyroll').setAttribute("onclick", document.location.href=crunchyroll);
+    document.getElementById('crunchyroll').setAttribute("onclick", "document.location.href=crunchyroll");
     document.getElementById('crunchyroll').style.display = "block";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
