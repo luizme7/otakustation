@@ -224,11 +224,11 @@ function oframe(fsrc){
         document.getElementById('frameplayer').style.display="none"
     }
 }
-if (typeof crunchyroll === 'undefined' || crunchyroll === null) {
+if (typeof crunchy === 'undefined' || crunchy === null) {
     document.getElementById('crunchyroll').setAttribute("onclick", "#");
     document.getElementById('crunchyroll').style.display = "none";
 } else {
-    document.getElementById('crunchyroll').setAttribute("onclick", "document.location.href=crunchyroll");
+    document.getElementById('crunchyroll').setAttribute("onclick", "document.location.href=crunchy");
     document.getElementById('crunchyroll').style.display = "";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
