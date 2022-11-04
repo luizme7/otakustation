@@ -164,7 +164,6 @@ document.all[0].innerHTML = `
             </button>
         </div>
     </div>
-    <iframe class="player" id="frameplayer" style="display: none;"></iframe>
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);position: relative;top: 5vh;">Mais conteúdo para você:</label>
 	<div class="recomended" id="recomendedAnime"></div>
     </body>
@@ -214,21 +213,21 @@ function openframe(){
         document.getElementById('playerselect').style.display=""
     }
 }
-function oframe(fsrc){
-    if(document.getElementById('frameplayer').getAttribute("src")==fsrc){}else{
-        document.getElementById('frameplayer').setAttribute("src", fsrc);
-    }
-    if(document.getElementById('frameplayer').style.display=="none"){
-        document.getElementById('frameplayer').style.display="block"
-    } else {
-        document.getElementById('frameplayer').style.display="none"
-    }
-}
+//function oframe(fsrc){
+    //if(document.getElementById('frameplayer').getAttribute("src")==fsrc){}else{
+        //document.getElementById('frameplayer').setAttribute("src", fsrc);
+    //}
+    //if(document.getElementById('frameplayer').style.display=="none"){
+        //document.getElementById('frameplayer').style.display="block"
+    //} else {
+        //document.getElementById('frameplayer').style.display="none"
+    //}
+//}
 if (typeof crunchy === 'undefined' || crunchy === null) {
     document.getElementById('crunchyroll').setAttribute("onclick", "#");
     document.getElementById('crunchyroll').style.display = "none";
 } else {
-    document.getElementById('crunchyroll').setAttribute("onclick", "document.location.href=crunchy");
+    document.getElementById('crunchyroll').setAttribute("onclick", "window.open('"+crunchy+"', '_blank').focus()");
     document.getElementById('crunchyroll').style.display = "";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
@@ -237,6 +236,6 @@ if (typeof mainepm === 'undefined' || mainepm === null) {
     document.getElementById('goyabu').style.display = "none";
 } else {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    document.getElementById('goyabu').setAttribute("onclick", "oframe('"+mainepm+"')");
+    document.getElementById('goyabu').setAttribute("onclick", "window.open('"+mainepm+"', '_blank').focus()");
     document.getElementById('goyabu').style.display = "";
 }
