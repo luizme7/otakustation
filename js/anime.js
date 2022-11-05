@@ -147,6 +147,14 @@ document.all[0].innerHTML = `
                     <strong>999 Episódios</strong>
                 </label>
             </button>
+            <button class="playerview" id="nativo">
+                <label class="playervtitle">
+                    <strong>Nativo</strong>
+                </label>
+                <label class="playervtext">
+                    <strong>999 Episódios</strong>
+                </label>
+            </button>
         </div>
         <div class="playerdiv">
             <div class="playertype">
@@ -229,6 +237,13 @@ if (typeof crunchy === 'undefined' || crunchy === null) {
 } else {
     document.getElementById('crunchyroll').setAttribute("onclick", "window.open('"+crunchy+"', 'watch', 'fullscreen').focus()");
     document.getElementById('crunchyroll').style.display = "";
+}
+if (typeof nativop === 'undefined' || nativop === null) {
+    document.getElementById('nativo').setAttribute("onclick", "#");
+    document.getElementById('nativo').style.display = "none";
+} else {
+    document.getElementById('nativo').setAttribute("onclick", "window.open('"+nativop+"', 'watch', 'fullscreen').focus()");
+    document.getElementById('nativo').style.display = "";
 }
 if (typeof mainepm === 'undefined' || mainepm === null) {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
