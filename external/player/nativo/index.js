@@ -1,5 +1,3 @@
-var src = "https://www.dailymotion.com/embed/video/"
-
 getvideo()
 function getvideo() {
     if(document.location.hash.length > 1) {
@@ -36,7 +34,7 @@ function getEP(anime, ep) {
           var response = this.responseText;
           epid = JSON.parse(response)[ep];
           document.getElementById("episode").style = "height:100%;width:100%;"
-          document.getElementById("episode").setAttribute("src", src+epid+"?sharing-enable=false&amp;dm-logo-enable=false&amp;queue-enable=false&amp;autonext-enable=false&amp;info_enable=false&amp;startscreen_dm_link_enable=false&amp;titles_in_video_cards_enable=false&amp;channel_link_enable=false&amp;video_title_link_enable=false")
+          document.getElementById("episode").setAttribute("src", epid+"?sharing-enable=false&amp;dm-logo-enable=false&amp;queue-enable=false&amp;autonext-enable=false&amp;info_enable=false&amp;startscreen_dm_link_enable=false&amp;titles_in_video_cards_enable=false&amp;channel_link_enable=false&amp;video_title_link_enable=false")
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
       }
