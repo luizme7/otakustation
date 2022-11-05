@@ -10,11 +10,9 @@ function getvideo() {
               hash = hash[1]
               var anime = hash.split("/")[0]
               var ep = hash.split("/")[1]
-              var epid = getEP(anime, ep)
               const find = setInterval(function (){
                 if(document.getElementById("episode")){
-                  document.getElementById("episode").style = "height:100%;width:100%;"
-                  document.getElementById("episode").setAttribute("src", src+epid+"?sharing-enable=false&amp;dm-logo-enable=false&amp;queue-enable=false&amp;autonext-enable=false&amp;info_enable=false&amp;startscreen_dm_link_enable=false&amp;titles_in_video_cards_enable=false&amp;channel_link_enable=false&amp;video_title_link_enable=false")
+                  getEP(anime, ep)
                   clearInterval(find)
                 }
               }, 1);
@@ -37,7 +35,8 @@ function getEP(anime, ep) {
         if (this.status == 200) {
           var response = this.responseText;
           epid = JSON.parse(response)[ep];
-          return epid;
+          document.getElementById("episode").style = "height:100%;width:100%;"
+          document.getElementById("episode").setAttribute("src", src+epid+"?sharing-enable=false&amp;dm-logo-enable=false&amp;queue-enable=false&amp;autonext-enable=false&amp;info_enable=false&amp;startscreen_dm_link_enable=false&amp;titles_in_video_cards_enable=false&amp;channel_link_enable=false&amp;video_title_link_enable=false")
         }
         if (this.status == 404) {alert("Ocorreu um erro de contato com nossa página!");}
       }
