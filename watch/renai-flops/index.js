@@ -16,4 +16,4 @@ var studio2 = ""
 var age = "14"
 var nodubled = true
 var lastupdate = "2/11|"+"4E"
-var nativop = "/external/player/nativo/#name=renai-flops/01"
+var nativop = "/external/player/nativo/#name=renai-flops"

@@ -6,11 +6,10 @@ function getvideo() {
               var hash = document.location.hash.split("=")
               hash[1] = hash[1].replaceAll('+', ' ')
               hash = hash[1]
-              var anime = hash.split("/")[0]
-              var ep = hash.split("/")[1]
+              var anime = hash
               const find = setInterval(function (){
                 if(document.getElementById("episode")){
-                  getEP(anime, ep)
+                  getEP(anime)
                   clearInterval(find)
                 }
               }, 1);
@@ -25,7 +24,7 @@ function getvideo() {
     }
 }
 
-function getEP(anime, ep) {
+function getEP(anime) {
  var file = anime+".json";
     xhttp = new XMLHttpRequest();
     xhttp.onreadystatechange = function() {
