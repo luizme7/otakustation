@@ -32,7 +32,7 @@ function getEP(anime, ep) {
       if (this.readyState == 4) {
         if (this.status == 200) {
           var response = this.responseText;
-          epid = JSON.parse(response)[ep];
+          epid = JSON.parse(response)["playlist"];
           document.getElementById("episode").style = "height:100%;width:100%;"
           document.getElementById("episode").setAttribute("src", epid+"?sharing-enable=false&amp;dm-logo-enable=false&amp;queue-enable=false&amp;autonext-enable=false&amp;info_enable=false&amp;startscreen_dm_link_enable=false&amp;titles_in_video_cards_enable=false&amp;channel_link_enable=false&amp;video_title_link_enable=false")
         }
