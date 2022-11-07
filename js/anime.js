@@ -231,11 +231,13 @@ function openframe(){
     //}
 //}
 
-var ep_value = Number(episode.split(" ")[0])
+var ep_value = Number(episode.split(" ")[0]) - 1
 var i = 1
 
 function construct(func, times) {
-    func();
+    if (ep_value != 0) {
+        func();
+    }
     times && --times && construct(func, times);
 }
 
