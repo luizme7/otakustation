@@ -157,7 +157,7 @@ document.all[0].innerHTML = `
                 </label>
             </div>
             
-            <div class="playerview">
+            <div class="playerview" id="episodes_play">
                 <button class="playerep epselected" onclick="selected_ep='1'">
                     <label class="playervtitle">
                         <strong>Reproduzir</strong>
