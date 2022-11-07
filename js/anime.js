@@ -251,14 +251,17 @@ var p2 = true
 var p3 = true
 
 if (typeof crunchy === 'undefined' || crunchy === null) {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     p3 = null
 }
 
 if (typeof nativop === 'undefined' || nativop === null) {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     p2 = null
 }
 
 if (typeof mainepm === 'undefined' || mainepm === null) {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     p1 = null
 }
 
