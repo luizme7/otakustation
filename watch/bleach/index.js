@@ -15,4 +15,10 @@ var studio1 = "Studio Pierrot"
 var studio2 = ""
 var age = "12"
 var lastupdate = "31/10|"+"371E"
-var mainepm = "/external/player/goyabu/#name=bleach/01"
+var mainepm = {
+    "url":"/external/player/goyabu/#name=bleach/",
+    "allep":true,
+    "ep":[
+        {"value":"1"}
+    ]
+}

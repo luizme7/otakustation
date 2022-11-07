@@ -136,40 +136,37 @@ document.all[0].innerHTML = `
         <div class="playerdiv">
             <div class="playertype">
                 <label class="playertitle">
-                    <strong>Players Inoficiais:</strong>
+                    <strong>Player:</strong>
                 </label>
             </div>
-            <button class="playerview" id="goyabu">
+            
+            <button class="playerview" id="auto" onclick="#">
                 <label class="playervtitle">
-                    <strong>Goyabu</strong>
-                </label>
-                <label class="playervtext">
-                    <strong>999 Episódios</strong>
-                </label>
-            </button>
-            <button class="playerview" id="nativo">
-                <label class="playervtitle">
-                    <strong>Nativo</strong>
+                    <strong>Automático</strong>
                 </label>
                 <label class="playervtext">
                     <strong>999 Episódios</strong>
                 </label>
             </button>
         </div>
+        
         <div class="playerdiv">
             <div class="playertype">
                 <label class="playertitle">
-                    <strong>Players Oficiais:</strong>
+                    <strong>Episódio:</strong>
                 </label>
             </div>
-            <button class="playerview" id="crunchyroll">
-                <label class="playervtitle">
-                    <strong>Crunchyroll</strong>
-                </label>
-                <label class="playervtext">
-                    <strong>999 Episódios</strong>
-                </label>
-            </button>
+            
+            <div class="playerview">
+                <button class="playerep epselected" onclick="selected_ep='1'">
+                    <label class="playervtitle">
+                        <strong>Reproduzir</strong>
+                    </label>
+                    <label class="playervtext">
+                        <strong>Episódio 1</strong>
+                    </label>
+                </button>
+            </div>
         </div>
     </div>
 	<label class="text" style="padding-left: 1vw;font-size: calc(1.05vw + 1.05vh);position: relative;top: 5vh;">Mais conteúdo para você:</label>
@@ -177,6 +174,7 @@ document.all[0].innerHTML = `
     </body>
     `
 
+var selected_ep = "1"
 var sb = false;
 function searchbutton(){
     if(sb == false){
@@ -209,6 +207,7 @@ document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
+document.getElementById('auto').getElementsByTagName("strong")[0].innerText = episode+" Episódio(s)"
 if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "Dublado";
 } else {
@@ -231,26 +230,48 @@ function openframe(){
         //document.getElementById('frameplayer').style.display="none"
     //}
 //}
+
+var ep_value = Number(episode.split(" ")[0])
+var i = 1
+
+function construct(func, times) {
+    func();
+    times && --times && repeat(func, times);
+}
+
+construct(function () {
+    i = i + 1
+    document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'"><label class="playervtitle"><strong>Reproduzir</strong></label><label class="playervtext"><strong>Episódio ${i}</strong></label></button>`
+}, ep_value);
+
+var p1 = true
+var p2 = true
+var p3 = true
+
 if (typeof crunchy === 'undefined' || crunchy === null) {
-    document.getElementById('crunchyroll').setAttribute("onclick", "#");
-    document.getElementById('crunchyroll').style.display = "none";
-} else {
-    document.getElementById('crunchyroll').setAttribute("onclick", "window.open('"+crunchy+"', 'watch', 'fullscreen').focus()");
-    document.getElementById('crunchyroll').style.display = "";
+    p3 = null
 }
+
 if (typeof nativop === 'undefined' || nativop === null) {
-    document.getElementById('nativo').setAttribute("onclick", "#");
-    document.getElementById('nativo').style.display = "none";
-} else {
-    document.getElementById('nativo').setAttribute("onclick", "window.open('"+nativop+"', 'watch', 'fullscreen').focus()");
-    document.getElementById('nativo').style.display = "";
+    p2 = null
 }
+
 if (typeof mainepm === 'undefined' || mainepm === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    document.getElementById('goyabu').setAttribute("onclick", "#");
-    document.getElementById('goyabu').style.display = "none";
-} else {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    document.getElementById('goyabu').setAttribute("onclick", "window.open('"+mainepm+"', 'watch', 'fullscreen').focus()");
-    document.getElementById('goyabu').style.display = "";
+    p1 = null
 }
+
+setInterval(function() {
+    if (p1 != null & (mainepm["ep"][Number(selected_ep)-1]["value"] == selected_ep || mainepm["allep"] == true)) {
+        var epurl = Number(selected_ep)
+        if (epurl < 10) {
+            epurl = "0"+epurl
+        }
+        document.getElementById('auto').setAttribute("onclick", "window.open('"+mainepm.url+epurl+"', 'watch', 'fullscreen').focus()");
+    } else if (p2 != null & nativop["ep"][Number(selected_ep)-1]["value"] == selected_ep) {
+        document.getElementById('auto').setAttribute("onclick", "window.open('"+nativop.url+"', 'watch', 'fullscreen').focus()");
+    } else if (p3 != null) {
+        document.getElementById('auto').setAttribute("onclick", "window.open('"+crunchy+"', 'watch', 'fullscreen').focus()");
+    } else {
+        document.getElementById('auto').setAttribute("onclick", "#");
+    }
+}, 10)

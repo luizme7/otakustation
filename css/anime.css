@@ -658,10 +658,10 @@ a {
 }
 
 .playertype {
-  width: 90%;
+  width: 100%;
   height: auto;
   text-align: center;
-  background: black;
+  background: #000;
   margin: calc(2vh + 2vw) auto;
 }
 
@@ -672,20 +672,35 @@ a {
 }
 
 .playerview {
-  width: 90%;
-  height: calc(3.5vh + 3.5vw);
+  width: 99%;
+  height: auto;
   text-align: left;
-  background: white;
+  background: #fff;
   display: grid;
   margin: calc(-1.8vh - 1.8vw) auto;
   cursor: pointer;
-  color: black;
+  color: #000;
   outline: none;
-  border: double;
+}
+
+.playerep {
+  width: 100%;
+  height: calc(3.5vh + 3.5vw);
+  text-align: left;
+  background: #fff;
+  display: grid;
+  margin: 0 auto;
+  cursor: pointer;
+  color: #000;
+  outline: none;
+}
+
+.epselected {
+  background: black;
+  color: white;
 }
 
 .playervtitle {
-  color: black;
   font-family: system-ui;
   font-size: calc(1.2vh + 1.2vw);
   cursor: pointer;
@@ -693,7 +708,6 @@ a {
 }
 
 .playervtext {
-  color: black;
   font-family: system-ui;
   font-size: calc(1vh + 1vw);
   cursor: pointer;
