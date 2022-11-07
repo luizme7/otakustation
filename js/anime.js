@@ -236,7 +236,7 @@ var i = 1
 
 function construct(func, times) {
     func();
-    times && --times && repeat(func, times);
+    times && --times && construct(func, times);
 }
 
 construct(function () {
