@@ -288,6 +288,7 @@ setInterval(function() {
         for (var key in mp["ep"]) {
             if (key[0].split("=")[0] == selected_ep) {
                 mp_k = "id="+key[0].split("=")[1]
+                console.log(key[0], mp_k)
             }
         }
     }
