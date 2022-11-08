@@ -675,12 +675,13 @@ a {
   width: 99%;
   height: auto;
   text-align: left;
-  background: #fff;
-  display: grid;
+  background: none;
   margin: calc(-1.8vh - 1.8vw) auto;
   cursor: pointer;
   color: #000;
   outline: none;
+  overflow-y: auto;
+  display: inline-grid;
 }
 
 .playerep {

@@ -140,14 +140,16 @@ document.all[0].innerHTML = `
                 </label>
             </div>
             
-            <button class="playerview" id="auto" onclick="#">
-                <label class="playervtitle">
-                    <strong>Automático</strong>
-                </label>
-                <label class="playervtext">
-                    <strong>999 Episódios</strong>
-                </label>
-            </button>
+            <div class="playerview">
+                <button class="playerep" id="auto" onclick="#">
+                    <label class="playervtitle">
+                        <strong>Automático</strong>
+                    </label>
+                    <label class="playervtext">
+                        <strong>999 Episódios</strong>
+                    </label>
+                </button>
+            </div>
         </div>
         
         <div class="playerdiv">
@@ -158,7 +160,7 @@ document.all[0].innerHTML = `
             </div>
             
             <div class="playerview" id="episodes_play">
-                <button class="playerep epselected" onclick="selected_ep='1'">
+                <button class="playerep epselected" id="ep_1" onclick="selected_ep='1'">
                     <label class="playervtitle">
                         <strong>Reproduzir</strong>
                     </label>
@@ -175,6 +177,7 @@ document.all[0].innerHTML = `
     `
 
 var selected_ep = "1"
+var sep_ = "1"
 var sb = false;
 function searchbutton(){
     if(sb == false){
@@ -243,7 +246,7 @@ function construct(func, times) {
 
 construct(function () {
     i = i + 1
-    document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'"><label class="playervtitle"><strong>Reproduzir</strong></label><label class="playervtext"><strong>Episódio ${i}</strong></label></button>`
+    document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Reproduzir</strong></label><label class="playervtext"><strong>Episódio ${i}</strong></label></button>`
 }, ep_value);
 
 var p1 = true
@@ -266,6 +269,11 @@ if (typeof mainepm === 'undefined' || mainepm === null) {
 }
 
 setInterval(function() {
+    if (sep_ != selected_ep) {
+        document.getElementById("ep_"+sep_).className = "playerep"
+        document.getElementById("ep_"+selected_ep).className = "playerep epselected"
+        sep_ = selected_ep
+    }
     if (p1 != null & (mainepm["ep"][Number(selected_ep)-1]["value"] == selected_ep || mainepm["allep"] == true)) {
         var epurl = Number(selected_ep)
         if (epurl < 10) {
