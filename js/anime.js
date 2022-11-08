@@ -249,9 +249,15 @@ construct(function () {
     document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Reproduzir</strong></label><label class="playervtext"><strong>Episódio ${i}</strong></label></button>`
 }, ep_value);
 
+var mega = true
 var p1 = true
 var p2 = true
 var p3 = true
+
+if (typeof mp === 'undefined' || mp === null) {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
+    mega = null
+}
 
 if (typeof crunchy === 'undefined' || crunchy === null) {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
@@ -276,6 +282,14 @@ setInterval(function() {
     }
     var ep_k = false
     var m_k = false
+    var mp_k = false
+    if (mega != null) {
+        for (var key in mega["ep"]) {
+            if (key[0] == selected_ep) {
+                mp_k = "id="+key[0]
+            }
+        }
+    }
     if (p1 != null) {
         if (mainepm["allep"]) {
             m_k = true
@@ -286,7 +300,9 @@ setInterval(function() {
             }
         }
     }
-    if (p1 != null & (ep_k == true || m_k == true)) {
+    if (mega != null & mp_k != false) {
+        document.getElementById('auto').setAttribute("onclick", "window.open('"+mega.url+mp_k+"', 'watch', 'fullscreen').focus()");
+    } else if (p1 != null & (ep_k == true || m_k == true)) {
         var epurl = Number(selected_ep)
         if (epurl < 10) {
             epurl = "0"+epurl

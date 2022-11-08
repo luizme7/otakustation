@@ -15,3 +15,9 @@ var studio1 = "Studio Pierrot"
 var studio2 = ""
 var age = "12"
 var lastupdate = "07/11|"+"5E"
+var mega = {
+    "url":"/external/player/mega/#",
+    "ep":[
+        {"value":"zYxAhTLC#8GV07hICHKTq77gNjfm0-KXf8rncHokMb5HunMh6Ep4"}
+    ]
+}
