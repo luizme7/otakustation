@@ -274,7 +274,13 @@ setInterval(function() {
         document.getElementById("ep_"+selected_ep).className = "playerep epselected"
         sep_ = selected_ep
     }
-    if (p1 != null & (mainepm["ep"][toString(Number(selected_ep)-1)]["value"] == selected_ep || mainepm["allep"] == true)) {
+    var ep_k = false
+    for (var key in mainepm["ep"]) {
+        if (key[0] == selected_ep) {
+            ep_k = true
+        }
+    }
+    if (p1 != null & (ep_k == true || mainepm["allep"] == true)) {
         var epurl = Number(selected_ep)
         if (epurl < 10) {
             epurl = "0"+epurl
