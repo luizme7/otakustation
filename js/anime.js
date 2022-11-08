@@ -152,7 +152,7 @@ document.all[0].innerHTML = `
             </div>
         </div>
         
-        <div class="playerdiv">
+        <div class="playerdiv" style="display: grid;">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Episódio:</strong>
@@ -210,7 +210,7 @@ document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
-document.getElementById('auto').getElementsByTagName("strong")[0].innerText = episode+" Episódio(s)"
+document.getElementById('auto').getElementsByTagName("strong")[1].innerText = episode.split(" ")[0]+" Episódio(s)"
 if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('dubled').innerHTML = "Dublado";
 } else {

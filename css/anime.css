@@ -722,4 +722,7 @@ a {
   .playerview {
     display: block;
   }
+  .playerdiv {
+    display: contents;
+  }
 }
