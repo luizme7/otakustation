@@ -275,9 +275,11 @@ setInterval(function() {
         sep_ = selected_ep
     }
     var ep_k = false
-    for (var key in mainepm["ep"]) {
-        if (key[0] == selected_ep) {
-            ep_k = true
+    if (p1 != null) {
+        for (var key in mainepm["ep"]) {
+            if (key[0] == selected_ep) {
+                ep_k = true
+            }
         }
     }
     if (p1 != null & (ep_k == true || mainepm["allep"] == true)) {
