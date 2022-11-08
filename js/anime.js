@@ -275,14 +275,18 @@ setInterval(function() {
         sep_ = selected_ep
     }
     var ep_k = false
+    var m_k = false
     if (p1 != null) {
+        if (mainepm["allep"]) {
+            m_k = true
+        }
         for (var key in mainepm["ep"]) {
             if (key[0] == selected_ep) {
                 ep_k = true
             }
         }
     }
-    if (p1 != null & (ep_k == true || mainepm["allep"] == true)) {
+    if (p1 != null & (ep_k == true || m_k == true)) {
         var epurl = Number(selected_ep)
         if (epurl < 10) {
             epurl = "0"+epurl
