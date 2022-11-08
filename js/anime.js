@@ -287,7 +287,7 @@ setInterval(function() {
     if (mega != null) {
         for (var key in mega["ep"]) {
             if (key[0] == selected_ep) {
-                mp_k = "id="+key[0]
+                mp_k = "id="+key[1]
             }
         }
     }
