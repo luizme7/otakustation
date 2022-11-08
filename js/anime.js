@@ -132,7 +132,7 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
-    <div class="playerselect" id="playerselect" onclick="this.style.display='none'" style="display: none;">
+    <div class="playerselect" id="playerselect" onclick="console.log(this.style.display)" style="display: none;">
         <div class="playerdiv">
             <div class="playertype">
                 <label class="playertitle">
