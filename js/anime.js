@@ -283,6 +283,7 @@ setInterval(function() {
     var ep_k = false
     var m_k = false
     var mp_k = false
+    var p2_k = false
     if (mega != null) {
         for (var key in mega["ep"]) {
             if (key[0] == selected_ep) {
@@ -300,6 +301,13 @@ setInterval(function() {
             }
         }
     }
+    if (p2 != null) {
+        for (var key in nativop["ep"]) {
+            if (key[0] == selected_ep) {
+                p2_k = true
+            }
+        }
+    }
     if (mega != null & mp_k != false) {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+mega.url+mp_k+"', 'watch', 'fullscreen').focus()");
     } else if (p1 != null & (ep_k == true || m_k == true)) {
@@ -308,7 +316,7 @@ setInterval(function() {
             epurl = "0"+epurl
         }
         document.getElementById('auto').setAttribute("onclick", "window.open('"+mainepm.url+epurl+"', 'watch', 'fullscreen').focus()");
-    } else if (p2 != null & nativop["ep"][Number(selected_ep)-1]["value"] == selected_ep) {
+    } else if (p2 != null & p2_k == true) {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+nativop.url+"', 'watch', 'fullscreen').focus()");
     } else if (p3 != null) {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+crunchy+"', 'watch', 'fullscreen').focus()");
