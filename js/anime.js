@@ -132,7 +132,7 @@ document.all[0].innerHTML = `
                 </div>
             </div>
         </div>
-    <div class="playerselect" id="playerselect" onclick="console.log(this.style.display)" style="display: none;">
+    <div class="playerselect" id="playerselect" onclick="this.style.display" style="display: none;">
         <div class="playerdiv" style="display: block;">
             <div class="playertype">
                 <label class="playertitle">
@@ -288,6 +288,7 @@ setInterval(function() {
         for (var key in mp["ep"]) {
             if (key[0] == selected_ep) {
                 mp_k = "id="+key[1]
+                console.log(key)
             }
         }
     }
