@@ -2,6 +2,7 @@
     "animes":[
         {"url":"berserk"},
         {"url":"bleach"},
+        {"url":"bleach-sennen-kessen-hen"},
         {"url":"blue-lock"},
         {"url":"bocchi-the-rock"},
         {"url":"boku-no-hero-academia"},
@@ -31,5 +32,5 @@
         {"url":"uzaki-chan-wa-asobitai"},
         {"url":"yu-yu-hakusho"}
     ],
-    "count":22
+    "count":30
 }
