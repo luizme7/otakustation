@@ -133,7 +133,7 @@ document.all[0].innerHTML = `
             </div>
         </div>
     <div class="playerselect" id="playerselect" onclick="console.log(this.style.display)" style="display: none;">
-        <div class="playerdiv">
+        <div class="playerdiv" style="display: block;">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Player:</strong>
@@ -152,7 +152,7 @@ document.all[0].innerHTML = `
             </div>
         </div>
         
-        <div class="playerdiv" style="display: grid;">
+        <div class="playerdiv">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Episódio:</strong>
@@ -274,7 +274,7 @@ setInterval(function() {
         document.getElementById("ep_"+selected_ep).className = "playerep epselected"
         sep_ = selected_ep
     }
-    if (p1 != null & (mainepm["ep"][Number(selected_ep)-1]["value"] == selected_ep || mainepm["allep"] == true)) {
+    if (p1 != null & (mainepm["ep"][toString(Number(selected_ep)-1)]["value"] == selected_ep || mainepm["allep"] == true)) {
         var epurl = Number(selected_ep)
         if (epurl < 10) {
             epurl = "0"+epurl
