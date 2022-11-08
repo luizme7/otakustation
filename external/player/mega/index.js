@@ -6,7 +6,7 @@ function getvideo() {
               var search = document.location.search.split("=")
               search[1] = search[1].replaceAll('+', ' ')
               search = search[1]
-              var anime = search
+              var anime = search+document.location.hash
               const find = setInterval(function (){
                 if(document.getElementById("episode")){
                   getEP(anime)
