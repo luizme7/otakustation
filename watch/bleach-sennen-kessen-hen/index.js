@@ -16,7 +16,7 @@ var studio2 = ""
 var age = "12"
 var lastupdate = "07/11|"+"5E"
 var mp = {
-    "url":"/external/player/mega/#",
+    "url":"/external/player/mega/?",
     "ep":[
         {"ep":"1=zYxAhTLC#8GV07hICHKTq77gNjfm0-KXf8rncHokMb5HunMh6Ep4"},
         {"ep":"2=KYQzkD5Q#PZNCRni7_SaAn5oA3CVSYIWMDmQAw4MwmWDubda_Bhg"},

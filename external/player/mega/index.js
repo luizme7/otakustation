@@ -1,12 +1,12 @@
 getvideo()
 function getvideo() {
-    if(document.location.hash.length > 1) {
-        if(document.location.hash.substring(1, 3) == "id") {
-          if(document.location.hash.substring(3,4) == "=") {
-              var hash = document.location.hash.split("=")
-              hash[1] = hash[1].replaceAll('+', ' ')
-              hash = hash[1]
-              var anime = hash
+    if(document.location.search.length > 1) {
+        if(document.location.search.substring(1, 3) == "id") {
+          if(document.location.search.substring(3,4) == "=") {
+              var search = document.location.search.split("=")
+              search[1] = search[1].replaceAll('+', ' ')
+              search = search[1]
+              var anime = search
               const find = setInterval(function (){
                 if(document.getElementById("episode")){
                   getEP(anime)
