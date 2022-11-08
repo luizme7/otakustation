@@ -285,7 +285,7 @@ setInterval(function() {
     var mp_k = false
     var p2_k = false
     if (mega != null) {
-        for (var key in mega["ep"]) {
+        for (var key in mp["ep"]) {
             if (key[0] == selected_ep) {
                 mp_k = "id="+key[1]
             }
@@ -309,7 +309,7 @@ setInterval(function() {
         }
     }
     if (mega != null & mp_k != false) {
-        document.getElementById('auto').setAttribute("onclick", "window.open('"+mega.url+mp_k+"', 'watch', 'fullscreen').focus()");
+        document.getElementById('auto').setAttribute("onclick", "window.open('"+mp.url+mp_k+"', 'watch', 'fullscreen').focus()");
     } else if (p1 != null & (ep_k == true || m_k == true)) {
         var epurl = Number(selected_ep)
         if (epurl < 10) {
