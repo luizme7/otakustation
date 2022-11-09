@@ -219,9 +219,11 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
 function openframe(){
     if(document.getElementById('playerselect').style.display==""){
         document.getElementById('playerselect').style.display="none"
+        document.getElementsByClassName('Desc')[0].style.display=""
         document.location.hash = "top"
     } else {
         document.getElementById('playerselect').style.display=""
+        document.getElementsByClassName('Desc')[0].style.display="none"
         document.location.hash = "playerselect"
     }
 }

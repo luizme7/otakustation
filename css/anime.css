@@ -650,6 +650,7 @@ a, div, button {
   outline: none;
   left: 0px;
   top: calc(1vh + 1vw);
+  margin-top: calc(3vh + 3vw);
   padding-bottom: calc(.5vh + .5vw);
 }
 
