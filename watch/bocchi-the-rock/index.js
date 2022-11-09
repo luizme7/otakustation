@@ -17,3 +17,10 @@ var age = "12"
 var nodubled = true
 var lastupdate = "6/11|"+"5E"
 var nativop = "/external/player/nativo/#name=bocchi-the-rock"
+var dp = {
+    "url":"/external/player/drive/?",
+    "ep":[
+        {"ep":"1=1CKHxfcK9oUO2v3XgsFIgur5tVoJZua_s"},
+        {"ep":"2=1Hb1HdUjoHvEa7rVp9wPJ2HRow_b7DHwZ"}
+    ]
+}
