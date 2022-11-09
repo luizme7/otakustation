@@ -16,6 +16,15 @@ var studio2 = ""
 var age = "14"
 var nodubled = true
 var lastupdate = "2/11|"+"4E"
+var dp = {
+    "url":"/external/player/drive/?",
+    "ep":[
+        {"ep":"1=1fQ6yzCfZTZqZRIhYxaXV0gxIzW5z9Axl"},
+        {"ep":"2=1uX5I_b6YMu4y35_DW0_-jYJpWeC6jyjN"},
+        {"ep":"3=1Ox0YRQQIjEXdUq6Q4Esxk3I2gHfS39MO"},
+        {"ep":"4=1Tq9DtcB_NekUUStWWTg2yleWplJy-u2Y"}
+    ]
+}
 var nativop = {
     "url":"/external/player/nativo/#name=renai-flops",
     "ep":[
