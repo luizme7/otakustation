@@ -14,4 +14,10 @@ var daterelease2 = ""
 var studio1 = "Studio Pierrot"
 var studio2 = ""
 var age = "14"
-var mainepm = "/external/player/goyabu/#name=yu-yu-hakusho/01"
+var mainepm = {
+    "url":"/external/player/goyabu/#name=yu-yu-hakusho/",
+    "allep":true,
+    "ep":[
+        {"value":"1"}
+    ]
+}

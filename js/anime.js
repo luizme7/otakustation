@@ -317,9 +317,7 @@ setInterval(function() {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+mp.url+mp_k+"', 'watch', 'fullscreen').focus()");
     } else if (p1 != null & (ep_k == true || m_k == true)) {
         var epurl = Number(selected_ep)
-        if (epurl < 10) {
-            epurl = "0"+epurl
-        }
+        if (epurl < 10) {epurl = "0"+epurl}
         document.getElementById('auto').setAttribute("onclick", "window.open('"+mainepm.url+epurl+"', 'watch', 'fullscreen').focus()");
     } else if (p2 != null & p2_k == true) {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+nativop.url+"', 'watch', 'fullscreen').focus()");

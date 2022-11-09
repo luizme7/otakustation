@@ -15,5 +15,11 @@ var studio1 = "Bones"
 var studio2 = ""
 var age = "14"
 var lastupdate = "26/10|"+"31E"
-var mainepm = "/external/player/goyabu/#name=mob-psycho-100/01"
+var mainepm = {
+    "url":"/external/player/goyabu/#name=mob-psycho-100/",
+    "allep":true,
+    "ep":[
+        {"value":"1"}
+    ]
+}
 var crunchy = "https://www.crunchyroll.com/pt-br/series/GY190DKQR/mob-psycho-100"

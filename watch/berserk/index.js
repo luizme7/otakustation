@@ -14,4 +14,10 @@ var daterelease2 = ""
 var studio1 = "OLM"
 var studio2 = ""
 var age = "18"
-var mainepm = "/external/player/goyabu/#name=berserk/01"
+var mainepm = {
+    "url":"/external/player/goyabu/#name=berserk/",
+    "allep":true,
+    "ep":[
+        {"value":"1"}
+    ]
+}

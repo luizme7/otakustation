@@ -14,4 +14,10 @@ var daterelease2 = ""
 var studio1 = "Gainax"
 var studio2 = "Tatsunoko Production"
 var age = "14"
-var mainepm = "/external/player/goyabu/#name=neon-genesis-evangelion/01"
+var mainepm = {
+    "url":"/external/player/goyabu/#name=neon-genesis-evangelion/",
+    "allep":true,
+    "ep":[
+        {"value":"1"}
+    ]
+}
