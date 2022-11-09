@@ -11,7 +11,7 @@ document.all[0].innerHTML = `
 	<meta name="description" content="Otakustation, os melhores animes aqui! Aqui você encontra o melhor do Japão! ©2022 Otakustation, Todos os copyrights reservados.">
 	<meta property="title" content="Otakustation">
     </head>
-    <body onselectstart="return false" ondragstart="return false">
+    <body onselectstart="return false" ondragstart="return false" id="top">
         <div style="display: none" id="hideAll"></div>
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
         <nav class="navbar">
@@ -133,7 +133,7 @@ document.all[0].innerHTML = `
             </div>
         </div>
     <div class="playerselect" id="playerselect" onclick="this.style.display" style="display: none;">
-        <div class="playerdiv" style="display: block;">
+        <div class="playerdiv" style="display: block;height: calc(5.1vh + 5.1vw);">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Player:</strong>
@@ -152,7 +152,7 @@ document.all[0].innerHTML = `
             </div>
         </div>
         
-        <div class="playerdiv">
+        <div class="playerdiv" style="height: calc(22vh + 22vw);">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Episódio:</strong>
@@ -219,8 +219,10 @@ if (typeof nodubled === 'undefined' || nodubled === null) {
 function openframe(){
     if(document.getElementById('playerselect').style.display==""){
         document.getElementById('playerselect').style.display="none"
+        document.location.hash = "top"
     } else {
         document.getElementById('playerselect').style.display=""
+        document.location.hash = "playerselect"
     }
 }
 //function oframe(fsrc){
