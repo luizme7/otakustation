@@ -17,9 +17,20 @@ var age = "14"
 var lastupdate = "26/10|"+"31E"
 var mainepm = {
     "url":"/external/player/goyabu/#name=mob-psycho-100/",
-    "allep":true,
+    "allep":false,
     "ep":[
-        {"value":"1"}
+        {"value":"1"},
+        {"value":"2"},
+        {"value":"3"},
+        {"value":"4"},
+        {"value":"5"},
+        {"value":"6"},
+        {"value":"7"},
+        {"value":"8"},
+        {"value":"9"},
+        {"value":"10"},
+        {"value":"11"},
+        {"value":"12"}
     ]
 }
 var crunchy = "https://www.crunchyroll.com/pt-br/series/GY190DKQR/mob-psycho-100"
