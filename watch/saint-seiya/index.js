@@ -14,3 +14,9 @@ var daterelease2 = ""
 var studio1 = "Toei Animation"
 var studio2 = ""
 var age = "14"
+var dp = {
+    "url":"/external/player/drive/?",
+    "ep":[
+        {"ep":"1=1P-wZG2bZuUckww0KzdiIA6xxYLkkybOY"}
+    ]
+}

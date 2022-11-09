@@ -254,6 +254,7 @@ construct(function () {
 }, ep_value);
 
 var mega = true
+var drive = true
 var p1 = true
 var p2 = true
 var p3 = true
@@ -261,6 +262,11 @@ var p3 = true
 if (typeof mp === 'undefined' || mp === null) {
     document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
     mega = null
+}
+
+if (typeof dp === 'undefined' || dp === null) {
+    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
+    drive = null
 }
 
 if (typeof crunchy === 'undefined' || crunchy === null) {
@@ -287,12 +293,21 @@ setInterval(function() {
     var ep_k = false
     var m_k = false
     var mp_k = false
+    var dp_k = false
     var p2_k = false
     if (mega != null) {
         for (var key in mp["ep"]) {
             var k = mp["ep"][key].ep
             if (k.split("=")[0] == selected_ep) {
                 mp_k = "id="+(k.split("=")[1])
+            }
+        }
+    }
+    if (drive != null) {
+        for (var key in dp["ep"]) {
+            var k = dp["ep"][key].ep
+            if (k.split("=")[0] == selected_ep) {
+                dp_k = "id="+(k.split("=")[1])
             }
         }
     }
@@ -313,7 +328,9 @@ setInterval(function() {
             }
         }
     }
-    if (mega != null & mp_k != false) {
+    if (drive != null & dp_k != false) {
+        document.getElementById('auto').setAttribute("onclick", "window.open('"+dp.url+dp_k+"', 'watch', 'fullscreen').focus()");
+    } else if (mega != null & mp_k != false) {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+mp.url+mp_k+"', 'watch', 'fullscreen').focus()");
     } else if (p1 != null & (ep_k == true || m_k == true)) {
         var epurl = Number(selected_ep)
