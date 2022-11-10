@@ -152,7 +152,7 @@ document.all[0].innerHTML = `
             </div>
         </div>
         
-        <div class="playerdiv" style="height: calc(22vh + 22vw);">
+        <div class="playerdiv" style="height: calc(44vh + 44vw);">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Episódio:</strong>

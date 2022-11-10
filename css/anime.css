@@ -649,6 +649,8 @@ a, div, button {
   display: inline-flex;
   border: none;
   outline: none;
+  top: calc(4vh + 4vw);
+  margin-bottom: calc(3vh + 3vw);
   left: 0px;
 }
 
