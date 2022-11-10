@@ -640,6 +640,7 @@ a, div, button {
 }
 
 .playerselect {
+  padding-bottom: calc(.5vh + .5vw);
   background: #17191c;
   position: relative;
   width: 100%;
@@ -649,9 +650,6 @@ a, div, button {
   border: none;
   outline: none;
   left: 0px;
-  top: calc(1vh + 1vw);
-  margin-top: calc(3vh + 3vw);
-  padding-bottom: calc(.5vh + .5vw);
 }
 
 .playerdiv {
@@ -677,7 +675,7 @@ a, div, button {
 
 .playerview {
   width: 100%;
-  height: calc(17.5vh + 17.5vw);
+  height: 98.4vh;
   text-align: left;
   background: 0px 0px;
   margin: calc(-1.8vh - 1.8vw) auto;
