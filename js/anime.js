@@ -341,6 +341,6 @@ setInterval(function() {
     } else if (p3 != null) {
         document.getElementById('auto').setAttribute("onclick", "window.open('"+crunchy+"', 'watch', 'fullscreen').focus()");
     } else {
-        document.getElementById('auto').setAttribute("onclick", "#");
+        document.getElementById('auto').setAttribute("onclick", "alert('Episódio não computado, tente novamente mais tarde!')");
     }
 }, 10)
