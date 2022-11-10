@@ -152,14 +152,14 @@ document.all[0].innerHTML = `
             </div>
         </div>
         
-        <div class="playerdiv" style="height: calc(44vh + 44vw);">
+        <div class="playerdiv" style="height: calc(30vh + 30vw);">
             <div class="playertype">
                 <label class="playertitle">
                     <strong>Episódio:</strong>
                 </label>
             </div>
             
-            <div class="playerview" id="episodes_play" style="height: calc(42vh + 42vw);">
+            <div class="playerview" id="episodes_play" style="height: calc(28vh + 28vw);">
                 <button class="playerep epselected" id="ep_1" onclick="selected_ep='1'">
                     <label class="playervtitle">
                         <strong>Reproduzir</strong>
