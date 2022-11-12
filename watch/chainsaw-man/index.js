@@ -5,8 +5,8 @@ var banner = "https://criticalhits.com.br/wp-content/uploads/2021/06/9p5rt2lux6j
 var temp = "1 Temporada"
 var release = "2022"
 var time = "~24 Min"
-var episode = "3 Episódios"
-var episodem = "~3 Episódios por Temporada"
+var episode = "5 Episódios"
+var episodem = "~5 Episódios por Temporada"
 var animestatus = "Em exibição"
 var day = "Terça-feira"
 var daterelease1 = "11 de outubro de 2022"
@@ -15,4 +15,14 @@ var studio1 = "MAPPA"
 var studio2 = ""
 var age = "18"
 var nodubled = true
-var lastupdate = "25/10|"+"3E"
+var lastupdate = "8/11|"+"5E"
+var dp = {
+    "url":"/external/player/drive/?",
+    "ep":[
+        {"ep":"1=15UAu7DWRqotDC69dPYImyDouSXkLae1D"},
+        {"ep":"2=1mmu7GmtmcfrVF8hlS8yBAkFRWB8qVwKH"},
+        {"ep":"3=1GmVYt8UT1SMH70qp90qilOvETAZlJmbd"},
+        {"ep":"4=1j_VKsDiODwVAerqzBZwAQqpfC2D0q4uK"},
+        {"ep":"5=12r8FhhRzLQlsJzvYLTJ6R1Lx1ao39KPy"}
+    ]
+}

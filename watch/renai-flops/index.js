@@ -5,8 +5,8 @@ var banner = "https://www.otakupt.com/wp-content/uploads/2022/03/Renai-Flops-tea
 var temp = "1 Temporada"
 var time = "~24 Min"
 var release = "2022"
-var episode = "4 Episódios"
-var episodem = "~4 Episódios por Temporada"
+var episode = "5 Episódios"
+var episodem = "~5 Episódios por Temporada"
 var animestatus = "Em exibição"
 var day = "Quarta-feira"
 var daterelease1 = "12 de outubro de 2022"
@@ -15,14 +15,15 @@ var studio1 = "Passione"
 var studio2 = ""
 var age = "14"
 var nodubled = true
-var lastupdate = "2/11|"+"4E"
+var lastupdate = "9/11|"+"5E"
 var dp = {
     "url":"/external/player/drive/?",
     "ep":[
         {"ep":"1=1fQ6yzCfZTZqZRIhYxaXV0gxIzW5z9Axl"},
         {"ep":"2=1uX5I_b6YMu4y35_DW0_-jYJpWeC6jyjN"},
         {"ep":"3=1Ox0YRQQIjEXdUq6Q4Esxk3I2gHfS39MO"},
-        {"ep":"4=1Tq9DtcB_NekUUStWWTg2yleWplJy-u2Y"}
+        {"ep":"4=1Tq9DtcB_NekUUStWWTg2yleWplJy-u2Y"},
+        {"ep":"5=1uDLxJ7K5Z_QDn02WeL7OnN6e2yq-oMsd"}
     ]
 }
 var nativop = {
