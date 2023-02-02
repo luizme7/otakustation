@@ -1,7 +1,7 @@
 var title = `Bleach: Sennen Kessen-hen`
 var alttitle = `千年血戦篇`
 var description = `Arco final de Bleach.`
-var banner = "https://www.animeunited.com.br/oomtumtu/2022/10/Fepy7SKXEAA32c3.jpg"
+var banner = "http://www.otakustation.cf/image/bleach-sennen-banner.webp"
 var temp = "1 Temporada"
 var time = "~24 Min"
 var release = "2004"

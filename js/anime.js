@@ -23,7 +23,7 @@ document.all[0].innerHTML = `
             <div class="details" id="details">
                 <div class="searchtext" style="background: none;">
                     <div class="searchp" onclick="searchbutton()">
-                        <img src="https://res.cloudinary.com/otakustation/image/upload/v1628985623/search-icon.png">
+                        <img src="http://www.otakustation.cf/image/search-icon.png">
                     </div>
                     <form class="searchinputdiv" method="get" action="/search" id="header-search">
                         <input type="text" name="name" id="searchfor" class="searchby" placeholder="Buscar..." autocomplete="off">
@@ -53,7 +53,7 @@ document.all[0].innerHTML = `
                     </div>
                     <div class="InitPlay">
                         <button></button>
-                        <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
+                        <img src="http://www.otakustation.cf/image/play.png">
                     </div>
                 <div></div>
                 <div class="unset">

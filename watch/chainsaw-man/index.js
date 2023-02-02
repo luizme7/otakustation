@@ -1,7 +1,7 @@
 var title = `Chainsaw Man`
 var alttitle = `チ ェ ン ソ ー マ ン`
 var description = `Denji tem um sonho simples - viver uma vida feliz e pacífica, passando um tempo com uma garota de quem gosta. Isso está muito longe da realidade, no entanto, já que Denji é forçado pela yakuza a matar demônios para pagar suas dívidas esmagadoras. Usando seu demônio de estimação Pochita como arma, ele está pronto para fazer qualquer coisa por um pouco de dinheiro.`
-var banner = "https://criticalhits.com.br/wp-content/uploads/2021/06/9p5rt2lux6j51-910x604.jpg"
+var banner = "http://www.otakustation.cf/image/chainsaw-man-banner.jpg"
 var temp = "1 Temporada"
 var release = "2022"
 var time = "~24 Min"

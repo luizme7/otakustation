@@ -158,7 +158,7 @@ function desenhar(){
                    </label>
                    <div class="InitPlay">
                        <button onclick="document.location.href='${anime.url}'">
-                           <img src="https://cdn0.iconfinder.com/data/icons/google-material-design-3-0/48/ic_play_circle_filled_white_48px-512.png">
+                           <img src="http://www.otakustation.cf/image/play.png">
                        </button>
                    </div>
                <div></div>
