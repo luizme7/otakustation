@@ -79,8 +79,10 @@
 			</div>
 			<div id="page-count-container">Page <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
 		</div>
-        <div id="page">
-		    <canvas class="pdf-page" id="pdf-canvas1" width="600"></canvas>
+        <div id="pdf">
+            <div id="page">
+                <canvas class="pdf-page" id="pdf-canvas1" width="600"></canvas>
+            </div>
         </div>
 		<div id="page-loader">loading</div>
 	</div>
@@ -186,8 +188,8 @@ async function showPage(page_no) {
     if(_CURRENT_PAGE != 2)
         var last = document.getElementById("page");
         var clone = last.cloneNode(true)
-        clone.firstChild.id = "pdf-canvas"+Number(_CURRENT_PAGE)+1
-        document.getElementById("pdf-contents").appendChild(clone);
+        clone.getElementById("pdf-canvas"+_CURRENT_PAGE).id = "pdf-canvas"+Number(_CURRENT_PAGE)+1
+        document.getElementById("pdf").appendChild(clone);
         showPage(2)
 }
 
