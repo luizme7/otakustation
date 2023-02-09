@@ -6,19 +6,13 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.2.228/pdf.min.js"></script>
 <style type="text/css">
 
-#show-pdf-button {
-	width: 150px;
-	display: block;
-	margin: 20px auto;
-}
-
 #file-to-upload {
 	display: none;
 }
 
 #pdf-main-container {
-	width: 400px;
-	margin: 20px auto;
+	width: 100%;
+	margin: 0 auto;
 }
 
 #pdf-loader {
@@ -58,6 +52,7 @@
 #pdf-canvas {
 	border: 1px solid rgba(0,0,0,0.2);
 	box-sizing: border-box;
+    margin: 0 auto;
 }
 
 #page-loader {
@@ -75,7 +70,7 @@
 <body>
 
 <div id="pdf-main-container">
-	<div id="pdf-loader">...</div>
+	<div id="pdf-loader">loading</div>
 	<div id="pdf-contents">
 		<div id="pdf-meta">
 			<div id="pdf-buttons">
@@ -84,8 +79,13 @@
 			</div>
 			<div id="page-count-container">Page <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
 		</div>
-		<canvas id="pdf-canvas" width="400"></canvas>
-		<div id="page-loader">...</div>
+        <div id="page">
+		    <canvas id="pdf-canvas1" width="600"></canvas>
+        </div>
+        <div id="page">
+		    <canvas id="pdf-canvas2" width="600"></canvas>
+        </div>
+		<div id="page-loader">loading</div>
 	</div>
 </div>
 
@@ -95,7 +95,7 @@ var _PDF_DOC,
     _CURRENT_PAGE,
     _TOTAL_PAGES,
     _PAGE_RENDERING_IN_PROGRESS = 0,
-    _CANVAS = document.querySelector('#pdf-canvas');
+    _CANVAS = document.querySelector('#pdf-canvas1');
 
 // initialize and load the PDF
 async function showPDF(pdf_url) {
@@ -131,7 +131,7 @@ async function showPage(page_no) {
     document.querySelector("#pdf-prev").disabled = true;
 
     // while page is being rendered hide the canvas and show a loading message
-    document.querySelector("#pdf-canvas").style.display = 'none';
+    document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'none';
     document.querySelector("#page-loader").style.display = 'block';
 
     // update current page
@@ -140,6 +140,7 @@ async function showPage(page_no) {
     // get handle of page
     try {
         var page = await _PDF_DOC.getPage(page_no);
+        _CANVAS = document.querySelector("#pdf-canvas"+_CURRENT_PAGE)
     }
     catch(error) {
         alert(error.message);
@@ -182,7 +183,7 @@ async function showPage(page_no) {
     document.querySelector("#pdf-prev").disabled = false;
 
     // show the canvas and hide the page loader
-    document.querySelector("#pdf-canvas").style.display = 'block';
+    document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'block';
     document.querySelector("#page-loader").style.display = 'none';
 }
 
