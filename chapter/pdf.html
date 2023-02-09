@@ -49,7 +49,7 @@
 	display: inline;
 }
 
-#pdf-canvas {
+.pdf-page {
 	border: 1px solid rgba(0,0,0,0.2);
 	box-sizing: border-box;
     margin: 0 auto;
@@ -80,10 +80,7 @@
 			<div id="page-count-container">Page <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
 		</div>
         <div id="page">
-		    <canvas id="pdf-canvas1" width="600"></canvas>
-        </div>
-        <div id="page">
-		    <canvas id="pdf-canvas2" width="600"></canvas>
+		    <canvas class="pdf-page" id="pdf-canvas1" width="600"></canvas>
         </div>
 		<div id="page-loader">loading</div>
 	</div>
@@ -140,6 +137,11 @@ async function showPage(page_no) {
     // get handle of page
     try {
         var page = await _PDF_DOC.getPage(page_no);
+        if(!document.getElementById("pdf-canvas"+_CURRENT_PAGE))
+            var last = document.getElementById("page").lastChild;
+            var clone = last.cloneNode(true);
+            clone.firstChild.setAttribute("id", "pdf-canvas"+_CURRENT_PAGE)
+            document.getElementById("pdf-contents").appendChild(clone);
         _CANVAS = document.querySelector("#pdf-canvas"+_CURRENT_PAGE)
     }
     catch(error) {
