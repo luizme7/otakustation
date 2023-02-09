@@ -128,7 +128,6 @@ async function showPage(page_no) {
     document.querySelector("#pdf-prev").disabled = true;
 
     // while page is being rendered hide the canvas and show a loading message
-    document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'none';
     document.querySelector("#page-loader").style.display = 'block';
 
     // update current page
@@ -139,7 +138,7 @@ async function showPage(page_no) {
         var page = await _PDF_DOC.getPage(page_no);
         if(!document.getElementById("pdf-canvas"+_CURRENT_PAGE))
             var last = document.getElementById("page").lastChild;
-            var clone = last.cloneNode(true);
+            var clone = last.cloneNode(true)
             clone.firstChild.setAttribute("id", "pdf-canvas"+_CURRENT_PAGE)
             document.getElementById("pdf-contents").appendChild(clone);
         _CANVAS = document.querySelector("#pdf-canvas"+_CURRENT_PAGE)
@@ -148,6 +147,8 @@ async function showPage(page_no) {
         alert(error.message);
     }
 
+    document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'none';
+    
     // original width of the pdf page at scale 1
     var pdf_original_width = page.getViewport(1).width;
     
