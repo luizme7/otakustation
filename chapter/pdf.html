@@ -74,10 +74,8 @@
 
 <body>
 
-<button id="show-pdf-button">Show PDF</button> 
-
 <div id="pdf-main-container">
-	<div id="pdf-loader">Loading document ...</div>
+	<div id="pdf-loader">...</div>
 	<div id="pdf-contents">
 		<div id="pdf-meta">
 			<div id="pdf-buttons">
@@ -87,7 +85,7 @@
 			<div id="page-count-container">Page <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
 		</div>
 		<canvas id="pdf-canvas" width="400"></canvas>
-		<div id="page-loader">Loading page ...</div>
+		<div id="page-loader">...</div>
 	</div>
 </div>
 
@@ -188,11 +186,7 @@ async function showPage(page_no) {
     document.querySelector("#page-loader").style.display = 'none';
 }
 
-// click on "Show PDF" buuton
-document.querySelector("#show-pdf-button").addEventListener('click', function() {
-    this.style.display = 'none';
-    showPDF('teste.pdf');
-});
+showPDF('teste.pdf');
 
 // click on the "Previous" page button
 document.querySelector("#pdf-prev").addEventListener('click', function() {
