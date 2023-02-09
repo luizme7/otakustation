@@ -119,8 +119,8 @@ async function showPage(page_no) {
     _CURRENT_PAGE = page_no;
 
     // disable Previous & Next buttons while page is being loaded
-    document.querySelector("#pdf-next").disabled = true;
-    document.querySelector("#pdf-prev").disabled = true;
+    //document.querySelector("#pdf-next").disabled = true;
+    //document.querySelector("#pdf-prev").disabled = true;
 
     // while page is being rendered hide the canvas and show a loading message
     document.querySelector("#page-loader").style.display = 'block';
@@ -172,8 +172,8 @@ async function showPage(page_no) {
     _PAGE_RENDERING_IN_PROGRESS = 0;
 
     // re-enable Previous & Next buttons
-    document.querySelector("#pdf-next").disabled = false;
-    document.querySelector("#pdf-prev").disabled = false;
+    //document.querySelector("#pdf-next").disabled = false;
+    //document.querySelector("#pdf-prev").disabled = false;
 
     // show the canvas and hide the page loader
     document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'block';
