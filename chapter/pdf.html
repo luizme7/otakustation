@@ -185,12 +185,12 @@ async function showPage(page_no) {
     // show the canvas and hide the page loader
     document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'block';
     document.querySelector("#page-loader").style.display = 'none';
-    if(_CURRENT_PAGE != 2)
+    if(_CURRENT_PAGE != 1)
         var last = document.getElementById("page");
         var clone = last.cloneNode(true)
         var c = document.getElementById("pdf").appendChild(clone);
         c.getElementsByTagName("canvas")[0].id = "pdf-canvas"+Number(_CURRENT_PAGE+1)
-        showPage(2)
+        showPage(_CURRENT_PAGE+1)
 }
 
 showPDF('teste.pdf');
