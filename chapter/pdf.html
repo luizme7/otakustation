@@ -136,12 +136,6 @@ async function showPage(page_no) {
     // get handle of page
     try {
         var page = await _PDF_DOC.getPage(page_no);
-        if(!document.getElementById("pdf-canvas"+_CURRENT_PAGE)){
-            var last = document.getElementById("page");
-            var clone = last.cloneNode(true)
-            console.log(clone.firstChild.id)
-            document.getElementById("pdf-contents").appendChild(clone);
-        }
         _CANVAS = document.querySelector("#pdf-canvas"+_CURRENT_PAGE)
     }
     catch(error) {
@@ -190,6 +184,10 @@ async function showPage(page_no) {
     document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'block';
     document.querySelector("#page-loader").style.display = 'none';
     if(_CURRENT_PAGE != 2)
+        var last = document.getElementById("page");
+        var clone = last.cloneNode(true)
+        clone.firstChild.id = "pdf-canvas"+Number(_CURRENT_PAGE)+1
+        document.getElementById("pdf-contents").appendChild(clone);
         showPage(2)
 }
 
