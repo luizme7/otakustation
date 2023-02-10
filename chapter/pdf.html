@@ -49,7 +49,9 @@
 	border: 1px solid rgba(0,0,0,0.2);
 	box-sizing: border-box;
     margin: 0 auto;
-    width: 90%;
+    width: auto;
+    max-width: 100%;
+    max-height: 100%;
 }
 
 #page-loader {
@@ -166,7 +168,7 @@ async function showPage(page_no) {
         await page.render(render_context);
     }
     catch(error) {
-        console.alert(error.message);
+        console.log(error.message);
     }
 
     _PAGE_RENDERING_IN_PROGRESS = 0;
@@ -179,11 +181,13 @@ async function showPage(page_no) {
     document.querySelector("#pdf-canvas"+_CURRENT_PAGE).style.display = 'block';
     document.querySelector("#page-loader").style.display = 'none';
     
-    var last = document.getElementById("page");
-    var clone = last.cloneNode(true)
-    var c = document.getElementById("pdf").appendChild(clone);
-    c.getElementsByTagName("canvas")[0].id = "pdf-canvas"+Number(_CURRENT_PAGE+1)
-    showPage(_CURRENT_PAGE+1)
+    if(_CURRENT_PAGE != _TOTAL_PAGES) {
+        var last = document.getElementById("page");
+        var clone = last.cloneNode(true)
+        var c = document.getElementById("pdf").appendChild(clone);
+        c.getElementsByTagName("canvas")[0].id = "pdf-canvas"+Number(_CURRENT_PAGE+1)
+        showPage(_CURRENT_PAGE+1)
+    }
 }
 
 showPDF('teste.pdf');
