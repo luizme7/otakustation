@@ -1,89 +1,87 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.2.228/pdf.min.js"></script>
-<style type="text/css">
+document.all[0].innerHTML = `
+    <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.2.228/pdf.min.js"></script>
+    <style type="text/css">
 
-#file-to-upload {
-	display: none;
-}
+    #file-to-upload {
+        display: none;
+    }
 
-#pdf-main-container {
-	width: 100%;
-	margin: 0 auto;
-}
+    #pdf-main-container {
+        width: 100%;
+        margin: 0 auto;
+    }
 
-#pdf-loader {
-	display: none;
-	text-align: center;
-	color: #999999;
-	font-size: 13px;
-	line-height: 100px;
-	height: 100px;
-}
+    #pdf-loader {
+        display: none;
+        text-align: center;
+        color: #999999;
+        font-size: 13px;
+        line-height: 100px;
+        height: 100px;
+    }
 
-#pdf-contents {
-	display: none;
-}
+    #pdf-contents {
+        display: none;
+    }
 
-#pdf-meta {
-	overflow: hidden;
-	margin: 0 0 20px 0;
-}
+    #pdf-meta {
+        overflow: hidden;
+        margin: 0 0 20px 0;
+    }
 
-#page-count-container {
-	float: right;
-}
+    #page-count-container {
+        float: right;
+    }
 
-#pdf-current-page {
-	display: inline;
-}
+    #pdf-current-page {
+        display: inline;
+    }
 
-#pdf-total-pages {
-	display: inline;
-}
+    #pdf-total-pages {
+        display: inline;
+    }
 
-.pdf-page {
-	border: 1px solid rgba(0,0,0,0.2);
-	box-sizing: border-box;
-    margin: 0 auto;
-    width: auto;
-    max-width: 100%;
-    max-height: 100%;
-}
+    .pdf-page {
+        border: 1px solid rgba(0,0,0,0.2);
+        box-sizing: border-box;
+        margin: 0 auto;
+        width: auto;
+        max-width: 100%;
+        max-height: 100%;
+    }
 
-#page-loader {
-	height: 100px;
-	line-height: 100px;
-	text-align: center;
-	display: none;
-	color: #999999;
-	font-size: 13px;
-}
+    #page-loader {
+        height: 100px;
+        line-height: 100px;
+        text-align: center;
+        display: none;
+        color: #999999;
+        font-size: 13px;
+    }
 
-</style>
+    </style>
 </head>
 
 <body>
-
-<div id="pdf-main-container">
-	<div id="pdf-loader">loading</div>
-	<div id="pdf-contents">
-		<div id="pdf-meta">
-			<div id="page-count-container">Loaded <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
-		</div>
-        <div id="pdf">
-            <div id="page">
-                <canvas class="pdf-page" id="pdf-canvas1" width="600"></canvas>
+    <div id="pdf-main-container">
+        <div id="pdf-loader">loading</div>
+        <div id="pdf-contents">
+            <div id="pdf-meta">
+                <div id="page-count-container">Loaded <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
             </div>
+            <div id="pdf">
+                <div id="page">
+                    <canvas class="pdf-page" id="pdf-canvas1" width="600"></canvas>
+                </div>
+            </div>
+            <div id="page-loader">loading</div>
         </div>
-		<div id="page-loader">loading</div>
-	</div>
-</div>
-
-<script>
+    </div>
+</body>
+`
 
 var _PDF_DOC,
     _CURRENT_PAGE,
@@ -190,12 +188,12 @@ async function showPage(page_no) {
     }
 }
 
-showPDF('teste.pdf');
+showPDF(chapter);
 
 // click on the "Previous" page button
 //document.querySelector("#pdf-prev").addEventListener('click', function() {
     //if(_CURRENT_PAGE != 1)
-       // showPage(--_CURRENT_PAGE);
+    // showPage(--_CURRENT_PAGE);
 //});
 
 // click on the "Next" page button
@@ -203,8 +201,3 @@ showPDF('teste.pdf');
     //if(_CURRENT_PAGE != _TOTAL_PAGES)
         //showPage(++_CURRENT_PAGE);
 //});
-
-</script>
-
-</body>
-</html>

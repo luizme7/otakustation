@@ -640,7 +640,6 @@ a, div, button {
 }
 
 .playerselect {
-  padding-bottom: calc(1vh + 1vw);
   background: #17191c;
   position: relative;
   width: 100%;
@@ -666,7 +665,6 @@ a, div, button {
   text-align: center;
   background: #17191c;
   margin: 0 auto;
-  margin-bottom: calc(2vh + 2vw);
 }
 
 .playertitle {

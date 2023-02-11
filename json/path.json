@@ -1,36 +1,6 @@
 {
     "animes":[
-        {"url":"berserk"},
-        {"url":"bleach"},
-        {"url":"bleach-sennen-kessen-hen"},
-        {"url":"blue-lock"},
-        {"url":"bocchi-the-rock"},
-        {"url":"boku-no-hero-academia"},
-        {"url":"chainsaw-man"},
-        {"url":"cowboy-bebop"},
-        {"url":"fumetsu-no-anata-e"},
-        {"url":"hoshi-no-samidare"},
-        {"url":"kubo-san-wa-mob-wo-yurusanai"},
-        {"url":"mairimashita-iruma-kun"},
-        {"url":"mashle"},
-        {"url":"mato-seihei-no-slave"},
-        {"url":"mob-psycho-100"},
-        {"url":"naruto"},
-        {"url":"naruto-shippuden"},
-        {"url":"neon-genesis-evangelion"},
-        {"url":"one-piece"},
-        {"url":"ooyukiumi-no-kaina"},
-        {"url":"oshi-no-ko"},
-        {"url":"otonari-no-tenshi-sama"},
-        {"url":"renai-flops"},
-        {"url":"saint-seiya"},
-        {"url":"shinmai-renkinjutsushi-no-tenpo-keiei"},
-        {"url":"shinobi-no-ittoki"},
-        {"url":"solo-leveling"},
-        {"url":"spy-classroom"},
-        {"url":"spy-x-family"},
-        {"url":"uzaki-chan-wa-asobitai"},
-        {"url":"yu-yu-hakusho"}
+        {"url":"berserk"}
     ],
-    "count":30
+    "count":0
 }

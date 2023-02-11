@@ -1,0 +1,1 @@
+var chapter = "https://ver.otakustation.cf/chapter/teste.pdf"

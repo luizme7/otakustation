@@ -220,3 +220,12 @@ construct(function () {
 }, ep_value);
 
 document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
+
+setInterval(function() {
+    if (sep_ != selected_ep) {
+        document.getElementById("ep_"+sep_).className = "playerep"
+        document.getElementById("ep_"+selected_ep).className = "playerep epselected"
+        sep_ = selected_ep
+        document.location.href = "https://ver.otakustation.cf/chapter/"+cap+"/"+sep_
+    }
+}, 10)
