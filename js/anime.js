@@ -223,7 +223,9 @@ document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0]
 
 setInterval(function() {
     if (sep_ != selected_ep) {
-        document.getElementById("ep_"+sep_).className = "playerep"
+        if (sep_ != "0") {
+            document.getElementById("ep_"+sep_).className = "playerep"
+        }
         document.getElementById("ep_"+selected_ep).className = "playerep epselected"
         sep_ = selected_ep
         document.location.href = "https://ver.otakustation.cf/chapter/"+cap+"/"+sep_
