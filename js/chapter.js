@@ -2,7 +2,6 @@ document.all[0].innerHTML = `
     <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.2.228/pdf.min.js"></script>
     <style type="text/css">
 
     #file-to-upload {
@@ -188,7 +187,7 @@ async function showPage(page_no) {
     }
 }
 
-showPDF("https://ver.otakustation.cf/chapter/teste.pdf");
+showPDF(chapter);
 
 // click on the "Previous" page button
 //document.querySelector("#pdf-prev").addEventListener('click', function() {
