@@ -131,21 +131,10 @@ document.all[0].innerHTML = `
         </div>
     <div class="playerselect" id="playerselect" onclick="this.style.display" style="display: none;">
         <div class="playerdiv">
-            <div class="playertype">
+            <div class="playertype" id="playertype">
                 <label class="playertitle">
                     <strong>Leitura do Capítulo:</strong>
                 </label>
-            </div>
-            
-            <div class="playerview" id="episodes_play">
-                <button class="playerep epselected" id="ep_1" onclick="selected_ep='1'">
-                    <label class="playervtitle">
-                        <strong>Teste</strong>
-                    </label>
-                    <label class="playervtext">
-                        <strong>Capítulo 1</strong>
-                    </label>
-                </button>
             </div>
         </div>
     </div>
@@ -216,7 +205,7 @@ function openframe(){
 //}
 
 var ep_value = Number(episode.split(" ")[0]) - 1
-var i = 1
+var i = 0
 
 function construct(func, times) {
     if (ep_value != 0) {
@@ -227,7 +216,7 @@ function construct(func, times) {
 
 construct(function () {
     i = i + 1
-    document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Titulo</strong></label><label class="playervtext"><strong>Capítulo ${i}</strong></label></button>`
+    document.getElementById("playertype").innerHTML = document.getElementById("playertype").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Titulo</strong></label><label class="playervtext"><strong>Capítulo ${i}</strong></label></button>`
 }, ep_value);
 
 document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
