@@ -143,8 +143,8 @@ document.all[0].innerHTML = `
     </body>
     `
 
-var selected_ep = "1"
-var sep_ = "1"
+var selected_ep = "0"
+var sep_ = "0"
 var sb = false;
 function searchbutton(){
     if(sb == false){
