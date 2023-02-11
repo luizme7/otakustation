@@ -188,7 +188,7 @@ async function showPage(page_no) {
     }
 }
 
-showPDF(chapter);
+showPDF("https://ver.otakustation.cf/chapter/teste.pdf");
 
 // click on the "Previous" page button
 //document.querySelector("#pdf-prev").addEventListener('click', function() {
