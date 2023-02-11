@@ -188,7 +188,6 @@ document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
-document.getElementById('auto').getElementsByTagName("strong")[1].innerText = episode.split(" ")[0]+" Capítulo(s)"
 if (typeof nodubled === 'undefined' || nodubled === null) {
     document.getElementById('noveltype').innerHTML = "Mangá";
 } else {
