@@ -73,7 +73,7 @@ document.all[0].innerHTML = `
                     <div class="infos">
                         <div class="wflex L1">
                             <label class="text topic absolute margin-left1vw">
-                                <strong>Estúdio:</strong>
+                                <strong>Editora:</strong>
                                 <label class="topic-text" id="studio1">
                                     
                                 </label>
@@ -82,16 +82,13 @@ document.all[0].innerHTML = `
                                 </label>
                             </label>
                             <label class="text topic absolute margin-left35P">
-                                <strong>Áudio:</strong>
-                                <label class="topic-text">
-                                    Legendado
-                                </label>
-                                <label class="topic-text" id="dubled">
-                                    
+                                <strong>Tipo:</strong>
+                                <label class="topic-text" id="noveltype">
+                                    Mangá
                                 </label>
                             </label>
                             <label class="text topic margin-left70P">
-                                <strong>Episódios:</strong>
+                                <strong>Capítulos:</strong>
                                 <label class="topic-text" id="episode">
                                     
                                 </label>
@@ -102,13 +99,13 @@ document.all[0].innerHTML = `
                         </div>
                         <div class="wflex L2">
                             <label class="text topic absolute margin-left1vw">
-                                <strong>Status do Anime:</strong>
+                                <strong>Status da Obra:</strong>
                                 <label class="topic-text" id="animestatus">
                                     
                                 </label>
                             </label>
                             <label class="text topic absolute margin-left35P">
-                                <strong>Dia de Exibição:</strong>
+                                <strong>Dia de Publicação:</strong>
                                 <label class="topic-text" id="day">
                                     
                                 </label>
@@ -133,39 +130,20 @@ document.all[0].innerHTML = `
             </div>
         </div>
     <div class="playerselect" id="playerselect" onclick="this.style.display" style="display: none;">
-        <div class="playerdiv" style="display: block;height: calc(5.1vh + 5.1vw);">
+        <div class="playerdiv">
             <div class="playertype">
                 <label class="playertitle">
-                    <strong>Player:</strong>
+                    <strong>Leitura do Capítulo:</strong>
                 </label>
             </div>
             
-            <div class="playerview">
-                <button class="playerep" id="auto" onclick="#">
-                    <label class="playervtitle">
-                        <strong>Automático</strong>
-                    </label>
-                    <label class="playervtext">
-                        <strong>999 Episódios</strong>
-                    </label>
-                </button>
-            </div>
-        </div>
-        
-        <div class="playerdiv" style="height: calc(30vh + 30vw);">
-            <div class="playertype">
-                <label class="playertitle">
-                    <strong>Episódio:</strong>
-                </label>
-            </div>
-            
-            <div class="playerview" id="episodes_play" style="height: calc(28vh + 28vw);">
+            <div class="playerview" id="episodes_play">
                 <button class="playerep epselected" id="ep_1" onclick="selected_ep='1'">
                     <label class="playervtitle">
-                        <strong>Reproduzir</strong>
+                        <strong>Teste</strong>
                     </label>
                     <label class="playervtext">
-                        <strong>Episódio 1</strong>
+                        <strong>Capítulo 1</strong>
                     </label>
                 </button>
             </div>
@@ -210,11 +188,11 @@ document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].id = "infob b"+age;
-document.getElementById('auto').getElementsByTagName("strong")[1].innerText = episode.split(" ")[0]+" Episódio(s)"
+document.getElementById('auto').getElementsByTagName("strong")[1].innerText = episode.split(" ")[0]+" Capítulo(s)"
 if (typeof nodubled === 'undefined' || nodubled === null) {
-    document.getElementById('dubled').innerHTML = "Dublado";
+    document.getElementById('noveltype').innerHTML = "Mangá";
 } else {
-    document.getElementById('dubled').innerHTML = "";
+    document.getElementById('noveltype').innerHTML = "Light Novel";
 }
 function openframe(){
     if(document.getElementById('playerselect').style.display==""){
@@ -250,97 +228,7 @@ function construct(func, times) {
 
 construct(function () {
     i = i + 1
-    document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Reproduzir</strong></label><label class="playervtext"><strong>Episódio ${i}</strong></label></button>`
+    document.getElementById("episodes_play").innerHTML = document.getElementById("episodes_play").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Titulo</strong></label><label class="playervtext"><strong>Capítulo ${i}</strong></label></button>`
 }, ep_value);
 
-var mega = true
-var drive = true
-var p1 = true
-var p2 = true
-var p3 = true
-
-if (typeof mp === 'undefined' || mp === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    mega = null
-}
-
-if (typeof dp === 'undefined' || dp === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    drive = null
-}
-
-if (typeof crunchy === 'undefined' || crunchy === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    p3 = null
-}
-
-if (typeof nativop === 'undefined' || nativop === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    p2 = null
-}
-
-if (typeof mainepm === 'undefined' || mainepm === null) {
-    document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
-    p1 = null
-}
-
-setInterval(function() {
-    if (sep_ != selected_ep) {
-        document.getElementById("ep_"+sep_).className = "playerep"
-        document.getElementById("ep_"+selected_ep).className = "playerep epselected"
-        sep_ = selected_ep
-    }
-    var ep_k = false
-    var m_k = false
-    var mp_k = false
-    var dp_k = false
-    var p2_k = false
-    if (mega != null) {
-        for (var key in mp["ep"]) {
-            var k = mp["ep"][key].ep
-            if (k.split("=")[0] == selected_ep) {
-                mp_k = "id="+(k.split("=")[1])
-            }
-        }
-    }
-    if (drive != null) {
-        for (var key in dp["ep"]) {
-            var k = dp["ep"][key].ep
-            if (k.split("=")[0] == selected_ep) {
-                dp_k = "id="+(k.split("=")[1])
-            }
-        }
-    }
-    if (p1 != null) {
-        if (mainepm["allep"]) {
-            m_k = true
-        }
-        for (var key in mainepm["ep"]) {
-            if (key[0] == selected_ep) {
-                ep_k = true
-            }
-        }
-    }
-    if (p2 != null) {
-        for (var key in nativop["ep"]) {
-            if (key[0] == selected_ep) {
-                p2_k = true
-            }
-        }
-    }
-    if (drive != null & dp_k != false) {
-        document.getElementById('auto').setAttribute("onclick", "window.open('"+dp.url+dp_k+"', 'watch', 'fullscreen').focus()");
-    } else if (mega != null & mp_k != false) {
-        document.getElementById('auto').setAttribute("onclick", "window.open('"+mp.url+mp_k+"', 'watch', 'fullscreen').focus()");
-    } else if (p1 != null & (ep_k == true || m_k == true)) {
-        var epurl = Number(selected_ep)
-        if (epurl < 10) {epurl = "0"+epurl}
-        document.getElementById('auto').setAttribute("onclick", "window.open('"+mainepm.url+epurl+"', 'watch', 'fullscreen').focus()");
-    } else if (p2 != null & p2_k == true) {
-        document.getElementById('auto').setAttribute("onclick", "window.open('"+nativop.url+"', 'watch', 'fullscreen').focus()");
-    } else if (p3 != null) {
-        document.getElementById('auto').setAttribute("onclick", "window.open('"+crunchy+"', 'watch', 'fullscreen').focus()");
-    } else {
-        document.getElementById('auto').setAttribute("onclick", "alert('Episódio não computado, tente novamente mais tarde!')");
-    }
-}, 10)
+document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
