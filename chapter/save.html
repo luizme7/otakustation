@@ -1,0 +1,145 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <style>
+        body {
+            padding: 0 20px;
+            text-align: center;
+        }
+        
+        .chapter {
+            margin-top: 1vh;
+        }
+
+        .gallery .page {
+            padding-inline-start: 0px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .uploadBtn img {
+            position: relative;
+            width: 100%;
+            height: auto;
+        }
+        
+        li.uploadBtn img[src=""] {
+            display: none;
+        }
+        
+        li.uploadBtn {
+            width: 80%;
+            height: auto;
+            position: relative;
+            background: #f7f8f8;
+            display: block;
+            margin: 0 auto;
+            border: 1px solid rgba(0,0,0,0.2);
+            box-sizing: border-box;
+            max-width: 100%;
+        }
+
+        .uploadBtn.add {
+            width: 100px;
+            height: 100px;
+        }
+        
+        .uploadBtn input[type="file"] {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        a.removePic {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            z-index: 999;
+            font-size: 18px;
+            color: #000;
+            display: none;
+        }
+        
+        li.uploadBtn.add:before {
+            content: '+';
+            position: absolute;
+            font-size: 28px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="chapter">
+        <div class="result">
+            <div id='upload'>
+                <ul class="gallery">
+                    <li class="uploadBtn add">
+                        <img class="img" src>
+                        <input type="file" multiple="multiple">
+                        <a href="#" class="removePic">X</a>
+                    </li>
+                </ul>
+                <ul id="page">
+                    
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script>
+    var count = 0;
+    document.addEventListener('change', function(e) {
+        var ele = e.target;
+        if ($(e.target).is('input[type="file"]')) {
+            var files = e.target.files;
+            for (var i = 0; i < files.length; i++) {
+                var file = files[i];
+                if (file.type.match('image')) {
+                    var picreader = new FileReader();
+                    picreader.addEventListener("load", function(event) {
+                        var picture = event.target;
+                        showPreview(picture.result, ele);
+                    });
+                    picreader.readAsDataURL(file);
+                }
+            }
+        } else {
+            console.log('not file');
+        }
+    }, true);
+    var count = 1;
+
+    function showPreview(pic, ele) {
+        ele.value = ""
+        if ($('.uploadBtn').length < 5) {
+            document.getElementById("page").innerHTML = document.getElementById("page").innerHTML + `<li class="uploadBtn"><img class="img" src="${pic}"><input type="file"><a href="#" class="removePic" style="display: block;">X</a></li>`;
+            count = 1;
+        } else {
+            return false;
+        }
+    }
+    $('body').on('click', '.removePic', function() {
+        $(this).parents('.uploadBtn').remove();
+        if ($('.uploadBtn.add').length) {
+            return false;
+        } else {
+            $('.gallery').append(' <li class="uploadBtn add"><img class="img" src><input type="file"><a href="#" class="removePic">X</a></li>');
+        }
+
+    });
+</script>
+
+</html>
