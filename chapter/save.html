@@ -124,12 +124,8 @@
 
     function showPreview(pic, ele) {
         ele.value = ""
-        if ($('.uploadBtn').length < 5) {
-            document.getElementById("page").innerHTML = document.getElementById("page").innerHTML + `<li class="uploadBtn"><img class="img" src="${pic}"><input type="file"><a href="#" class="removePic" style="display: block;">X</a></li>`;
-            count = 1;
-        } else {
-            return false;
-        }
+        document.getElementById("page").innerHTML = document.getElementById("page").innerHTML + `<li class="uploadBtn"><img class="img" src="${pic}"><input type="file"><a href="#" class="removePic" style="display: block;">X</a></li>`;
+        count = 1;
     }
     $('body').on('click', '.removePic', function() {
         $(this).parents('.uploadBtn').remove();

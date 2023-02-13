@@ -1,6 +1,7 @@
 {
     "animes":[
-        {"url":"berserk"}
+        {"url":"berserk"},
+        {"url":"enen-no-shoubotai"}
     ],
-    "count":0
+    "count":1
 }
