@@ -220,7 +220,7 @@ construct(function () {
     if(caps["cap"+i] != nil){
         title = caps["cap"+i]
     }
-    document.getElementById("playertype").innerHTML = document.getElementById("playertype").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>Titulo</strong></label><label class="playervtext"><strong>Capítulo ${i}</strong></label></button>`
+    document.getElementById("playertype").innerHTML = document.getElementById("playertype").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>${title}</strong></label><label class="playervtext"><strong>Capítulo ${i}</strong></label></button>`
 }, ep_value);
 
 document.getElementsByClassName('InitPlay')[0].getElementsByTagName("button")[0].setAttribute("onclick", "openframe()");
