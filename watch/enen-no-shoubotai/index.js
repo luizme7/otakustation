@@ -17,5 +17,28 @@ var age = "14"
 var cap = "enen-no-shoubotai"
 var caps = {
     "cap1":"Shinra Kusakabe entra para a Brigada",
-    "cap2":"O Demônio, o Cavaleiro e a Bruxa"
+    "cap2":"O Demônio, o Cavaleiro e a Bruxa",
+    "cap3":"O Coração de Um Bombeiro",
+    "cap4":"O Suspeito Blasfemo",
+    "cap5":"O Torneio dos Bombeiros Novatos",
+    "cap6":"O Mal de Descobrir a Verdade",
+    "cap7":"O Demônio e o Joker",
+    "cap8":"Procurando pela Verdade",
+    "cap9":"O que a 8° Persegue",
+    "cap10":"O Indivíduo de Fogo com Consciência",
+    "cap11":"O Herói e a Princesa",
+    "cap12":"A 5° e a 8°",
+    "cap13":"Espera",
+    "cap14":"A Determinação da Donzela Sagrada",
+    "cap15":"A Guerra Começa",
+    "cap16":"A Derrota do Cavaleiro",
+    "cap17":"Shinra vs. Hibana",
+    "cap18":"O Confronto",
+    "cap19":"A Promessa de Hibana",
+    "cap20":"O Lugar onde Nascem as Chamas",
+    "cap21":"Ínicio da Investigação",
+    "cap22":"Plano de Infiltração no Primeiro Batalhão",
+    "cap23":"As Habilidades do Primeiro Batalhão",
+    "cap24":"Shinra vs. Burns",
+    "cap25":"Persiga o Inimigo!"
 }
