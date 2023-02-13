@@ -74,10 +74,10 @@ document.all[0].innerHTML = `
                         <div class="wflex L1">
                             <label class="text topic absolute margin-left1vw">
                                 <strong>Autores:</strong>
-                                <label class="topic-text" id="studio1">
+                                <label class="topic-text" id="author1">
                                     
                                 </label>
-                                <label class="topic-text" id="studio2">
+                                <label class="topic-text" id="author2">
                                     
                                 </label>
                             </label>
@@ -171,8 +171,8 @@ document.getElementById('animestatus').innerHTML = animestatus;
 document.getElementById('day').innerHTML = day;
 document.getElementById('daterelease1').innerHTML = daterelease1;
 document.getElementById('daterelease2').innerHTML = daterelease2;
-document.getElementById('studio1').innerHTML = studio1;
-document.getElementById('studio2').innerHTML = studio2;
+document.getElementById('author1').innerHTML = author1;
+document.getElementById('author2').innerHTML = author2;
 document.getElementById('sage').className = "s s"+age;
 document.getElementById('sage').getElementsByTagName("button")[0].innerText = age;
 document.getElementById('sage').getElementsByTagName("button")[0].className = "infob b"+age;
