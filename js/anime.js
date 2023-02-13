@@ -217,7 +217,7 @@ function construct(func, times) {
 construct(function () {
     i = i + 1
     var title = "Sem titulo"
-    if(caps["cap"+i] != nil){
+    if(caps["cap"+i] != null){
         title = caps["cap"+i]
     }
     document.getElementById("playertype").innerHTML = document.getElementById("playertype").innerHTML+`<button class="playerep" onclick="selected_ep='${i}'" id="ep_${i}"><label class="playervtitle"><strong>${title}</strong></label><label class="playervtext"><strong>Capítulo ${i}</strong></label></button>`
