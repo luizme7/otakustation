@@ -147,27 +147,66 @@
         }
         var element = document.getElementById("page");
         var numberOfChildren = element.getElementsByTagName('*').length
-        if (numberOfChildren > 0) {
-            document.getElementsByClassName("saveBtn")[0].style = "display: block;"
-        } else {
-            document.getElementsByClassName("saveBtn")[0].style = "display: none;"
-        }
     }, true);
     var count = 1;
+
+    function save() {
+        function uploadBlob() {
+            var blob = ""
+            var page = document.getElementsByClassName('img');
+            for (var i = 0; i < page.length; ++i) {
+                var item = page[i];
+                if (i > 1) {
+                blob = blob+"PAGEBR"+item.src
+                console.log("a")
+                } if( i == 1) {
+                blob = item.src
+                    console.log("b")
+                }
+            }
+            var reader = new FileReader();
+            //reader.readAsDataURL("blob:https://ver.otakustation.cf/0a6d8165-50d0-4f7d-be9e-9b75fd683d51"); 
+            //reader.onloadend = function() {
+                //var base64data = reader.result;                
+                //blob = base64data
+            //}
+            // Creating a new blob  
+            // Hostname and port of the local server
+            fetch('https://chapter.luizyt.repl.co/?manga=enen-no-shoubotai&chapter=1', {
+                // HTTP request type
+                method: "POST",
+                // Sending our blob with our request
+                body: blob
+            })
+            .then(response => alert('Foi feito o upload!'))
+            .catch(err => alert(err));
+        }
+    
+        uploadBlob()
+    }
 
     function showPreview(pic, ele) {
         ele.value = ""
         document.getElementById("page").innerHTML = document.getElementById("page").innerHTML + `<li class="uploadBtn"><img class="img" src="${pic}"><input type="file"><a href="#" class="removePic" style="display: block;">X</a></li>`;
         count = 1;
+        if (numberOfChildren > 0) {
+            document.getElementsByClassName("saveBtn")[0].style = "display: block;"
+        } else {
+            document.getElementsByClassName("saveBtn")[0].style = "display: none;"
+        }
     }
     $('body').on('click', '.removePic', function() {
         $(this).parents('.uploadBtn').remove();
+        if (numberOfChildren > 0) {
+            document.getElementsByClassName("saveBtn")[0].style = "display: block;"
+        } else {
+            document.getElementsByClassName("saveBtn")[0].style = "display: none;"
+        }
         if ($('.uploadBtn.add').length) {
             return false;
         } else {
             $('.gallery').append(' <li class="uploadBtn add"><img class="img" src><input type="file"><a href="#" class="removePic">X</a></li>');
         }
-
     });
 </script>
 
