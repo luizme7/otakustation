@@ -48,6 +48,7 @@ document.all[0].innerHTML = `
         box-sizing: border-box;
         margin: 0 auto;
         width: auto;
+        display: block;
         max-width: 100%;
         max-height: 100%;
     }
@@ -99,7 +100,7 @@ function load(){
     count.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=?`)
     server_count = count.children[0].innerText
 
-    for (let index = 0; index < server_count + 1; index++) {
+    for (let index = 0; index <= server_count; index++) {
         if(index > 0) {
             var page = document.createElement('div');
             page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${index}`)
@@ -110,9 +111,11 @@ function load(){
     }
 }
 
-document.onload = load()
+window.addEventListener("load", () => {
+    load()
+})
 
-async function show() {
+function show() {
     if (server_page > 1) {
         var last = document.getElementById("page");
         var clone = last.cloneNode(true);
