@@ -117,16 +117,20 @@ async function show() {
         var pimage = server.server_src
         fetch(server_src)
         .then(res => res.blob())
-        .then(pimage = res)
-        pimg.src = pimage
+        .then(res => {
+            pimage = res
+            pimg.src = pimage
+        })
     } else {
         document.querySelector("#pdf-contents").style.display = 'block';
         document.querySelector("#pdf-total-pages").innerHTML = server.server_count;
         var pimage = server.server_src
         fetch(server_src)
         .then(res => res.blob())
-        .then(pimage = res)
-        document.getElementById("pdf-canvas1").src = pimage;
+        .then(res => {
+            pimage = res
+            document.getElementById("pdf-canvas1").src = pimage;
+        })
     }
 }
 
