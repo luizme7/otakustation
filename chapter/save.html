@@ -145,8 +145,6 @@
         } else {
             console.log('not file');
         }
-        var element = document.getElementById("page");
-        var numberOfChildren = element.getElementsByTagName('*').length
     }, true);
     var count = 1;
 
@@ -189,6 +187,8 @@
         ele.value = ""
         document.getElementById("page").innerHTML = document.getElementById("page").innerHTML + `<li class="uploadBtn"><img class="img" src="${pic}"><input type="file"><a href="#" class="removePic" style="display: block;">X</a></li>`;
         count = 1;
+        var element = document.getElementById("page");
+        var numberOfChildren = element.getElementsByTagName('*').length
         if (numberOfChildren > 0) {
             document.getElementsByClassName("saveBtn")[0].style = "display: block;"
         } else {
@@ -197,6 +197,8 @@
     }
     $('body').on('click', '.removePic', function() {
         $(this).parents('.uploadBtn').remove();
+        var element = document.getElementById("page");
+        var numberOfChildren = element.getElementsByTagName('*').length
         if (numberOfChildren > 0) {
             document.getElementsByClassName("saveBtn")[0].style = "display: block;"
         } else {
