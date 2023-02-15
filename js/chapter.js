@@ -73,7 +73,7 @@ document.all[0].innerHTML = `
             </div>
             <div id="pdf">
                 <div id="page">
-                    <canvas class="pdf-page" id="pdf-canvas1" width="600"></canvas>
+                    <img class="pdf-page" id="pdf-canvas1"></img>
                 </div>
             </div>
             <div id="page-loader">loading</div>
@@ -82,7 +82,55 @@ document.all[0].innerHTML = `
 </body>
 `
 
-var _PDF_DOC,
+function get(url){
+    var xmlHttp = new XMLHttpRequest();
+    xmlHttp.open( "GET", url, false ); 
+    xmlHttp.send( null );
+    return xmlHttp.responseText;
+}
+
+var count = document.createElement('div');
+count.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=?`)
+
+var server,
+    server_count = count.children[0].innerText,
+    server_page,
+    server_src
+
+for (let index = 0; index < server.server_count; index++) {
+    if(index > 0) {
+        var page = document.createElement('div');
+        page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${index}`)
+        server.server_page = index
+        server.server_src = page.children[0].src
+        show()
+    }
+}
+
+async function show() {
+    if (server_page > 1) {
+        var last = document.getElementById("page");
+        var clone = last.cloneNode(true);
+        var c = document.getElementById("pdf").appendChild(clone);
+        var pimg = c.getElementsByTagName("img")[0]
+        pimg.id = "pdf-canvas"+Number(server_page +1);
+        var pimage = server.server_src
+        fetch(server_src)
+        .then(res => res.blob())
+        .then(pimage = res)
+        pimg.src = pimage
+    } else {
+        document.querySelector("#pdf-contents").style.display = 'block';
+        document.querySelector("#pdf-total-pages").innerHTML = server.server_count;
+        var pimage = server.server_src
+        fetch(server_src)
+        .then(res => res.blob())
+        .then(pimage = res)
+        document.getElementById("pdf-canvas1").src = pimage;
+    }
+}
+
+/*var _PDF_DOC,
     _CURRENT_PAGE,
     _TOTAL_PAGES,
     _PAGE_RENDERING_IN_PROGRESS = 0,
@@ -199,4 +247,4 @@ showPDF(chapter);
 //document.querySelector("#pdf-next").addEventListener('click', function() {
     //if(_CURRENT_PAGE != _TOTAL_PAGES)
         //showPage(++_CURRENT_PAGE);
-//});
+//});*/

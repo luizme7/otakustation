@@ -1,1 +1,1 @@
-var chapter = "https://ver.otakustation.cf/chapter/teste.pdf"
+var chapter = "enen-no-shoubotai"
