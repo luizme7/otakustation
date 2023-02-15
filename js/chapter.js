@@ -89,23 +89,28 @@ function get(url){
     return xmlHttp.responseText;
 }
 
-var count = document.createElement('div');
-count.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=?`)
-
 var server,
-    server_count = count.children[0].innerText,
+    server_count,
     server_page,
     server_src
 
-for (let index = 0; index < server_count; index++) {
-    if(index > 0) {
-        var page = document.createElement('div');
-        page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${index}`)
-        server_page = index
-        server_src = page.children[0].src
-        show()
+function load(){
+    var count = document.createElement('div');
+    count.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=?`)
+    server_count = count.children[0].innerText
+
+    for (let index = 0; index < server_count + 1; index++) {
+        if(index > 0) {
+            var page = document.createElement('div');
+            page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${index}`)
+            server_page = index
+            server_src = page.children[0].src
+            show()
+        }
     }
 }
+
+document.onload = load()
 
 async function show() {
     if (server_page > 1) {
@@ -118,7 +123,7 @@ async function show() {
         fetch(server_src)
         .then(res => res.blob())
         .then(res => {
-            pimage = res
+            pimage = URL.createObjectURL(res)
             pimg.src = pimage
         })
     } else {
@@ -128,7 +133,7 @@ async function show() {
         fetch(server_src)
         .then(res => res.blob())
         .then(res => {
-            pimage = res
+            pimage = URL.createObjectURL(res)
             document.getElementById("pdf-canvas1").src = pimage;
         })
     }
