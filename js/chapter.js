@@ -69,9 +69,6 @@ document.all[0].innerHTML = `
     <div id="pdf-main-container">
         <div id="pdf-loader">loading</div>
         <div id="pdf-contents">
-            <div id="pdf-meta">
-                <div id="page-count-container">Loaded <div id="pdf-current-page"></div> of <div id="pdf-total-pages"></div></div>
-            </div>
             <div id="pdf">
                 <div id="page">
                     <img class="pdf-page" id="pdf-canvas1"></img>
