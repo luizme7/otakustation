@@ -97,12 +97,12 @@ var server,
     server_page,
     server_src
 
-for (let index = 0; index < server.server_count; index++) {
+for (let index = 0; index < server_count; index++) {
     if(index > 0) {
         var page = document.createElement('div');
         page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${index}`)
-        server.server_page = index
-        server.server_src = page.children[0].src
+        server_page = index
+        server_src = page.children[0].src
         show()
     }
 }
@@ -114,7 +114,7 @@ async function show() {
         var c = document.getElementById("pdf").appendChild(clone);
         var pimg = c.getElementsByTagName("img")[0]
         pimg.id = "pdf-canvas"+Number(server_page +1);
-        var pimage = server.server_src
+        var pimage = server_src
         fetch(server_src)
         .then(res => res.blob())
         .then(res => {
@@ -123,8 +123,8 @@ async function show() {
         })
     } else {
         document.querySelector("#pdf-contents").style.display = 'block';
-        document.querySelector("#pdf-total-pages").innerHTML = server.server_count;
-        var pimage = server.server_src
+        document.querySelector("#pdf-total-pages").innerHTML = server_count;
+        var pimage = server_src
         fetch(server_src)
         .then(res => res.blob())
         .then(res => {
