@@ -115,7 +115,7 @@
                         <input type="file" multiple="multiple">
                         <a href="#" class="removePic">X</a>
                     </li>
-                    <button class="saveBtn">Save</button>
+                    <button class="saveBtn" onclick="save()">Save</button>
                 </ul>
                 <ul id="page">
                     
@@ -149,38 +149,37 @@
     var count = 1;
 
     function save() {
-        function uploadBlob() {
-            var blob = ""
-            var page = document.getElementsByClassName('img');
-            for (var i = 0; i < page.length; ++i) {
-                var item = page[i];
-                if (i > 1) {
+        document.getElementsByClassName("saveBtn")[0].style = "display: none;"
+        document.getElementsByClassName("gallery")[0].style = "display: none;"
+        var blob = ""
+        var page = document.getElementsByClassName('img');
+        for (var i = 0; i < page.length; ++i) {
+            var item = page[i];
+            if (i > 1) {
                 blob = blob+"PAGEBR"+item.src
-                console.log("a")
-                } if( i == 1) {
+            } if( i == 1) {
                 blob = item.src
-                    console.log("b")
-                }
             }
-            var reader = new FileReader();
-            //reader.readAsDataURL("blob:https://ver.otakustation.cf/0a6d8165-50d0-4f7d-be9e-9b75fd683d51"); 
-            //reader.onloadend = function() {
-                //var base64data = reader.result;                
-                //blob = base64data
-            //}
-            // Creating a new blob  
-            // Hostname and port of the local server
-            fetch('https://chapter.luizyt.repl.co/?manga=enen-no-shoubotai&chapter=1', {
-                // HTTP request type
-                method: "POST",
-                // Sending our blob with our request
-                body: blob
-            })
-            .then(response => alert('Foi feito o upload!'))
-            .catch(err => alert(err));
         }
-    
-        uploadBlob()
+        var reader = new FileReader();
+        //reader.readAsDataURL("blob:https://ver.otakustation.cf/0a6d8165-50d0-4f7d-be9e-9b75fd683d51"); 
+        //reader.onloadend = function() {
+            //var base64data = reader.result;                
+            //blob = base64data
+        //}
+        // Creating a new blob  
+        // Hostname and port of the local server
+        fetch('https://chapter.luizyt.repl.co/?manga=enen-no-shoubotai&chapter=1', {
+            // HTTP request type
+            method: "POST",
+            // Sending our blob with our request
+            body: blob
+        })
+        .then(response => {
+            alert('Foi feito o upload!')
+            document.getElementsByClassName("gallery")[0].style = ""
+        })
+        .catch(err => alert(err));
     }
 
     function showPreview(pic, ele) {
