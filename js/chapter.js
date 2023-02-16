@@ -43,11 +43,17 @@ document.all[0].innerHTML = `
         display: inline;
     }
 
+    #page {
+        display: block;
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
     .pdf-page {
         border: 1px solid rgba(0,0,0,0.2);
         box-sizing: border-box;
         margin: 0 auto;
-        width: 80vw;
+        width: auto;
         display: block;
         max-width: 100%;
         max-height: 100%;
@@ -94,14 +100,14 @@ var server,
 
 function load(t){
     if (t == "S") {
-        if(server_page <= server_count) {
+        if(server_page < server_count) {
             server_page += 1
             var page = document.createElement('div');
             page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${server_page}`)
             server_src = page.children[0].src
             show()
         }
-        if(server_page <= server_count) {
+        if(server_page < server_count) {
             server_page += 1
             var page = document.createElement('div');
             page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${server_page}`)
@@ -129,7 +135,7 @@ window.addEventListener("load", () => {
 })
 
 window.onscroll = function() {
-    if (window.innerHeight + window.pageYOffset >= document.body.offsetHeight) {
+    if (window.innerHeight + window.pageYOffset >= document.body.offsetHeight/1.25) {
         load("S")
     }
 }
