@@ -210,6 +210,7 @@ function show() {
         var c = document.getElementById("pdf").appendChild(clone);
         var pimg = c.getElementsByTagName("img")[0]
         pimg.id = "pdf-canvas"+Number(server_page +1);
+        pimg.src = "http://www.otakustation.cf/image/loading.gif"
         var pimage = server_src
         fetch(server_src)
         .then(res => res.blob())
