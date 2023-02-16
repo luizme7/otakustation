@@ -98,14 +98,12 @@ function load(t){
     server_count = count.children[0].innerText
 
     if (t == "S") {
-        for (let index = 2; index <= server_count; index++) {
-            if(index > 2) {
-                var page = document.createElement('div');
-                page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${index}`)
-                server_page = index
-                server_src = page.children[0].src
-                show()
-            }
+        if(server_page <= server_count) {
+            server_page += 1
+            var page = document.createElement('div');
+            page.innerHTML = get(`https://chapter.luizyt.repl.co/?manga=${chapter}&chapter=1&page=${server_page}`)
+            server_src = page.children[0].src
+            show()
         }
     } else {
         for (let index = 0; index <= 2; index++) {
@@ -123,9 +121,12 @@ function load(t){
 window.addEventListener("load", () => {
     load("L")
 })
-window.addEventListener("scroll", () => {
-    load("S")
-})
+
+window.onscroll = function() {
+    if (window.innerHeight + window.pageYOffset >= document.body.offsetHeight) {
+        load("S")
+    }
+}
 
 function show() {
     if (server_page > 1) {
