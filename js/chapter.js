@@ -4,6 +4,10 @@ document.all[0].innerHTML = `
     <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
     <style type="text/css">
 
+    body {
+        background-color: #212529;
+    }
+
     #file-to-upload {
         display: none;
     }
@@ -68,10 +72,69 @@ document.all[0].innerHTML = `
         font-size: 13px;
     }
 
+    .top {
+        width: 100%;
+        height: 10vh;
+    }
+
+    .currentcap {
+        margin: 0 auto;
+        width: 80%;
+        height: 100%;
+        display: block;
+    }
+
+    .currentcap div {
+        text-align: center;
+        position: absolute;
+    }
+
+    .capbutton {
+        display: block;
+        height: 10vh;
+        width: 33%;
+    }
+
+    .capname {
+        display: block;
+        height: 10vh;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        width: 33%;
+    }
+
+    .chaptername {
+        color: white;
+        font-family: system-ui;
+        font-size: large;
+    }
+
+    .capbutton.back {
+        left: 0;
+    }
+
+    .capbutton.next {
+        right: 0;
+    }
+
     </style>
 </head>
 
 <body>
+    <div class="top">
+        <div class="currentcap">
+            <div class="capbutton back">
+                <label class="chaptername">Enen no Shoubotai CAP1</label>
+            </div>
+            <div class="capname">
+                <label class="chaptername">Enen no Shoubotai CAP1</label>
+            </div>
+            <div class="capbutton next">
+                <label class="chaptername">Enen no Shoubotai CAP1</label>
+            </div>
+        </div>
+    </div>
     <div id="pdf-main-container">
         <div id="pdf-loader">loading</div>
         <div id="pdf-contents">
