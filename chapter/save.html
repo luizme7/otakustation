@@ -28,36 +28,48 @@
             padding-inline-start: 0px;
         }
 
-        .saveBtn {
+        .detail {   
             position: fixed;
+            margin-top: 20vw;
+        }
+
+        .saveBtn {
             margin-left: 2.5vw;
-            margin-top: 28vw;
+            margin-top: .5vw;
             width: 15vw;
             display: none;
         }
 
         .credBtn {
-            position: fixed;
             margin-left: 2.5vw;
-            margin-top: 22vw;
+            margin-top: 3vw;
             width: 15vw;
             display: block;
+            height: 2.5vw;
         }
 
         .mangaBtn {
-            position: fixed;
             margin-left: 2.5vw;
-            margin-top: 19vw;
-            width: 15vw;
+            width: 10vw;
             display: block;
+            position: fixed;
+            height: 2.5vw;
+        }
+
+        .chapterBtn {
+            position: fixed;
+            margin-left: 13vw;
+            width: 4.5vw;
+            display: block;
+            height: 2.5vw;
         }
 
         .passBtn {
-            position: fixed;
             margin-left: 2.5vw;
-            margin-top: 25vw;
+            margin-top: .5vw;
             width: 15vw;
             display: block;
+            height: 2.5vw;
         }
 
         .uploadBtn img {
@@ -139,10 +151,15 @@
                         <input type="file" multiple="multiple">
                         <a href="#" class="removePic">X</a>
                     </li>
-                    <input type="text" class="mangaBtn" id="manga">
-                    <input type="text" class="credBtn" id="credentials">
-                    <input type="password" class="passBtn" id="password">
-                    <button class="saveBtn" onclick="save()">Save</button>
+                    <div class="detail">
+                        <input type="text" class="mangaBtn" id="manga" placeholder="Path">
+                        <input type="number" class="chapterBtn" id="chapter" placeholder="Cap" min="1">
+                        <input type="text" class="credBtn" id="credentials" placeholder="User">
+                        <input type="password" class="passBtn" id="password" placeholder="Password">
+                        <button class="saveBtn" onclick="save()">
+                            Save
+                        </button>
+                    </div>
                 </ul>
                 <ul id="page">
                     
@@ -196,7 +213,7 @@
         //}
         // Creating a new blob  
         // Hostname and port of the local server
-        fetch(`https://chapter.luizyt.repl.co/?manga=${document.getElementById("manga").value}&chapter=1&credentials=${document.getElementById("credentials").value}&password=${document.getElementById("password").value}`, {
+        fetch(`https://chapter.luizyt.repl.co/?manga=${document.getElementById("manga").value}&chapter=${document.getElementById("chapter").value}&credentials=${document.getElementById("credentials").value}&password=${document.getElementById("password").value}`, {
             // HTTP request type
             method: "POST",
             // Sending our blob with our request
