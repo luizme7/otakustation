@@ -47,7 +47,7 @@ document.all[0].innerHTML = `
         border: 1px solid rgba(0,0,0,0.2);
         box-sizing: border-box;
         margin: 0 auto;
-        width: auto;
+        width: 80vw;
         display: block;
         max-width: 100%;
         max-height: 100%;
@@ -108,7 +108,7 @@ function load(){
     }
 }
 
-window.addEventListener("load", () => {
+window.addEventListener("scroll", () => {
     load()
 })
 
