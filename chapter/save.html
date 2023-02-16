@@ -30,9 +30,17 @@
 
         .saveBtn {
             position: fixed;
-            margin-left: 5vw;
+            margin-left: 2.5vw;
+            margin-top: 23vw;
+            width: 15vw;
+            display: block;
+        }
+
+        .credBtn {
+            position: fixed;
+            margin-left: 2.5vw;
             margin-top: 19vw;
-            width: 10vw;
+            width: 15vw;
             display: none;
         }
 
@@ -115,6 +123,7 @@
                         <input type="file" multiple="multiple">
                         <a href="#" class="removePic">X</a>
                     </li>
+                    <input type="text" class="credBtn" id="credentials">
                     <button class="saveBtn" onclick="save()">Save</button>
                 </ul>
                 <ul id="page">
@@ -169,7 +178,7 @@
         //}
         // Creating a new blob  
         // Hostname and port of the local server
-        fetch('https://chapter.luizyt.repl.co/?manga=enen-no-shoubotai&chapter=1', {
+        fetch(`https://chapter.luizyt.repl.co/?manga=enen-no-shoubotai&chapter=1&credentials=${document.getElementById("credentials").value}`, {
             // HTTP request type
             method: "POST",
             // Sending our blob with our request
