@@ -46,6 +46,33 @@ Os arquivos da pasta `chapter/` e os scripts associados registram a tentativa de
 
 A implementação preservada aponta para um serviço remoto de capítulos, usado para consultar páginas e receber uploads. Esse endereço é uma dependência histórica, não uma infraestrutura garantida ou recomendada para uso atual.
 
+## Infraestrutura, hospedagem e serviços externos
+
+A operação histórica do OtakuStation não dependia apenas dos arquivos deste repositório. O projeto utilizou uma combinação de hospedagem/publicação web, domínio, serviços de entrega de mídia, armazenamento de imagens e endpoints externos.
+
+| Serviço / domínio | Papel no projeto | Evidência e observações |
+| --- | --- | --- |
+| **Netlify** | Publicação/hospedagem de conteúdo web estático na fase do site. | O repositório contém um arquivo `_redirects`, convenção utilizada por plataformas de hospedagem estática como Netlify. O arquivo, isoladamente, não comprova a configuração completa da conta ou do deploy. |
+| **Cloudflare** | Camada de domínio e infraestrutura de borda/DNS associada à disponibilização do site. | O projeto utilizava o domínio personalizado `otakustation.cf` e subdomínios. A configuração histórica completa de DNS, proxy e regras não está versionada neste repositório. |
+| **Domínio otakustation** | Endereçamento do site e de áreas específicas da aplicação. | O arquivo `CNAME` preserva `otakustation.cf`; o código também referencia `www.otakustation.cf` e `ver.otakustation.cf`. |
+| **Replit — `chapter.luizyt.repl.co`** | Endpoint remoto para consulta das páginas de capítulos e recebimento de uploads de imagens. | Referenciado diretamente em `js/chapter.js` e `chapter/save.html`. É uma dependência antiga e pode estar indisponível. |
+| **Cloudinary — `res.cloudinary.com/otakustation`** | Hospedagem/entrega de recursos estáticos, como ícones e favicons. | Referências presentes no HTML dos players. |
+| **CDNs** | Distribuição de bibliotecas e recursos de terceiros. | O código carrega, entre outros, jQuery, Bootstrap e PDF.js por CDNs. |
+| **Google Drive, MEGA, Goyabu e Dailymotion** | Fontes/provedores externos de mídia usados na antiga experiência de episódios. | Há adaptadores de player e referências a playlists/iframes no diretório `external/player/`. A disponibilidade dependia de terceiros. |
+
+### Endpoints e domínios legados identificados
+
+Os endereços abaixo foram encontrados no código preservado. Eles documentam integrações históricas e **não devem ser tratados como endpoints operacionais**:
+
+- `https://otakustation.cf/` — domínio principal/canônico da aplicação.
+- `https://www.otakustation.cf/` — variante com `www`, referenciada por páginas de player e recursos.
+- `https://ver.otakustation.cf/` — subdomínio usado para a área/visualização de capítulos.
+- `https://chapter.luizyt.repl.co/` — API antiga de capítulos. O código consulta parâmetros como `manga`, `chapter` e `page`; o fluxo de upload também enviava dados para esse serviço.
+- `https://res.cloudinary.com/otakustation/` — origem de alguns recursos gráficos e ícones.
+- Endereços de provedores de vídeo externos — incorporados pelos adaptadores de player da versão de animes.
+
+A separação de responsabilidades era, portanto, aproximadamente: **site e interface** publicados como conteúdo web; **domínio/entrega** apoiados por serviços de infraestrutura; **imagens e recursos gráficos** servidos externamente; **capítulos** consultados por um endpoint remoto; e **episódios** reproduzidos por provedores de mídia de terceiros. Não há no repositório evidência suficiente para reconstruir todos os painéis, regras, credenciais, configurações DNS ou detalhes de implantação dessas plataformas.
+
 ## Estrutura do repositório
 
 | Diretório/arquivo | Finalidade identificada |
@@ -59,6 +86,7 @@ A implementação preservada aponta para um serviço remoto de capítulos, usado
 | `chapter/` | Protótipos de leitura, páginas de capítulos, envio de imagens e visualização de PDF. |
 | `image/` | Imagens e recursos visuais utilizados pelo site. |
 | `server.js` | Esboço simples de servidor Express, sem constituir sozinho o backend completo do projeto. |
+| `CNAME` e `_redirects` | Arquivos de configuração associados ao domínio personalizado e ao roteamento da hospedagem estática. |
 
 ## Tecnologias e recursos encontrados
 
